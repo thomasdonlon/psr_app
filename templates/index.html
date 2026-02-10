@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Pulsar Search - Pulsar Acceleration Analysis{% endblock %}
+
+{% block content %}
+<div class="search-container">
+    <h1 class="search-title">Pulsar Search</h1>
+    <p class="search-subtitle">
+        Search for pulsar data and analyze galactic acceleration effects. 
+        Enter a pulsar name (PSR J or B format) to view position and acceleration data.
+    </p>
+    
+    <form class="search-form" id="pulsarSearchForm">
+        <div class="search-input-container">
+            <input 
+                type="text" 
+                id="pulsarInput" 
+                class="search-input" 
+                placeholder="e.g., J0002+6216 or B0031-07"
+                autocomplete="off"
+            >
+            <div id="autocompleteResults" class="autocomplete-results"></div>
+        </div>
+        <button type="submit" class="search-button">Analyze Pulsar</button>
+    </form>
+</div>
+
+<div id="searchResults" class="results-container" style="display: none;">
+    <!-- Results will be populated here -->
+</div>
+
+<div id="loadingState" class="loading-container" style="display: none;">
+    <div class="simple-spinner"></div>
+    <div class="loading-text">Analyzing pulsar data...</div>
+    <div class="loading-subtext">Calculating galactic acceleration effects</div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/search.js') }}"></script>
+{% endblock %}

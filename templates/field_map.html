@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Acceleration Field Mapping - Pulsar Acceleration Analysis{% endblock %}
+
+{% block content %}
+<div class="field-mapping-container">
+    <h1 class="page-title">Galactic Acceleration Field Mapping</h1>
+    
+    <div class="input-section">
+        <h2 class="section-title">Pulsar Selection</h2>
+        <p class="section-description">
+            Enter pulsar names (one per line) to generate an acceleration field map using Gaussian Process Regression.
+            Calculations may take several minutes for large datasets.
+        </p>
+        
+        <form id="fieldMapForm">
+            <textarea 
+                id="pulsarList" 
+                class="pulsar-textarea" 
+                placeholder="J0002+6216&#10;J0006+1834&#10;J0007+7303&#10;...enter more pulsar names"
+                rows="10"
+            ></textarea>
+            
+            <div class="process-warning">
+                GPR field calculations may take a few seconds depending on the number of pulsars selected.
+            </div>
+            
+            <div class="generate-section">
+                <button type="submit" class="generate-button" id="generateButton">
+                    Generate Acceleration Field
+                </button>
+            </div>
+        </form>
+    </div>
+    
+    <div id="fieldResults" class="field-results" style="display: none;">
+        <!-- Field map results will be populated here -->
+    </div>
+</div>
+
+<div id="fieldLoadingState" class="loading-container" style="display: none;">
+    <div class="simple-spinner"></div>
+    <div class="loading-text">Fitting acceleration field...</div>
+    <div class="loading-subtext">This may take a few seconds</div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/field-map.js') }}"></script>
+{% endblock %}

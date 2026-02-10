@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Pulsar Accelerations{% endblock %}</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+    
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="content-wrapper">
+                <div class="site-header">
+                    <a href="{{ url_for('index') }}" class="logo-container">
+                        <!-- Pulsar Logo SVG -->
+                        <svg class="pulsar-logo" width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Central pulsar core -->
+                            <circle cx="24" cy="24" r="6" fill="#3b82f6" opacity="0.9"/>
+                            <!-- Top-right beam (45° clockwise from north) -->
+                            <rect x="22" y="4" width="2" height="14" fill="#3b82f6" 
+                                  transform="rotate(45 24 24)" opacity="0.7"/>
+                            <!-- Bottom-left beam (45° clockwise from south) -->  
+                            <rect x="22" y="30" width="2" height="14" fill="#3b82f6" 
+                                  transform="rotate(45 24 24)" opacity="0.7"/>
+                        </svg>
+                        <span class="site-title">Pulsar Accelerations</span>
+                    </a>
+                    <nav class="nav-links">
+                        <a href="{{ url_for('index') }}" class="nav-link {{ 'active' if request.endpoint == 'index' else '' }}">Search</a>
+                        <a href="{{ url_for('field_map') }}" class="nav-link {{ 'active' if request.endpoint == 'field_map' else '' }}">Field Map</a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <div class="content-wrapper">
+                {% block content %}{% endblock %}
+            </div>
+        </main>
+        
+        {% block modals %}{% endblock %}
+    </div>
+    
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>

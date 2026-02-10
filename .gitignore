@@ -1,0 +1,21 @@
+### Project files ###
+project_plan.md
+init.md
+ui_design_spec.md
+
+### Db stuff ###
+app.db
+psrcat_tar/
+
+### Claude stuff ###
+.claude/
+
+### VScode stuff ###
+.vscode/
+
+### Python ###
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
