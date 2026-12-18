@@ -1,0 +1,50 @@
+{
+  "correlation_products": 151,
+  "coverage_by_field_screen": {
+    "at_or_above_threshold": {
+      "roster_count": 2291,
+      "with_timing_data": 581,
+      "with_timing_files": 580
+    },
+    "below_threshold": {
+      "roster_count": 607,
+      "with_timing_data": 292,
+      "with_timing_files": 225
+    },
+    "unavailable": {
+      "roster_count": 1605,
+      "with_timing_data": 50,
+      "with_timing_files": 21
+    }
+  },
+  "indexed_pulsars": 923,
+  "limitations": [
+    "Complete refers to the registered inputs, not all published pulsars or timing solutions.",
+    "Scientific adoption and calibration decisions are unchanged; this is not a primary acceleration release."
+  ],
+  "primary_review": "build/complete-primary-review-2026-11-30.json",
+  "primary_review_sha256": "f4a4c05419e1ea1231c24afb46f80bcf951e7f48fc958d8cfe3b32e2d099ce11",
+  "publication_table_columns": 131,
+  "review_packet": "build/complete-review-packet-2026-11-30",
+  "review_packet_files_sha256": {
+    "decisions.csv": "66b5a59f0ab5cd2a58647150c7f6821cdc99c5153c1dc3da3adc2a0aaa0cf601",
+    "fit-proposals.json": "0a8e6295834f9b94284c037d65a2b49f256b54185de6775b079dc2ed14c900bd",
+    "grouped-review.json": "94fd7e327fd76946ce73b0276adb79e83a84e5c089fddb52a466940dbc9ea8b0",
+    "rule-decisions.json": "141f6d30822ff52c95223418144729a5659363502b3557999a644621604b2b71",
+    "sample-review.json": "be045ffdd70f6191a908e17433b3b56961261b6f963779c32512797c2f0782f5"
+  },
+  "snapshot_directory": "build/complete-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "3d7a1798ba6c77afceb944b911970e6614aae2fbece430c9fbe2dddd2865c391",
+  "status": "complete_registered_inputs_verified",
+  "timing_files": 2468,
+  "unindexed_below_threshold_queue": 315,
+  "web_check": {
+    "counts": {
+      "catalog_pages": 4,
+      "exact_par_downloads": 2468,
+      "solution_pages": 2599,
+      "timing_csvs": 923
+    },
+    "status": "passed"
+  }
+}

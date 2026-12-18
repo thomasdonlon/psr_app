@@ -1,0 +1,1885 @@
+{
+  "tables": [
+    {
+      "pulsar": "J1748-2446AO",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Terzan 5 AO timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:05.14642(7)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:36.14(3)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-1.6(2)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          {
+            "reported": "-5.243",
+            "role": "fixed_to_cluster_proper_motion"
+          }
+        ],
+        [
+          "F0",
+          "Hz",
+          "439.68050153408(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.68147(2)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "2.1(7)e-26"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "7(3)e-35"
+        ],
+        [
+          "F4",
+          "Hz/s^4",
+          "4(1)e-42"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56943.753547"
+        ],
+        [
+          "START",
+          "MJD",
+          "53193.239"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.204"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "238.205(4)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "341"
+        ],
+        [
+          "TRES",
+          "us",
+          "20.09"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.156",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "DDFWHE"
+        ],
+        [
+          "A1",
+          "light-second",
+          "62.313928(6)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.32488898(8)"
+        ],
+        [
+          "OM",
+          "deg",
+          "245.29053(1)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "57384.379457(2)"
+        ],
+        [
+          "PB",
+          "day",
+          "57.55567566(2)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "5.60(3)e-4"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "165(9)e-12"
+        ],
+        [
+          "GAMMA",
+          "s",
+          "0.00728"
+        ],
+        [
+          "A1DOT",
+          "light-second/s",
+          "4(2)e-14"
+        ],
+        [
+          "H3",
+          "us",
+          {
+            "reported": "2(1)e-6",
+            "role": "unit_requires_source_review",
+            "note": "The table labels this row in microseconds while printing values with a 10^-6 factor. Preserve both as printed."
+          }
+        ],
+        [
+          "DTHETA",
+          null,
+          "0.231144e-6"
+        ],
+        [
+          "DR",
+          null,
+          "0.2130047e-6"
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          "3.17(4)"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "2.2743787739299(1)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "8.6979(1)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "7.8414183(8)e-2",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.688",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AP",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Terzan 5 AP timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:05.1291(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:29.8(1)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-2.8(5)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          {
+            "reported": "-5.243",
+            "role": "fixed_to_cluster_proper_motion"
+          }
+        ],
+        [
+          "F0",
+          "Hz",
+          "267.04459254652(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-2.189307(9)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "1.57(2)e-25"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56674.129312"
+        ],
+        [
+          "START",
+          "MJD",
+          "53204.063"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.196"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "239.74(6)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "298"
+        ],
+        [
+          "TRES",
+          "us",
+          "70.33"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.253",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "DDFWHE"
+        ],
+        [
+          "A1",
+          "light-second",
+          "13.20131(3)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.905186(4)"
+        ],
+        [
+          "OM",
+          "deg",
+          "285.14(4)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "56674.842648(3)"
+        ],
+        [
+          "PB",
+          "day",
+          "21.38817354(3)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "1.058(2)e-2"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "130(21)e-12"
+        ],
+        [
+          "GAMMA",
+          "s",
+          "-0.0048"
+        ],
+        [
+          "DTHETA",
+          null,
+          "0.346681e-6"
+        ],
+        [
+          "DR",
+          null,
+          "0.3091813e-6"
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          "1.997(6)"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "3.7446929385989(5)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "3.07000(1)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "5.403(3)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.238",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AU",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Terzan 5 AU timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:04.90740(9)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:47.75(4)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-2.2(3)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          {
+            "reported": "-5.243",
+            "role": "fixed_to_cluster_proper_motion"
+          }
+        ],
+        [
+          "F0",
+          "Hz",
+          "219.86646769721(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "5.1627(1)e-15"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "1.93(9)e-25"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "-8(2)e-35"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56668.690131"
+        ],
+        [
+          "START",
+          "MJD",
+          "53193.201"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.179"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "238.08(1)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "279"
+        ],
+        [
+          "TRES",
+          "us",
+          "22.46"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.053",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "DDFWHE"
+        ],
+        [
+          "A1",
+          "light-second",
+          "6.545721(6)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.025695(1)"
+        ],
+        [
+          "OM",
+          "deg",
+          "265.935(1)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "56668.18017(9)"
+        ],
+        [
+          "PB",
+          "day",
+          "5.9794622(1)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "0.0151(3)"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "-16(1)e-12"
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          "1.8(1)"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "4.5482151529223(2)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-1.06797(2)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "8.422300(7)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.282",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AX",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Terzan 5 AX timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:04.46628(6)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:52.79(2)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-2.7(2)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-18(6)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "514.53606048707(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "2.52821(2)e-15"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "-7.81(3)e-25"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "10(3)e-35"
+        ],
+        [
+          "F4",
+          "Hz/s^4",
+          "3.4(8)e-42"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56668.717373"
+        ],
+        [
+          "START",
+          "MJD",
+          "53193.239"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.196"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "235.449(2)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "222"
+        ],
+        [
+          "TRES",
+          "us",
+          "16.70"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.161",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "DD"
+        ],
+        [
+          "A1",
+          "light-second",
+          "14.329676(1)"
+        ],
+        [
+          "ECC",
+          null,
+          "9.1542(1)e-3"
+        ],
+        [
+          "OM",
+          "deg",
+          "187.072(1)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "56654.2979(1)"
+        ],
+        [
+          "PB",
+          "day",
+          "30.208838(1)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "2.4(3)e-3"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "-13(9)e-12"
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          "7(1)"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "1.9434983772464(3)e-3",
+            "role": "derived_inconsistent_with_reported_frequency",
+            "note": "Value preserved as printed. It fails the transformation from the fitted spin frequency and its derivative at the quoted precision."
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-9.5495(7)e-21",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "3.461973(1)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.203",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AQ",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Terzan 5 AQ timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:04.7344(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:42.8(1)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-1.7(5)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          {
+            "reported": "-5.243",
+            "role": "fixed_to_cluster_proper_motion"
+          }
+        ],
+        [
+          "F0",
+          "Hz",
+          "79.859813034659(7)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "4.56767(9)e-15"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "2.303(5)e-25"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "-6(1)e-35"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56674.129312"
+        ],
+        [
+          "START",
+          "MJD",
+          "53204.063"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.196"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "238.941(7)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "422"
+        ],
+        [
+          "TRES",
+          "us",
+          "88.56"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.038",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "BTX"
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.025864(6)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.0"
+        ],
+        [
+          "OM",
+          "deg",
+          "0.0"
+        ],
+        [
+          "T0",
+          "MJD",
+          "59220.484743(6)"
+        ],
+        [
+          "PB",
+          "day",
+          "0.1186466908(2)"
+        ],
+        [
+          "FB0",
+          "Hz",
+          "9.75507533(2)e-5"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "1.25219427059248(8)e-2",
+            "role": "derived_inconsistent_with_reported_frequency",
+            "note": "Value preserved as printed. It fails the transformation from the fitted spin frequency and its derivative at the quoted precision."
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-7.16198(6)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "1.3197(9)e-6",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.013",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AR",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Terzan 5 AR timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:04.6141(5)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:45.4(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "512.082391773(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "6.94(2)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "-3.9(3)e-22"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "-2.9(4)e-29"
+        ],
+        [
+          "F4",
+          "Hz/s^4",
+          "7(6)e-36"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "53500.000000"
+        ],
+        [
+          "START",
+          "MJD",
+          "53193.201"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "53957.153"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "238.664(7)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "189"
+        ],
+        [
+          "TRES",
+          "us",
+          "51.19"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.055",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "BTX"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.498554(8)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.0"
+        ],
+        [
+          "OM",
+          "deg",
+          "0.0"
+        ],
+        [
+          "T0",
+          "MJD",
+          "53495.2744189(5)"
+        ],
+        [
+          "PB",
+          "day",
+          "0.513338728(4)"
+        ],
+        [
+          "FB0",
+          "Hz",
+          "2.25466606(2)e-5"
+        ],
+        [
+          "FB1",
+          "Hz/s",
+          "5.1(4)e-19"
+        ],
+        [
+          "FB2",
+          "Hz/s^2",
+          "9.8(7)e-26"
+        ],
+        [
+          "FB3",
+          "Hz/s^3",
+          "-1.3(2)e-32"
+        ],
+        [
+          "FB4",
+          "Hz/s^4",
+          "-1.3(2)e-39"
+        ],
+        [
+          "FB5",
+          "Hz/s^5",
+          "4.2(6)e-46"
+        ],
+        [
+          "FB6",
+          "Hz/s^6",
+          "-2.8(9)e-53"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "1.952810750899(4)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-2.648(9)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "1.37117(2)e-2",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.339",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AT",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Terzan 5 AT timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:05.36261(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:47.07(1)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-1.93(9)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-7(3)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "456.999686853575(9)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "1.232138(8)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "1.583(6)e-25"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "-5(1)e-35"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56500.000000"
+        ],
+        [
+          "START",
+          "MJD",
+          "53193.239"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.199"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "239.469(2)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "519"
+        ],
+        [
+          "TRES",
+          "us",
+          "17.70"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.123",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "BTX"
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.100652(1)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.0"
+        ],
+        [
+          "OM",
+          "deg",
+          "0.0"
+        ],
+        [
+          "T0",
+          "MJD",
+          "59097.7002667(4)"
+        ],
+        [
+          "PB",
+          "day",
+          "0.2188829327(1)"
+        ],
+        [
+          "FB0",
+          "Hz",
+          {
+            "reported": "5.287791939(2)",
+            "role": "requires_source_review",
+            "note": "The printed value is inconsistent with the reported orbital period and may omit the exponent."
+          }
+        ],
+        [
+          "FB1",
+          "Hz/s",
+          "5.4(3)e-21"
+        ],
+        [
+          "FB2",
+          "Hz/s^2",
+          "7(2)e-30"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "2.18818530683239(4)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-5.89966(4)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "2.28523(7)e-5",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.035",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AS",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 4",
+      "columns": [
+        {
+          "label": "Terzan 5 AS timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:04.65947(5)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:40.22(2)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-2(1)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-12(6)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "429.838515818049(9)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.72957(1)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "5.864(7)e-25"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "7(3)e-35"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56674.125850"
+        ],
+        [
+          "START",
+          "MJD",
+          "53204.124"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.128"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "238.211(1)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "172"
+        ],
+        [
+          "TRES",
+          "us",
+          "17.26"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.084",
+            "role": "derived"
+          }
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "2.32645508301377(5)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "2.559829(6)e-19",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AV",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 4",
+      "columns": [
+        {
+          "label": "Terzan 5 AV timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:05.0263(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:43.38(4)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-1.7(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "540.70167993111(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "1.242661(6)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "-6.44(1)e-25"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56674.105395"
+        ],
+        [
+          "START",
+          "MJD",
+          "53204.032"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.179"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "238.909(2)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "282"
+        ],
+        [
+          "TRES",
+          "us",
+          "37.77"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.045",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1H"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.250826(2)"
+        ],
+        [
+          "EPS1",
+          null,
+          "-0.000099(3)"
+        ],
+        [
+          "EPS2",
+          null,
+          "-0.000235(4)"
+        ],
+        [
+          "OM",
+          "deg",
+          "203.1(8)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "55652.871653(1)"
+        ],
+        [
+          "PB",
+          "day",
+          "3.381657341(3)"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "-10(2)e-12"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "1.84944866479313(6)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-4.25047(2)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "1.83744(1)e-4",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.071",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1748-2446AW",
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "artifact_url": "https://arxiv.org/html/2403.17799",
+      "table": "Table 4",
+      "columns": [
+        {
+          "label": "Terzan 5 AW timing solution"
+        }
+      ],
+      "context": {
+        "cluster": "Terzan 5"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:48:05.41293(6)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-24:46:50.04(2)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-2.2(1)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "76.633768847072(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-7.67252(2)e-14"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "1.44(1)e-26"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "-8(3)e-36"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56500.000000"
+        ],
+        [
+          "START",
+          "MJD",
+          "53193.239"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60144.223"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "239.310(2)"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE440"
+        ],
+        [
+          "CLK",
+          null,
+          "TT(BIPM)"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "NTOA",
+          null,
+          "706"
+        ],
+        [
+          "TRES",
+          "us",
+          "27.67"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          {
+            "reported": "0.156",
+            "role": "derived"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1H"
+        ],
+        [
+          "A1",
+          "light-second",
+          "3.725771(1)"
+        ],
+        [
+          "EPS1",
+          null,
+          "-0.000014(1)"
+        ],
+        [
+          "EPS2",
+          null,
+          "-0.000084(1)"
+        ],
+        [
+          "OM",
+          "deg",
+          "186.9(9)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "59351.17308627"
+        ],
+        [
+          "PB",
+          "day",
+          "0.73135857362(5)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "0.5(1)"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "5.92(2)e-12"
+        ],
+        [
+          "GAMMA",
+          "s",
+          "0.00000438"
+        ],
+        [
+          "H3",
+          "us",
+          {
+            "reported": "2.1(8)e-6",
+            "role": "unit_requires_source_review",
+            "note": "The table labels this row in microseconds while printing values with a 10^-6 factor. Preserve both as printed."
+          }
+        ],
+        [
+          "DTHETA",
+          null,
+          "3.143218e-6"
+        ],
+        [
+          "DR",
+          null,
+          "2.939424e-6"
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          "2.1(6)"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "1.30490776461166(4)e-2",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "1.306465(3)e-18",
+            "role": "derived_inconsistent_with_reported_frequency",
+            "note": "Value preserved as printed. It fails the transformation from the fitted spin frequency and its derivative at the quoted precision."
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "0.1038166(4)",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar mass",
+          {
+            "reported": "0.777",
+            "role": "derived"
+          }
+        ]
+      ]
+    }
+  ]
+}

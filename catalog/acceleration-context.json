@@ -1,0 +1,489 @@
+{
+  "evidence_groups": [
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Sections 4.3 and 4.5 and Table 3",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "pulsars": [
+        "J1748-2446AQ",
+        "J1748-2446AT"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "redback",
+      "locator": "Section 4.4 and Table 3",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "pulsars": [
+        "J1748-2446AR"
+      ]
+    },
+    {
+      "evidence_status": "approved_catalog_disposition",
+      "flag": "excluded_from_galactic_acceleration",
+      "locator": "Donlon et al. 2025, discussion of Galactic acceleration fits",
+      "methods": [
+        "binary",
+        "spin"
+      ],
+      "note": "Retain the apparent acceleration and joint draws as a diagnostic. Exclude this pulsar from the default Galactic sample and spin-calibration training because of the possible local gravitational contribution.",
+      "publication": "https://doi.org/10.3847/1538-4357/adbf90",
+      "pulsars": [
+        "J2043+1711"
+      ]
+    },
+    {
+      "evidence_status": "approved_catalog_disposition",
+      "flag": "meerkat_orbital_fit_excluded",
+      "locator": "MeerKAT PTA 4.5-year release, partim/J0437-4715.par (SHA-256 a6bef588b42a79b7e870180cdd81e94c8ce39a897545dab0f08365cf351d51ca)",
+      "methods": [
+        "binary"
+      ],
+      "note": "Exclude this specific fit from primary binary acceleration and derived spin-calibration training. Keep the timing record for comparison. Its timing parallax disagrees with independent VLBI and its orbital-period derivative differs from the dedicated Parkes timing analysis.",
+      "publication": "https://doi.org/10.1093/mnras/stae2572",
+      "pulsars": [
+        "J0437-4715"
+      ]
+    },
+    {
+      "evidence_status": "approved_catalog_disposition",
+      "flag": "orbital_timing_solution_disagreement",
+      "locator": "EPTA DR2 Paper I, Section 5.3 and Table 4",
+      "methods": [
+        "binary"
+      ],
+      "note": "Binary acceleration and spin-calibration training remain pending. The published marginalized orbital-period derivative, 264 (+73/-72) \u00d7 10^-15 s/s, is the comparison benchmark and differs from both standalone DR2full and DR2new timing files. Before adoption, verify compatible astrometry for the Shklovskii correction.",
+      "publication": "https://arxiv.org/abs/2306.16224",
+      "pulsars": [
+        "J1713+0747"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "chromatic_timing_events",
+      "locator": "EPTA DR2 Paper III, discussion of J1713+0747",
+      "methods": [
+        "binary"
+      ],
+      "note": "DR2full spans two large chromatic timing events and DR2new spans only the second. The overlapping data spans and differing event coverage make the secular derivative sensitive to the choice of timing baseline and noise model.",
+      "publication": "https://doi.org/10.1051/0004-6361/202346844",
+      "pulsars": [
+        "J1713+0747"
+      ]
+    },
+    {
+      "evidence_status": "approved_catalog_disposition",
+      "flag": "excluded_from_galactic_acceleration",
+      "locator": "Table 2 and the archived J1652\u22124838 timing fit",
+      "methods": [
+        "binary"
+      ],
+      "note": "Retain the orbital result as a flagged diagnostic for further investigation. The fitted derivative implies a negative Equation 6 braking target. An orbital or timing process remains a possible explanation.",
+      "publication": "https://doi.org/10.1093/mnras/stae2572",
+      "pulsars": [
+        "J1652-4838"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "orbital_variability",
+      "locator": "Section 2.1 and Table 1",
+      "methods": [
+        "binary"
+      ],
+      "note": "BTX fit includes two orbital-frequency derivatives and the authors report ascending-node deviations on the order of seconds.",
+      "publication": "https://doi.org/10.1093/mnras/stae211",
+      "pulsars": [
+        "J1910-5320"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Sections 3.3 and 3.5, Tables 2 and 3",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "pulsars": [
+        "J1259-8148",
+        "J1356+0230",
+        "J1831-6503"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "redback",
+      "locator": "Section 3.3",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "pulsars": [
+        "J1346-2610",
+        "J1712-1920",
+        "J1910-5320"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "orbital_variability",
+      "locator": "Section 3.5 and Table 3",
+      "methods": [
+        "binary"
+      ],
+      "note": "The joint timing solution models orbital-period variations with a Mat\u00e9rn Gaussian process.",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "pulsars": [
+        "J1831-6503"
+      ]
+    },
+    {
+      "evidence_status": "reported_nondetection",
+      "flag": "orbital_variability_not_detected_in_study",
+      "locator": "Section 3.5 and Table 2",
+      "methods": [
+        "binary"
+      ],
+      "note": "The study found no evidence of orbital-period variations. Table 2 does not report a secular orbital-period derivative.",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "pulsars": [
+        "J1259-8148",
+        "J1356+0230"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Koljonen and Linares 2023, Table 5",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://arxiv.org/abs/2308.07377",
+      "pulsars": [
+        "J0023+0923",
+        "J0610-2100",
+        "J2256-1024"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Blanchard et al. 2025, Section 2",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://www.aanda.org/articles/aa/pdf/2025/06/aa53499-24.pdf",
+      "pulsars": [
+        "J1555-2908",
+        "J1705-1903",
+        "J1731-1847",
+        "J1959+2048",
+        "J2051-0827",
+        "J2055+3829",
+        "J2115+5448",
+        "J2214+3000",
+        "J2234+0944"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Arumugasamy et al. 2015, Sections 1 and 2",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.1088/0004-637X/814/2/90",
+      "pulsars": [
+        "J1446-4701",
+        "J1311-3430"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "redback",
+      "locator": "Blanchard et al. 2025, Section 2.8",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://www.aanda.org/articles/aa/pdf/2025/06/aa53499-24.pdf",
+      "pulsars": [
+        "J1628-3205"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "redback",
+      "locator": "Introduction, transitional redback systems",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://academic.oup.com/mnrasl/article/451/1/L55/955673",
+      "pulsars": [
+        "J1023+0038",
+        "J1227-4853",
+        "J1824-2452I"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "transitional_accretion",
+      "locator": "Introduction, observed transitions between accretion and radio-pulsar states",
+      "methods": [
+        "binary",
+        "spin"
+      ],
+      "note": "Review the timing epoch and accretion state before interpreting spin or orbital evolution.",
+      "publication": "https://doi.org/10.1088/0004-637x/809/1/13",
+      "pulsars": [
+        "J1023+0038",
+        "J1227-4853",
+        "J1824-2452I"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "ultralow_mass_companion",
+      "locator": "Blanchard et al. 2025, Section 2",
+      "methods": [
+        "binary"
+      ],
+      "note": "The system class or companion nature warrants separate review.",
+      "publication": "https://www.aanda.org/articles/aa/pdf/2025/06/aa53499-24.pdf",
+      "pulsars": [
+        "J0636+5128",
+        "J1719-1438"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "hierarchical_triple",
+      "locator": "Ransom et al. 2014, timing analysis of the triple system",
+      "methods": [
+        "binary",
+        "spin"
+      ],
+      "publication": "https://doi.org/10.1038/nature12917",
+      "pulsars": [
+        "J0337+1715"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "wide_companion",
+      "locator": "Kaplan et al. 2016, optical companion and long-period orbit",
+      "methods": [
+        "spin"
+      ],
+      "publication": "https://doi.org/10.3847/0004-637x/826/1/86",
+      "pulsars": [
+        "J1024-0719"
+      ]
+    },
+    {
+      "evidence_status": "proposed",
+      "flag": "possible_local_perturber",
+      "locator": "Donlon et al. 2025, stellar flyby and circumbinary companion hypotheses",
+      "methods": [
+        "binary",
+        "spin"
+      ],
+      "note": "A local gravitational contribution could affect either clock. The perturber's identity is unresolved.",
+      "publication": "https://doi.org/10.3847/1538-4357/adbf90",
+      "pulsars": [
+        "J2043+1711"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "globular_cluster_potential",
+      "locator": "Freire et al. 2017, timing sample and analysis of cluster accelerations",
+      "methods": [
+        "binary",
+        "spin"
+      ],
+      "note": "The observed derivatives can include acceleration in 47 Tuc. Account for the cluster contribution when interpreting Galactic acceleration.",
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "pulsars": [
+        "J0024-7204C",
+        "J0024-7204D",
+        "J0024-7204E",
+        "J0024-7204F",
+        "J0024-7204G",
+        "J0024-7204H",
+        "J0024-7204I",
+        "J0024-7204J",
+        "J0024-7204L",
+        "J0024-7204M",
+        "J0024-7204N",
+        "J0024-7204O",
+        "J0024-7204Q",
+        "J0024-7204R",
+        "J0024-7204S",
+        "J0024-7204T",
+        "J0024-7204U",
+        "J0024-7204W",
+        "J0024-7204X",
+        "J0024-7204Y",
+        "J0024-7204Z",
+        "J0024-7204AA",
+        "J0024-7204AB"
+      ]
+    },
+    {
+      "evidence_status": "proposed",
+      "flag": "possible_local_perturber",
+      "locator": "Freire et al. 2017, analysis of the line-of-sight jerks",
+      "methods": [
+        "spin",
+        "binary"
+      ],
+      "note": "The evidence is strongest for H and U. The paper also raises J as a possibility.",
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "pulsars": [
+        "J0024-7204H",
+        "J0024-7204U",
+        "J0024-7204J"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "News, system descriptions",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/",
+      "pulsars": [
+        "J0024-7204R",
+        "J0024-7204P",
+        "J0024-7204AC"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "redback",
+      "locator": "News, system descriptions",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/",
+      "pulsars": [
+        "J0024-7204W",
+        "J0024-7204V",
+        "J0024-7204AD"
+      ]
+    },
+    {
+      "evidence_status": "reported_correction",
+      "flag": "historical_spin_harmonic",
+      "locator": "README, note on the 47 Tuc AA example",
+      "methods": [
+        "spin"
+      ],
+      "note": "The historical fit used twice the currently reported spin frequency. Review the corrected period before using the timing derivative.",
+      "publication": "https://github.com/pfreire163/Dracula",
+      "pulsars": [
+        "J0024-7204AA"
+      ]
+    },
+    {
+      "evidence_status": "published_limit",
+      "flag": "orbital_variability_limits",
+      "locator": "Sections 3.2 and 4.1, Figure 2",
+      "methods": [
+        "binary"
+      ],
+      "note": "16-year timing, with 180-, 360-, and 720-day subspan checks. No significant orbital period variations were detected. The global orbital derivative is marginal.",
+      "publication": "https://doi.org/10.1051/0004-6361/202142741",
+      "pulsars": [
+        "J0610-2100"
+      ]
+    },
+    {
+      "evidence_status": "reported_nondetection",
+      "flag": "orbital_variability_not_detected_in_study",
+      "locator": "Sections 3\u20135 and Table 2",
+      "methods": [
+        "binary"
+      ],
+      "note": "Applies to the published 8.37- and 7.22-year spans, respectively. Later indexed fits contain higher orbital frequency terms and warrant a model and epoch comparison.",
+      "publication": "https://doi.org/10.1093/mnras/staa874",
+      "pulsars": [
+        "J2214+3000",
+        "J2234+0944"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "orbital_variability",
+      "locator": "Sections 3\u20135 and Table 2",
+      "methods": [
+        "binary"
+      ],
+      "note": "Orbital variability was reported despite the absence of radio eclipses. The timing model includes higher orbital frequency derivatives.",
+      "publication": "https://doi.org/10.1093/mnras/staa874",
+      "pulsars": [
+        "J0023+0923"
+      ]
+    },
+    {
+      "evidence_status": "observed",
+      "flag": "orbital_variability",
+      "locator": "Section 4.1 and cited long-term timing studies",
+      "methods": [
+        "binary"
+      ],
+      "note": "Published time-variable orbit comparison cases. J1959+2048 is B1957+20.",
+      "publication": "https://doi.org/10.1051/0004-6361/202142741",
+      "pulsars": [
+        "J1959+2048",
+        "J2051-0827"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Abstract and Section IV.3 (Black Widow Systems)",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/acb43f",
+      "pulsars": [
+        "J1221-0633",
+        "J1317-0157"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "black_widow",
+      "locator": "Section V.3.4 (PSR J1641+8049: A Pulsar in a Black Widow Binary System)",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/aabf8a",
+      "pulsars": [
+        "J1641+8049"
+      ]
+    },
+    {
+      "evidence_status": "reported_classification",
+      "flag": "redback",
+      "locator": "Title, abstract and Section 3.1; not uniquely phase connected.",
+      "methods": [
+        "binary"
+      ],
+      "publication": "https://arxiv.org/abs/2611.07668v1",
+      "pulsars": [
+        "J2053+6905"
+      ]
+    }
+  ]
+}

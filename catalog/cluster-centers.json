@@ -1,0 +1,10 @@
+{
+  "47Tuc": {
+    "label": "47 Tucanae (NGC 104)",
+    "raj": "00:24:05.67",
+    "decj": "-72:04:52.62",
+    "frame": "J2000",
+    "publication": "https://doi.org/10.1093/mnras/stx1533",
+    "locator": "Section 2, citing McLaughlin et al. 2006"
+  }
+}

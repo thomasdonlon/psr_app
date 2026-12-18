@@ -1,0 +1,46 @@
+{
+  "code_sha256": {
+    "catalog/web.py": "ab4b0e6a4fa981a095184b63da2d843c03bf2c544267322da2fe79f10276470b",
+    "catalog/web_check.py": "44f68fd496b96b4f8cdb04b940069ab5f9e48304b1e5c183da1f9d57c8205efd",
+    "static/js/acceleration-filter.js": "903d6b574ad55fde8f8f96abee3f9a67982ce8dfdb6ef957f165bbcbc8ae9d94",
+    "templates/catalog/acceleration_details.html": "733f12a52224eb112267f8aea2ed9ba7a023507e702a14df13eae9d1279c9e37",
+    "templates/catalog/acceleration_pulsar.html": "b9ea5cab941f0fff61b2457b48f8af23e7bfd0b73d81f510922e51d3121d5133",
+    "templates/catalog/accelerations.html": "345623fcd3f7c17b69832cb23771807436ce4116c89307e1cef924b42afc7059",
+    "templates/catalog/coverage.html": "b4ec2217c4dca2df2073a62e3698eb8be2fa96b6349b543a5cc8920dfb53614f",
+    "templates/catalog/paging.html": "62ae5e0b3833203e2610474ff555c1ef2a6665b730b49aed886f08aaac4deb91",
+    "templates/catalog/release_compare.html": "12e3d26802455432b26cac415e40f2d25bc8ddcf190308fd162c22cbd0fd7c9b",
+    "tests/test_catalog_web.py": "3a030a54e1b9135abdff71f443e37e083a219391378e9459b6a4644298c35d53"
+  },
+  "implemented": [
+    "Acceleration name/alias search and pagination",
+    "Optional separate rows for both methods with the existing binary-first one-row default retained",
+    "Filtered selection CSV retaining full matching scope and compiled provenance columns",
+    "Exact acceleration strings on list pages without float rounding",
+    "Coverage pagination with complete unchanged selection CSV scope",
+    "Release-comparison name search, pagination and literal recorded-row difference filter",
+    "Details/provenance for acceleration-only pulsars without mutation of timing counts"
+  ],
+  "live_selection_export_check_sha256": "6d614093f7770f17f69fa9c78c9f6222ba0e458d3b115dba1df2964d710eb9c4",
+  "scope": "Read-only display/navigation of compiled data; no source collection, fit adoption, scientific recalculation or public deployment.",
+  "snapshot": "build/november-sources-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "status": "compiled_catalog_navigation_verified",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 59
+  },
+  "web_check": {
+    "counts": {
+      "catalog_pages": 11,
+      "comparison_pages": 1022,
+      "correlation_evidence_exports": 151,
+      "correlation_pages": 151,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "sha256": "c7357b2e912086c9aaa80668b5d2d1c64a9ea140d28d754b3232b8bbaa1a835d",
+    "status": "passed"
+  }
+}

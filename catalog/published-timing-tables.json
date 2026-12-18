@@ -1,0 +1,79 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0218+4232",
+      "publication": "https://doi.org/10.3847/1538-4357/ad28b2",
+      "artifact_url": "https://arxiv.org/html/2402.08188#S4",
+      "table": "Section IV.2.1",
+      "columns": [{"label": "CHIME–IPTA cross-epoch comparison"}],
+      "context": {"scope": "Comparison of the CHIME timing period with the Shapiro-delay IPTA model. The derivative is estimated from the period change divided by the ascending-node epoch difference."},
+      "rows": [
+        ["PBDOT", "s/s", {"reported": "0.14(2)e-12", "role": "derived_cross_epoch"}],
+        ["DIST_PBDOT", "kpc", {"reported": "6.7 ± 1.0", "role": "derived", "note": "Depends on the same cross-epoch orbital derivative and is not an independent distance constraint."}]
+      ]
+    },
+    {
+      "pulsar": "J0348+0432",
+      "publication": "https://doi.org/10.3847/2041-8213/adc25e",
+      "artifact_url": "https://arxiv.org/html/2412.02850v1#S3",
+      "table": "Section III",
+      "columns": [{"label": "External astrometry and distance evidence"}],
+      "context": {"scope": "External measurements discussed in Section III and kept separately from the timing fits in Table 1."},
+      "rows": [
+        ["PX", "mas", {"reported": "-0.035 ± 0.784", "role": "external_gaia_companion_astrometry", "note": "Gaia DR3 source 3273288485744249344 as identified in footnote 5."}],
+        ["DIST", "kpc", {"reported": "2.1(1)", "role": "external_optical_distance", "note": "Antoniadis et al. 2013 (https://doi.org/10.1126/science.1233232). Saffer et al. used this distance for their kinematic calculation."}]
+      ]
+    },
+    {
+      "pulsar": "J0348+0432",
+      "publication": "https://doi.org/10.3847/2041-8213/adc25e",
+      "artifact_url": "https://arxiv.org/html/2412.02850v1#S3",
+      "table": "Table 1",
+      "columns": [
+        {"label": "Our Values"},
+        {"label": "Antoniadis et al.", "antecedent_publication": "https://doi.org/10.1126/science.1233232"},
+        {"label": "CHIME Only"}
+      ],
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "03:48:43.638483(11)", "03:48:43.639000(4)", "03:48:43.64173(25)"],
+        ["DECJ", "d:m:s (J2000)", "+04:32:11.45456(49)", "+04:32:11.4580(2)", "+04:32:11.4626(96)"],
+        ["PMRA", "mas/yr", "4.12(7)", "4.04(16)", "3.0(32)"],
+        ["PMDEC", "mas/yr", "1.12(24)", "3.5(6)", "-6(8)"],
+        ["F0", "Hz", "25.5606365999036(9)", "25.5606361937675(4)", "25.560636547705(12)"],
+        ["F1", "Hz/s", "-1.57323(18)e-16", "-1.5729(3)e-16", "-1.5696(35)e-16"],
+        ["DM", "pc cm^-3", "40.46329(9)", "40.46313(11)", null],
+        ["BINARY", null, "ELL1", "ELL1", "ELL1"],
+        ["PB", "day", "0.102424061371(9)", "0.102424062722(7)", "0.1024240608(5)"],
+        ["PBDOT", "s/s", "-2.17(7)e-13", "-2.73(45)e-13", "-5(12)e-13"],
+        ["A1", "light-second", "0.14098106(33)", "0.14097938(7)", "0.140982(5)"],
+        ["TASC", "MJD", "54889.70532365(6)", "56000.084771047(11)", "54889.70513(15)"],
+        ["EPS1", null, "4.6(1)e-6", "1.9(10)e-6", "0.00010(5)"],
+        ["EPS2", null, "0.3(10)e-6", "1.4(10)e-6", "2(5)e-5"],
+        ["MASS_RATIO", null, null, "11.70(13)", null],
+        ["P0", "ms", {"reported": "39.1226562801558(13)", "role": "derived"}, {"reported": "39.1226569017806(5)", "role": "derived"}, {"reported": "39.122656360050(18)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "2.40795(28)e-19", "role": "derived"}, {"reported": "2.4073(4)e-19", "role": "derived"}, {"reported": "2.402(5)e-19", "role": "derived"}],
+        ["ECC", null, {"reported": "4.7(10)e-6", "role": "derived"}, null, {"reported": "0.00010(5)", "role": "derived"}]
+      ]
+    },
+    {
+      "pulsar": "J0952-0607",
+      "publication": "https://doi.org/10.3847/1538-4357/ab357e",
+      "artifact_url": "https://arxiv.org/html/1905.11352v2#S3.SS2",
+      "table": "Table 2",
+      "context": {"EPHEM": "DE405", "UNITS": "TDB", "uncertainty": "Parentheses denote statistical 1 sigma uncertainties"},
+      "columns": [{"label": "Gamma-ray"}, {"label": "Radio"}],
+      "rows": [
+        ["TIMING_SPAN", "MJD", "55750–58289", "57759–58555"],
+        ["PEPOCH", "MJD", "57980", "57980"],
+        ["RAJ", "h:m:s (J2000)", "09:52:08.322(2)", "09:52:08.32141(5)"],
+        ["DECJ", "d:m:s (J2000)", "-06:07:23.51(4)", "-06:07:23.490(2)"],
+        ["F0", "Hz", "707.3144458307(7)", "707.31444583103(6)"],
+        ["F1", "Hz/s", "-2.382(8)e-15", "-2.388(4)e-15"],
+        ["DM", "pc cm^-3", null, "22.411533(11)"],
+        ["PB", "day", "0.267461034(7)", "0.2674610347(5)"],
+        ["A1", "light-second", {"reported": "0.0626670", "role": "fixed", "source_column": "Radio"}, "0.0626670(9)"],
+        ["TASC", "MJD", {"reported": "57980.4479516", "role": "fixed", "source_column": "Radio"}, "57980.4479516(5)"]
+      ]
+    }
+  ]
+}

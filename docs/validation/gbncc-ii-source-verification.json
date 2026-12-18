@@ -1,0 +1,360 @@
+{
+  "publication": "https://doi.org/10.3847/1538-4357/aab61d",
+  "paper": "https://pure.manchester.ac.uk/ws/files/69962372/Kawash_2018_ApJ_857_131.pdf",
+  "table_locators": {
+    "positions": "Table 1, journal page 4 (PDF page 5)",
+    "epoch": "Table 2, journal page 5 (PDF page 6)"
+  },
+  "verified": [
+    {
+      "path": "J0557-2948_kawash+18.par",
+      "declared_names": [
+        "0557-29"
+      ],
+      "sha256": "e630697643a03c5deddc4edf1bcc072722de75401128e4eea0555ed4b6e44278",
+      "git_blob_sha1": "b386616414fb9eeb0ce12fef85b0ba9030d5531c",
+      "pulsar": "J0557-2948",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "05:57:32.9995(7)",
+          "original": {
+            "line": 2,
+            "value_token": "05:57:32.99948595",
+            "trailing_tokens": [
+              "1",
+              "0.00068889"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "-29:48:16.804(7)",
+          "original": {
+            "line": 3,
+            "value_token": "-29:48:16.8044195",
+            "trailing_tokens": [
+              "1",
+              "0.0074690"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57381",
+          "original": {
+            "line": 7,
+            "value_token": "57381.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    },
+    {
+      "path": "J0930-2301_kawash+18.par",
+      "declared_names": [
+        "0930-22"
+      ],
+      "sha256": "98626f5156dc809869169df3270d988c43c8727fd4968b7f291ee951e422f04a",
+      "git_blob_sha1": "cd0dbc0b0587468703a6d5d681add556bac18246",
+      "pulsar": "J0930-2301",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "09:30:02.82(8)",
+          "original": {
+            "line": 2,
+            "value_token": "09:30:02.81817772",
+            "trailing_tokens": [
+              "1",
+              "0.07516380"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "-23:01:45(1)",
+          "original": {
+            "line": 3,
+            "value_token": "-23:01:45.3610066",
+            "trailing_tokens": [
+              "1",
+              "1.4283026"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57254",
+          "original": {
+            "line": 7,
+            "value_token": "57254.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    },
+    {
+      "path": "J1116-2444_kawash+18.par",
+      "declared_names": [
+        "1115-24"
+      ],
+      "sha256": "f2bc80a7ea821e62c50a92dfdb8e3a66044250713eec75149f53e8eddad588aa",
+      "git_blob_sha1": "e1a2646dda551315523665904f2da71f18eacfd9",
+      "pulsar": "J1116-2444",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "11:16:23.26(3)",
+          "original": {
+            "line": 2,
+            "value_token": "11:16:23.26283251",
+            "trailing_tokens": [
+              "1",
+              "0.03412346"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "-24:44:56.1(5)",
+          "original": {
+            "line": 3,
+            "value_token": "-24:44:56.0819314",
+            "trailing_tokens": [
+              "1",
+              "0.4907540"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57513",
+          "original": {
+            "line": 7,
+            "value_token": "57513.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    },
+    {
+      "path": "J1336-2522_kawash+18.par",
+      "declared_names": [
+        "1336-25"
+      ],
+      "sha256": "18ada53eb9844b3943416f892a0f6e567f2cc55b727caa800efa04f2d694b71d",
+      "git_blob_sha1": "fd638b035e9315c37732e29a4cfd24e44004565f",
+      "pulsar": "J1336-2522",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "13:36:20.84(2)",
+          "original": {
+            "line": 2,
+            "value_token": "13:36:20.84197716",
+            "trailing_tokens": [
+              "1",
+              "0.02208328"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "-25:22:01.6(5)",
+          "original": {
+            "line": 3,
+            "value_token": "-25:22:01.6479676",
+            "trailing_tokens": [
+              "1",
+              "0.4930185"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57514",
+          "original": {
+            "line": 7,
+            "value_token": "57514.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    },
+    {
+      "path": "J1806+2819_kawash+18.par",
+      "declared_names": [
+        "1806+28"
+      ],
+      "sha256": "8c7c72fcb9a9951501c5c982598d211f1b7a2369392997ae87665cb42369b047",
+      "git_blob_sha1": "fb2d208bca8fd6209aed2f759fc9fd52455f3f76",
+      "pulsar": "J1806+2819",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "18:06:25.0658(5)",
+          "original": {
+            "line": 2,
+            "value_token": "18:06:25.06581066",
+            "trailing_tokens": [
+              "1",
+              "0.00048815"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "28:19:01.115(5)",
+          "original": {
+            "line": 3,
+            "value_token": "28:19:01.1152614",
+            "trailing_tokens": [
+              "1",
+              "0.0054146"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57004",
+          "original": {
+            "line": 7,
+            "value_token": "57004.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    },
+    {
+      "path": "J1929+3817_kawash+18.par",
+      "declared_names": [
+        "1929+38"
+      ],
+      "sha256": "620ea30012aacc56e60eda65a5ed7b3dbcd08059d180632f869118a61a57f490",
+      "git_blob_sha1": "0110c49d200224515d03bc5cc111de3ac8a53e3a",
+      "pulsar": "J1929+3817",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "19:29:07.014(5)",
+          "original": {
+            "line": 2,
+            "value_token": "19:29:07.01420028",
+            "trailing_tokens": [
+              "1",
+              "0.00471461"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "38:17:57.5(1)",
+          "original": {
+            "line": 3,
+            "value_token": "38:17:57.4731545",
+            "trailing_tokens": [
+              "1",
+              "0.1256559"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57545",
+          "original": {
+            "line": 7,
+            "value_token": "57545.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    },
+    {
+      "path": "J1954+3852_kawash+18.par",
+      "declared_names": [
+        "1954+38"
+      ],
+      "sha256": "17e325f7ea1ec0302854d17afa22f0f4c946b19f6598d113c0cfa337184c10d7",
+      "git_blob_sha1": "e8c547249f274e9417eb6df98debe13ceb4b6a2d",
+      "pulsar": "J1954+3852",
+      "comparisons": [
+        {
+          "parameter": "RAJ",
+          "reported": "19:54:01.083(4)",
+          "original": {
+            "line": 2,
+            "value_token": "19:54:01.08261558",
+            "trailing_tokens": [
+              "1",
+              "0.00384319"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "DECJ",
+          "reported": "38:52:15.88(5)",
+          "original": {
+            "line": 3,
+            "value_token": "38:52:15.8792969",
+            "trailing_tokens": [
+              "1",
+              "0.0538851"
+            ]
+          },
+          "matches_printed_precision": true
+        },
+        {
+          "parameter": "PEPOCH",
+          "reported": "57485",
+          "original": {
+            "line": 7,
+            "value_token": "57485.000000",
+            "trailing_tokens": []
+          },
+          "matches_printed_precision": true
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "path": "J1234-3630_kawash+18.par",
+      "declared_names": [
+        "J1235-36"
+      ],
+      "sha256": "a6531fb1066f8f48696d18812b5f02ff32c116686c8d2e05a09827996fdbd7be",
+      "git_blob_sha1": "7eca01da5a8b9ca31d1ebf7d86508cbe46b64c97",
+      "reason": "Unverified position/model association; do not canonicalize from filename alone."
+    },
+    {
+      "path": "J2154-2812_kawash+18.par",
+      "declared_names": [
+        "2152-28"
+      ],
+      "sha256": "ca5ca24f735d40884986776c549696a1af53d343f1dde94493f2b931b37a6f5c",
+      "git_blob_sha1": "291a273b3089faed377a923911fdcdb37f05c9cb",
+      "reason": "Unverified position/model association; do not canonicalize from filename alone."
+    }
+  ],
+  "scope": "Identity checks only. Several archived files declare CLK UNCORR despite the paper describing TT(BIPM); retain declarations and require compatibility review before calculations. No time conversion or fit adoption."
+}

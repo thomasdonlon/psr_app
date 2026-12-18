@@ -1,17 +1,23 @@
 from flask import Flask, render_template, request, jsonify
-from flask_wtf.csrf import CSRFProtect
 from config import Config
-from database.models import db, Pulsar
-from database.db_setup import init_db
-from science.acceleration import AccelerationCalculator
-from science.plotting import create_galaxy_plots
-from science.gpr_field import GPRFieldMapper
 import os
 import logging
 
 def create_app(config_class=Config):
     app = Flask(__name__)
     app.config.from_object(config_class)
+    if app.config.get("TIMING_INVENTORY"):
+        from catalog.web import register_catalog
+
+        register_catalog(app)
+        return app
+
+    from flask_wtf.csrf import CSRFProtect
+    from database.models import db, Pulsar
+    from database.db_setup import init_db
+    from science.acceleration import AccelerationCalculator
+    from science.plotting import create_galaxy_plots
+    from science.gpr_field import GPRFieldMapper
     
     # Initialize extensions
     db.init_app(app)
@@ -175,6 +181,13 @@ def create_app(config_class=Config):
     
     return app
 
+def create_catalog_app(config_class=Config):
+    """Public read-only entry point: never fall back to live legacy calculations."""
+    if not getattr(config_class, 'TIMING_INVENTORY', None):
+        raise ValueError('PSR_TIMING_INVENTORY is required for the compiled catalog host')
+    return create_app(config_class)
+
+
 if __name__ == '__main__':
     app = create_app()
-    app.run(debug=True)
+    app.run()

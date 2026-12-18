@@ -1,0 +1,46 @@
+{
+  "tables": [
+    {
+      "pulsar": "J1910-5320",
+      "publication": "https://doi.org/10.1093/mnras/stae211",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3570822_5/component/file_3592466/content#page=4",
+      "table": "Table 1",
+      "columns": [{"label": "MeerKAT and Parkes radio timing (BTX)"}],
+      "context": {
+        "astrometry": "The authors adopted Gaia DR3 companion astrometry. The signed parallax and marginal uncertainty are preserved as published.",
+        "orbital_variability": "Section 2.1 describes ascending-node deviations and the use of multiple orbital-frequency derivatives in the BTX fit.",
+        "uncertainty": "Parenthetical values give 1-sigma uncertainties on the last printed digits."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", {"reported": "19:10:49.12053(1)", "role": "adopted_external_astrometry", "note": "Gaia DR3 companion astrometry."}],
+        ["DECJ", "d:m:s (J2000)", {"reported": "-53:20:57.1205(2)", "role": "adopted_external_astrometry", "note": "Gaia DR3 companion astrometry."}],
+        ["PMRA", "mas/yr", {"reported": "1.7 ± 0.2", "role": "adopted_external_astrometry", "note": "Gaia DR3 companion astrometry."}],
+        ["PMDEC", "mas/yr", {"reported": "-6.8 ± 0.2", "role": "adopted_external_astrometry", "note": "Gaia DR3 companion astrometry."}],
+        ["PX", "mas", {"reported": "-0.42 ± 0.26", "role": "adopted_external_astrometry", "note": "Gaia DR3 companion astrometry."}],
+        ["POSEPOCH", "MJD", {"reported": "57388.0", "role": "adopted_external_astrometry", "note": "Gaia DR3 companion astrometry."}],
+        ["EPHEM", null, "DE421"],
+        ["UNITS", null, "TDB"],
+        ["DATA_SPAN", "MJD", "59759.8–59978.5"],
+        ["PEPOCH", "MJD", "59760"],
+        ["NTOA", null, "939"],
+        ["RMS", "microsecond", "5.07"],
+        ["REDUCED_CHI2", null, "2.1"],
+        ["F0", "Hz", "428.7490184657(3)"],
+        ["F1", "Hz/s", "-6.80(7)e-15"],
+        ["DM", "pc cm^-3", "24.42"],
+        ["BINARY", null, "BTX"],
+        ["FB0", "Hz", "3.32132606(1)e-5"],
+        ["FB1", "Hz/s", "-3.45(4)e-18"],
+        ["FB2", "Hz/s^2", "1.85(4)e-25"],
+        ["A1", "light-second", "0.969183(6)"],
+        ["TASC", "MJD", "59759.9208124(3)"],
+        ["P0", "ms", {"reported": "2.33236685551(2)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "3.70(4)e-20", "role": "derived"}],
+        ["PB", "day", {"reported": "0.348477501(1)", "role": "derived"}],
+        ["EDOT", "erg/s", {"reported": "1.15e35", "role": "derived"}],
+        ["BSURF", "G", {"reported": "3.0e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "2.2e5", "role": "derived"}]
+      ]
+    }
+  ]
+}

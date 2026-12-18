@@ -1,0 +1,26 @@
+{% extends 'catalog/base.html' %}
+{% block title %}Correlation evidence · {{ name }}{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>Correlation evidence · {{ name }}</h1>
+<p><a href="{{ url_for('catalog_pulsar', name=name) }}">Pulsar details</a> · <a href="{{ url_for('catalog_matrix_evidence', name=name, number=number) }}">Download indexed evidence JSON</a> · <a href="{{ url_for('catalog_matrix_model', name=name, number=number) }}">Exact embedded model</a></p>
+<p>This product belongs to its embedded timing model. Matching a pulsar name alone does not establish compatibility with another fit. The compiled index contains selected coefficients; the full matrix remains in the source archive.</p>
+<dl><dt>Archive member</dt><dd><code>{{ matrix.matrix_path }}</code></dd><dt>Dimensions</dt><dd>{{ matrix.shape|join(' × ') }}</dd>
+{% if matrix.matrix_sha256 %}<dt>Matrix SHA-256</dt><dd><code>{{ matrix.matrix_sha256 }}</code></dd>{% endif %}
+<dt>Embedded model SHA-256</dt><dd><code>{{ matrix.embedded_model.sha256 }}</code></dd></dl>
+<p><a href="{{ matrix.embedded_model.source.publication }}">Publication</a> · <a href="{{ matrix.embedded_model.source.artifact_url }}">Original archive</a></p></section>
+{% if matrix.matrix_parameters %}<section><h2>Archived parameter labels and scales</h2>
+<p>Scales and units are reproduced from the compiled artifact index without conversion or reinterpretation.</p>
+<div class="table-scroll"><table><thead><tr><th>Parameter label</th><th>Archived scale (sigma)</th><th>Archived units</th></tr></thead><tbody>
+{% for parameter in matrix.matrix_parameters %}<tr><th scope="row"><code>{{ parameter.label }}</code></th><td><code>{{ parameter.sigma }}</code></td><td>{{ parameter.units }}</td></tr>{% endfor %}
+</tbody></table></div></section>{% endif %}
+{% if matrix.tracked_coefficients %}<section><h2>Selected correlation coefficients</h2>
+<div class="table-scroll"><table><thead><tr><th>Parameter pair</th><th>Coefficient</th></tr></thead><tbody>{% for coefficient in matrix.tracked_coefficients %}<tr><th scope="row">{{ coefficient.parameters|join(' / ') }}</th><td><code>{{ coefficient.coefficient }}</code></td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+{% if matrix.packaged_model_comparison %}<section><h2>Standalone model comparison</h2>
+<p>The index separately compares the packaged standalone model with this embedded model. Token equality does not establish statistical independence.</p>
+<pre class="provenance-json">{{ matrix.packaged_model_comparison|tojson(indent=2) }}</pre></section>{% endif %}
+{% if matrix.matrix_diagnostics %}<details><summary>Recorded numerical checks</summary><pre class="provenance-json">{{ matrix.matrix_diagnostics|tojson(indent=2) }}</pre></details>{% endif %}
+<section><h2>Embedded timing-model fields</h2><div class="table-scroll"><table><thead><tr><th>Parameter</th><th>Value token</th><th>Fit/error tokens</th><th>File line</th></tr></thead><tbody>
+{% for parameter, hits in model_fields.items() %}{% for hit in hits %}<tr><th scope="row"><code>{{ parameter }}</code></th><td><code>{{ hit.value_token }}</code></td><td><code>{{ hit.trailing_tokens|join(' ') or '—' }}</code></td><td>{{ hit.line }}</td></tr>{% endfor %}{% endfor %}
+</tbody></table></div></section>
+<footer>Timing inventory SHA-256 <code>{{ snapshot_id }}</code></footer>
+{% endblock %}

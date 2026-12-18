@@ -1,0 +1,30 @@
+[
+  {
+    "pulsar": "J1652-4838",
+    "fit": {
+      "publication": "https://doi.org/10.1093/mnras/stae2572",
+      "member": "partim/J1652-4838.par",
+      "sha256": "a025f99cd3d8887e4eeb87e02302834a1c245215121dceb1b7fea278009faa74"
+    },
+    "companion_type": "unclassified"
+  },
+  {
+    "pulsar": "J1431-5740",
+    "fit": {
+      "publication": "https://doi.org/10.1093/mnras/stae2572",
+      "member": "partim/J1431-5740.par",
+      "sha256": "90abd87efede51cf2d5162401e62aebe143db77395508d1933d185cd734b9799"
+    },
+    "companion_type": "unclassified"
+  },
+  {
+    "pulsar": "J1446-4701",
+    "fit": {
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "member": "J1446-4701.par",
+      "sha256": "4580f8b8818519d8cd6b32aafe3b76e88ed7590812c6c1049edf1a4fb07ac2e9"
+    },
+    "companion_type": "light_companion",
+    "companion_evidence": "https://doi.org/10.1088/0004-637X/814/2/90"
+  }
+]

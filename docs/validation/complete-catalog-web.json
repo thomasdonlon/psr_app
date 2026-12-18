@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "catalog_pages": 4,
+    "exact_par_downloads": 2468,
+    "solution_pages": 2599,
+    "timing_csvs": 923
+  },
+  "failures": [],
+  "flask_version": "3.1.3",
+  "generator_sha256": "307b57da6ebc87e50b0e63811c9620e492a615d9312bdc0063c5ad0e125d457b",
+  "python_version": "3.14.5",
+  "scope": "Local source rendering and exact downloads; not acceleration validation or scientific adoption.",
+  "status": "passed",
+  "timing_sha256": "d624f5365d572db28477d54f1d59cf59b98d87be2250992bc44d5faa225bbcf3"
+}

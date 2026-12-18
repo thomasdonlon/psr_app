@@ -1,0 +1,56 @@
+{
+  "correlations": {
+    "archive": "nanograv-15yr-v2.1.0.tar.gz",
+    "manifest": "nanograv-15yr-v2.1.0.json"
+  },
+  "lineage": "j1909-field-lineage.json",
+  "publication_status": "publication-status.json",
+  "release_manifests": [
+    "47-tuc-c.json",
+    "47-tuc-timing.json",
+    "epta-dr2.json",
+    "inpta-dr1.json",
+    "inpta-dr2-pilot.json",
+    "ipta-dr2.json",
+    "meerkat-pta-4.5yr.json",
+    "meertime-tpa-2024.json",
+    "nanograv-15yr-v1.0.1.json",
+    "nanograv-15yr-v2.1.0.json",
+    "ppta-dr3.json",
+    "fermi-3pc-timing.json",
+    "trapum-uhf-supplement.json",
+    "gbncc-iii.json",
+    "gbncc-vii-originals.json",
+    "gbncc-viii-originals.json",
+    "gbncc-iv.json",
+    "gbncc-vi.json",
+    "gbncc-ix.json",
+    "gbncc-ii.json",
+    "scope-2026-original.json"
+  ],
+  "roster": {
+    "archive": "psr-atnf.tar.gz",
+    "manifest": "atnf-2.9.0.json"
+  },
+  "tables": [
+    "gbncc-viii-timing-tables.json",
+    "htru-xvi-timing-tables.json",
+    "published-timing-tables.json",
+    "relativistic-binary-timing-tables.json",
+    "reference-gap-tables.json",
+    "fast-followup-tables.json",
+    "fast-gpps-viii-tables.json",
+    "j1231-timing-tables.json",
+    "j0437-timing-tables.json",
+    "j0610-timing-tables.json",
+    "bak-nielsen-2020-timing-tables.json",
+    "trapum-uhf-timing-tables.json",
+    "j1910-timing-tables.json",
+    "ngc6517-timing-tables.json",
+    "m3-timing-tables.json",
+    "terzan5-2024-timing-tables.json",
+    "m62-2024-timing-tables.json",
+    "gbncc-vii-j0405-timing-table.json",
+    "november-2026-timing-tables.json"
+  ]
+}

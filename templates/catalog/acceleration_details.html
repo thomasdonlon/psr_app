@@ -1,0 +1,38 @@
+<section class="acceleration-details" aria-labelledby="acceleration-details-heading">
+  <h2 id="acceleration-details-heading">Accelerations and provenance</h2>
+  <p>Each estimate retains its own recorded inputs and status. Selecting another timing record does not change those inputs.</p>
+  {% if accelerations %}
+  {% for estimate in accelerations %}
+  <article class="acceleration-card">
+    <h3>{{ estimate.method|capitalize }} · {{ estimate.version }}</h3>
+    <dl>
+      <dt>Line-of-sight acceleration (mm/s/yr)</dt><dd><code>{{ estimate.acceleration if estimate.acceleration != '' else 'Unavailable' }}</code></dd>
+      <dt>Recorded uncertainty (mm/s/yr)</dt><dd><code>{{ estimate.uncertainty if estimate.uncertainty != '' else 'Unavailable' }}</code></dd>
+      <dt>Status</dt><dd>{{ estimate.status or 'Not supplied' }}{% if estimate.excluded %} · Excluded from Galactic sample{% endif %}</dd>
+    </dl>
+    {% if estimate.source %}<p>Reported by <a href="{{ estimate.source.publication }}">Donlon et al.</a> · <a href="{{ estimate.source.dataset }}">Source dataset</a></p>{% endif %}
+    {% if estimate.fit_number %}<p><a href="{{ url_for('catalog_pulsar', name=name, solution=estimate.fit_number) }}">Exact source timing record</a> · Identity matched by source and record fingerprint.</p>{% endif %}
+    {% if estimate.position %}<details open><summary>Recorded position</summary><dl>{% for coordinate in estimate.position %}<dt>{{ coordinate.label }}{% if coordinate.units %} ({{ coordinate.units }}){% endif %}</dt><dd><code>{{ coordinate.value }}</code></dd>{% endfor %}</dl></details>{% endif %}
+    {% if estimate.components %}
+    <details open><summary>Recorded components and correction inputs</summary>
+      <div class="table-scroll"><table><thead><tr><th>Component</th><th>Value</th><th>Units</th></tr></thead><tbody>
+      {% for component in estimate.components %}<tr><th scope="row">{{ component.label }}</th><td><code>{{ component.value }}</code></td><td>{{ component.units or '—' }}</td></tr>{% endfor %}
+      </tbody></table></div>
+      <p class="metadata">Period-derivative contributions are shown in their recorded units. Missing components are not reconstructed from other timing fits.</p>
+    </details>
+    {% else %}<p class="metadata">Correction components are not supplied by this compiled acceleration record.</p>{% endif %}
+    {% if estimate.provenance_display %}<details><summary>Source fit, inputs and calculation provenance</summary><pre class="provenance-json">{{ estimate.provenance_display }}</pre></details>{% endif %}
+    {% if estimate.context %}<details><summary>Recorded scientific context</summary><pre class="provenance-json">{{ estimate.context }}</pre></details>{% endif %}
+    {% if estimate.joint %}<details open><summary>Compiled joint-uncertainty summary</summary>
+      <p>Status: {{ estimate.joint.status }}{% if estimate.joint.reason %} · {{ estimate.joint.reason }}{% endif %}</p>
+      {% if estimate.joint.model %}<p class="metadata">Recorded model: {{ estimate.joint.model }}</p>{% endif %}
+      {% for group in estimate.joint.groups %}<div class="table-scroll"><table><thead><tr><th>Stored quantity (units in label)</th>{% for quantile in group.quantiles %}<th>Quantile {{ quantile }}</th>{% endfor %}</tr></thead><tbody>
+        {% for quantity, values in group.rows.items() %}<tr><th scope="row">{{ quantity }}</th>{% for value in values %}<td><code>{{ value }}</code></td>{% endfor %}</tr>{% endfor %}
+      </tbody></table></div>{% endfor %}
+      {% if estimate.joint.record_display %}<details><summary>Complete stored interval metadata</summary><pre class="provenance-json">{{ estimate.joint.record_display }}</pre></details>{% endif %}
+    </details>{% endif %}
+    <p><a href="{{ url_for('catalog_acceleration_provenance', name=name, method=estimate.method) }}">Download {{ estimate.method }} provenance JSON</a></p>
+  </article>
+  {% endfor %}
+  {% else %}<p>No acceleration estimate is present in the configured compiled dataset for this pulsar.</p>{% endif %}
+</section>

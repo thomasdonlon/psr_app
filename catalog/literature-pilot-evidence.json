@@ -1,0 +1,24 @@
+[
+  {
+    "pulsar": "J0348+0432",
+    "publication": "https://doi.org/10.3847/2041-8213/adc25e",
+    "locator": "https://arxiv.org/html/2412.02850#S3",
+    "timing_data": "Table 1",
+    "variants": ["combined", "archival Antoniadis et al. values", "CHIME-only"],
+    "status": "verified_table"
+  },
+  {
+    "pulsar": "J0952-0607",
+    "publication": "https://doi.org/10.3847/1538-4357/ab357e",
+    "locator": "https://arxiv.org/html/1905.11352#S3.SS2",
+    "timing_data": "Table 2",
+    "variants": ["gamma-ray", "radio"],
+    "status": "verified_table"
+  },
+  {
+    "pulsar": "J0024-7204C",
+    "locator": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/",
+    "manifest": "catalog/47-tuc-c.json",
+    "status": "indexed_timing_files"
+  }
+]

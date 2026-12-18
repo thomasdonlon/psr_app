@@ -1,0 +1,1454 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0032+6946",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "27.171119572492(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-2.65006(3)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56736"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "55169–58303"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "19.1"
+        ],
+        [
+          "NTOA",
+          null,
+          "1430"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.08"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "00:32:41.2477(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+69:46:28.047(2)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "2.8",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "2.3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "79.9988(2)"
+        ],
+        [
+          "FB0",
+          "Hz",
+          "2.193632768(6)e-8"
+        ],
+        [
+          "A1",
+          "light-second",
+          "178.674768(3)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "56399.134959(4)"
+        ],
+        [
+          "EPS1",
+          null,
+          "0.00028554(2)"
+        ],
+        [
+          "EPS2",
+          null,
+          "-0.00044865(3)"
+        ],
+        [
+          "PB",
+          "day",
+          {
+            "reported": "527.621316(2)",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J0141+6303",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "21.42232445491(4)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-7.65(2)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57431"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57072–57789"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "75.1"
+        ],
+        [
+          "NTOA",
+          null,
+          "122"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.03"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "01:41:45.761(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+63:03:49.445(9)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "44.3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "8.8",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "272.762(2)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J0214+5222",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "40.691271761863(5)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.9002(7)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56974"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "55353–58594"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "77.8"
+        ],
+        [
+          "NTOA",
+          null,
+          "951"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.05"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "02:14:55.2746(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+52:22:40.907(3)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "1.0",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "1.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "22.0371(3)"
+        ],
+        [
+          "FB0",
+          "Hz",
+          "2.260385778(9)e-8"
+        ],
+        [
+          "A1",
+          "light-second",
+          "174.565762(5)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "56339.115121(4)"
+        ],
+        [
+          "EPS1",
+          null,
+          "-0.00271145(5)"
+        ],
+        [
+          "EPS2",
+          null,
+          "-0.00458640(6)"
+        ],
+        [
+          "XDOT",
+          "s/s",
+          "-2.1(6)e-13"
+        ],
+        [
+          "PB",
+          "day",
+          {
+            "reported": "512.039767(2)",
+            "role": "derived"
+          }
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "9(1)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "2(2)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J0636+5128",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "348.55923172059(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.262(8)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56712"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56027–57397"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "1.9"
+        ],
+        [
+          "NTOA",
+          null,
+          "1403"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.17"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "06:36:04.84705(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+51:28:59.9658(6)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "0.5",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "0.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "FB0",
+          "Hz",
+          "0.0001739119636(3)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.0089858(1)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "56711.9950666(4)"
+        ],
+        [
+          "EPS1",
+          null,
+          "1(2)e-5"
+        ],
+        [
+          "EPS2",
+          null,
+          "-1(2)e-5"
+        ],
+        [
+          "FB1",
+          "Hz/s",
+          "-7.1(7)e-20"
+        ],
+        [
+          "FB2",
+          "Hz/s^2",
+          "-2.4(8)e-27"
+        ],
+        [
+          "PB",
+          "day",
+          {
+            "reported": "0.0665513392(1)",
+            "role": "derived"
+          }
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "1.1(4)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-4.4(7)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J0957-0619",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "0.58014346794(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-5(1)e-17"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57220"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57071–57369"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "767.0"
+        ],
+        [
+          "NTOA",
+          null,
+          "67"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.07"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "09:57:08.12(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-06:19:37.5(9)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "1.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "2.5",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "27.3(1)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1239+3239",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "212.71645129924(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.752(5)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57733"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56054–59412"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "21.5"
+        ],
+        [
+          "NTOA",
+          null,
+          "283"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.13"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "12:39:27.3140(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+32:39:23.379(2)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "1.5",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "2.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "16.8590(1)"
+        ],
+        [
+          "FB0",
+          "Hz",
+          "2.833032117(4)e-6"
+        ],
+        [
+          "A1",
+          "light-second",
+          "2.371127(2)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "57730.0800015(9)"
+        ],
+        [
+          "EPS1",
+          null,
+          "5(2)e-6"
+        ],
+        [
+          "EPS2",
+          null,
+          "0(2)e-6"
+        ],
+        [
+          "PB",
+          "day",
+          {
+            "reported": "4.085401647(6)",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1327+3423",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "24.089008071282(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-7.514(3)e-17"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58067"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57079–59055"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "2.7"
+        ],
+        [
+          "NTOA",
+          null,
+          "1575"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.18"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "13:27:07.54861(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+34:23:37.6777(8)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "0.5",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "0.3",
+            "role": "derived"
+          }
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-8.2(2)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "4.3(4)"
+        ],
+        [
+          "PX",
+          "mas",
+          "4(1)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1434+7257",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "23.957175372381(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-3.1476(4)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56731"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "55196–58266"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "31.4"
+        ],
+        [
+          "NTOA",
+          null,
+          "351"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.11"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "14:33:59.7338(4)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+72:57:26.495(1)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "0.7",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "1.0",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "12.6118(1)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-4.5(9)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-7.6(6)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1505-2524",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "1.000750227637(9)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-9.812(6)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57077"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56754–57399"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "384.0"
+        ],
+        [
+          "NTOA",
+          null,
+          "588"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.13"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "15:05:22.529(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-25:24:50.1(1)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "1.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "3.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "44.79(2)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1530-2114",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "1.97887013684(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.817(1)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56994"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56588–57399"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "443.1"
+        ],
+        [
+          "NTOA",
+          null,
+          "62"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.04"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "15:30:43.00(4)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-21:14:21(2)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "1.6",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "2.6",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "37.95(1)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1816+4510",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "313.17493532200(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.2246(5)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56945"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "55508–58382"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "8.2"
+        ],
+        [
+          "NTOA",
+          null,
+          "749"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.45"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:16:35.9346(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+45:10:33.855(3)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "2.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "4.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "FB0",
+          "Hz",
+          "3.2070609894(7)e-5"
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.5954006(6)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "56945.0911546(2)"
+        ],
+        [
+          "EPS1",
+          null,
+          "8(2)e-6"
+        ],
+        [
+          "EPS2",
+          null,
+          "-1(2)e-6"
+        ],
+        [
+          "PB",
+          "day",
+          {
+            "reported": "0.36089348198(8)",
+            "role": "derived"
+          }
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "2(1)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-3(1)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1929+6630",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "1.24066854069(5)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.079(6)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57136"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56872–57399"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "289.2"
+        ],
+        [
+          "NTOA",
+          null,
+          "31"
+        ],
+        [
+          "EFAC",
+          null,
+          "0.96"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "19:29:07.22(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+66:30:56.0(1)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "4.3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "8.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "59.74(8)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J2145+2158",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "0.70472549203(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.105(2)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "56928"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56459–57397"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "1725.7"
+        ],
+        [
+          "NTOA",
+          null,
+          "60"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.48"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "21:45:04.24(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+21:58:10.9(3)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "2.8",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "5.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "44.3(1)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J2210+5712",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "0.48705587420(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.4(1)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57236"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57072–57399"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "953.0"
+        ],
+        [
+          "NTOA",
+          null,
+          "74"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.11"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "22:10:08.27(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+57:12:59.8(4)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "6.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "3.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "192.9(2)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J2354-2250",
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://arxiv.org/html/2305.13624v1",
+      "table": "Tables 4–9",
+      "columns": [
+        {
+          "label": "GBNCC VIII radio timing fit"
+        }
+      ],
+      "context": {
+        "scope": "Selected timing and astrometry fields from the survey tables. DM distances are model estimates."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "1.792046218541(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.287(1)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58207"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "56666–59748"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "286.1"
+        ],
+        [
+          "NTOA",
+          null,
+          "78"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.08"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "23:54:17.688(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-22:50:05.6(1)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "0.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "1.1",
+            "role": "derived"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "10.00(1)"
+        ]
+      ]
+    }
+  ]
+}

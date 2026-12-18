@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "exact_par_downloads": 39,
+    "pages": 170,
+    "timing_csvs": 145
+  },
+  "failures": [],
+  "scope": "Available-source audit; checks routing, rendering and exact timing downloads, not scientific eligibility.",
+  "status": "passed",
+  "timing_sha256": "d7e8f729895f7fea79743f616ed42d51863ea4353060b6325af01386386a6f61"
+}

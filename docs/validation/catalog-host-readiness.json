@@ -1,0 +1,10 @@
+{
+  "acceleration_dataset": "published_reference",
+  "active_acceleration_version": null,
+  "indexed_pulsars": 1022,
+  "mode": "compiled_catalog",
+  "retained_releases": 0,
+  "status": "ready",
+  "timing_inventory_sha256": "8f7779c2d1f3334cf07ee510f881758a5237eeb441190a40a54a21543282a9f9",
+  "timing_records": 2783
+}

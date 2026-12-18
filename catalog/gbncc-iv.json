@@ -1,0 +1,41 @@
+{
+  "releases": [
+    {
+      "root": "data-1af36acecb2e609e064d3d7bf870c9920241f574",
+      "archive": "gbncc-published-timing.tar.gz",
+      "archive_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "patterns": [
+        "J0038-2501_aloisi+19.par",
+        "J1916-2939_aloisi+19.par",
+        "J1949+3426_aloisi+19.par",
+        "J2356+2246_aloisi+19.par"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/ab0d21",
+      "artifact_url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574",
+      "version": "1af36acecb2e609e064d3d7bf870c9920241f574, Aloisi et al. 2019 collaboration timing files",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "source_evidence": {
+    "survey_page": "https://astro.phys.wvu.edu/GBNCC/",
+    "paper": "https://pure.uva.nl/ws/files/59248560/The_Green_Bank_North_Celestial_Cap_Pulsar_Survey_IV_arxiv.pdf",
+    "scope": "4 original files with source identity checks. Other model versions and printed tables remain separate evidence.",
+    "identity_basis": "Published Table 1 positions, epochs and TOA counts identify the four models. In particular, the repository filename J2356+2246 and embedded J2356+22 refer to the published J2355+2246 column (RA 23:55:49.8, DEC +22:46:17, epoch 57102, 34 TOAs). Archive bytes are unchanged.",
+    "time_system_note": "Archive files explicitly declare UNITS TCB and CLK TT(TAI). No conversion to printed period values or alternative time systems is performed."
+  },
+  "aliases": {
+    "J0038-2501": [
+      "J0038-25"
+    ],
+    "J1916-2939": [
+      "J1917-29"
+    ],
+    "J1949+3426": [
+      "J1950+34"
+    ],
+    "J2355+2246": [
+      "J2356+22",
+      "J2356+2246"
+    ]
+  }
+}

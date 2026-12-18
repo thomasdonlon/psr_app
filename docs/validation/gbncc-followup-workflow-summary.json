@@ -1,0 +1,70 @@
+{
+  "below_threshold_covered": 314,
+  "code_sha256": {
+    "catalog/build_snapshot.py": "39094c859407be442d7d99ad6662af08af6bdee85adfe8cce33deb6ab325c658",
+    "catalog/coverage_delta.py": "23c194d1f259154346bc064bd486d1d8a0c5bb8a6eaa258c4158c6b2f1f011cc",
+    "catalog/primary_review.py": "678a323336c9edfad83a17030f370d665029147edc179e14b725f42185671213",
+    "catalog/review_batch.py": "0375e21a1fffde2bce9889e51e3cc1934e932344a869831ebf8583ef61a57a57",
+    "catalog/snapshot_check.py": "645ef37dfb3503118689d7ec947f8ab7598a6d055848c8f32159b43b9ea71b21",
+    "catalog/web.py": "f9aa59078c978974db12aefb756c702a3eeb3c144c2dd0fec531dad3fd6415a9",
+    "catalog/web_check.py": "a0576d1553de38c9f3c8411032678ad5fd147d365092fcc5ce286786d9943b02",
+    "database/timing_inventory.py": "2ba091c14da966d93cc544fb6a93e577ff8cd0002e100c1c2a73a4fe62c5112d"
+  },
+  "indexed_pulsars": 1006,
+  "newly_covered_below_threshold": [
+    "J0038-2501",
+    "J1602-1009",
+    "J1759+5036",
+    "J1806+2819",
+    "J1948-2730",
+    "J2038+3447"
+  ],
+  "orbital_diagnostic": {
+    "intact_fits": 89,
+    "report_sha256": "3bba46412a1fef19f84f084d66551e1d938b31981bc42a7361faa7cb867c73e4",
+    "systems": 13
+  },
+  "pending_paper_ix_identity_associations": 47,
+  "primary_review": "build/gbncc-followup-reviewed-context-2026-11-30.json",
+  "primary_review_sha256": "bcb2a1b476e377a1e3c3854f32b4e5e5b28800ef012012d48623a3ff452b6477",
+  "publication_table_columns": 132,
+  "registered_artifacts_available": 91,
+  "remaining_below_threshold_gaps": 293,
+  "reused_rule_approvals": 8,
+  "review_packet": "build/gbncc-followup-review-packet-2026-11-30",
+  "review_packet_files_sha256": {
+    "decisions.csv": "dc1a912522ae8019c839988e806f1e4aaa35d9cb4792f895f846bcfd7a3195d7",
+    "fit-proposals.json": "58157e1b42db0797bd72d211a094d75035e12382754f18740ed46b711c99cee1",
+    "grouped-review.json": "3852549e8aa2fbf63234d0cb7b9d991843345f5850903ae03cbaaf8c28964460",
+    "packet.json": "9214e11748eb499325ce65d3f73fa76b6c6f58cf7338ff3d9b46b38d557e25f6",
+    "rule-approvals.json": "959bcdc722e0aa0d7b555acd223f5e17138dbc50e51561eb39c75f2307b84f05",
+    "rule-decisions.json": "959bcdc722e0aa0d7b555acd223f5e17138dbc50e51561eb39c75f2307b84f05",
+    "sample-review.json": "70b7278a82d13ff224cf8c1966626ea8010170d1080adb22fa0f9edce2ab2272"
+  },
+  "scope": "Original source ingestion, existing-rule review preparation and software integrity. No new fit adoption, time-system conversion, scientific eligibility change, calibration refit or acceleration release.",
+  "snapshot_directory": "build/gbncc-followup-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "615aa5157b43c3c61e8d8141a419fbdd16b1a0fffa64423a9fc60462eb27430b",
+  "status": "gbncc_followup_sources_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "passed": 31
+  },
+  "timing_files": 2631,
+  "validation_sha256": {
+    "gbncc-followup-coverage-delta.json": "677206701a1635507a726b755dadaf98f3a274a7208662775b3c1c73b6f928ce",
+    "gbncc-followup-preflight.json": "f1062dd0b043fb0a93e96af38e502495f70cbf252f1c67960cdaf42e80b1420e",
+    "gbncc-followup-snapshot-check.json": "d59efbca5d3d6551ec59aae200cbbd8027f18befffbf753c67fb7d5ff42219b2",
+    "gbncc-followup-source-verification.json": "a732d0e6dd3f5ea098ad97e3ef690f76f55e9a8b0d8224cf79d470f82c619cac",
+    "gbncc-followup-web-check.json": "854958d1689946a45512710276a9b65197e1dd38625fe8e098bec4082232a77d"
+  },
+  "web_check": {
+    "counts": {
+      "catalog_pages": 6,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2631,
+      "solution_pages": 2763,
+      "timing_csvs": 1006
+    },
+    "status": "passed"
+  }
+}

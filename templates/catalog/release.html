@@ -1,0 +1,11 @@
+{% extends 'catalog/base.html' %}
+{% block title %}{{ version }} · Releases{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>Release {{ version }}</h1>
+<p><a href="{{ url_for('catalog_releases') }}">All releases</a>{% if entry.active %} · Active release{% endif %}</p>
+<p>This compiled release retains its recorded review status. Availability here does not signify scientific approval.</p></section>
+<section><h2>Downloads</h2><ul>{% for filename in entry.files %}<li><a href="{{ url_for('catalog_release_file', version=version, filename=filename) }}">{{ filename }}</a></li>{% endfor %}</ul></section>
+{% if entry.dictionary %}<p><a href="{{ url_for('catalog_release_dictionary_page', version=version) }}">Read the data dictionary</a></p>{% endif %}
+<section><h2>Changelog</h2>{% if entry.metadata.changelog %}<ul>{% for change in entry.metadata.changelog %}<li>{% if change is string %}{{ change }}{% else %}<pre class="provenance-json">{{ change|tojson(indent=2) }}</pre>{% endif %}</li>{% endfor %}</ul>{% else %}<p>No changelog supplied.</p>{% endif %}</section>
+<section><h2>Input fingerprints and release metadata</h2><pre class="provenance-json">{{ entry.metadata|tojson(indent=2) }}</pre></section>
+{% endblock %}

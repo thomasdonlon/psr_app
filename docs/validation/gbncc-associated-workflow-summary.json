@@ -1,0 +1,69 @@
+{
+  "below_threshold_covered": 315,
+  "blank_fit_decisions": 1138,
+  "code_sha256": {
+    "catalog/build_snapshot.py": "39094c859407be442d7d99ad6662af08af6bdee85adfe8cce33deb6ab325c658",
+    "catalog/gbncc_identity_check.py": "bf67a87b049ab9b0702415746d2ae1d255b470cd5d8a04c453b75fa46a77e386",
+    "catalog/primary_review.py": "678a323336c9edfad83a17030f370d665029147edc179e14b725f42185671213",
+    "catalog/review_batch.py": "0375e21a1fffde2bce9889e51e3cc1934e932344a869831ebf8583ef61a57a57",
+    "catalog/snapshot_check.py": "645ef37dfb3503118689d7ec947f8ab7598a6d055848c8f32159b43b9ea71b21",
+    "catalog/web.py": "e43babfded2966a04432d7665256526f596386bd757da93b16e494605f0edc9b",
+    "database/timing_inventory.py": "2ba091c14da966d93cc544fb6a93e577ff8cd0002e100c1c2a73a4fe62c5112d"
+  },
+  "indexed_pulsars": 1019,
+  "new_models": 16,
+  "newly_covered_below_threshold": [
+    "J0557-2948"
+  ],
+  "newly_indexed_pulsars": 13,
+  "orbital_diagnostic": {
+    "intact_fits": 89,
+    "report_sha256": "df48d60f378ea3875128135383941e44d3f43bae95f2181ffeb40f4ceecd03bf",
+    "systems": 13
+  },
+  "paper_ii_newly_indexed_models": 7,
+  "paper_ii_pending_model_associations": 2,
+  "paper_ix_newly_indexed_models": 9,
+  "paper_ix_numerically_verified_identities": 14,
+  "paper_ix_other_pending_associations": 33,
+  "paper_ix_roster_collision_holds": 5,
+  "primary_review": "build/gbncc-associated-reviewed-context-2026-11-30.json",
+  "primary_review_sha256": "70ffaa87b7ca8247cb52d7344a4978cfca34d961be0a71610af9f22d04355505",
+  "publication_table_columns": 132,
+  "registered_artifacts_available": 91,
+  "remaining_below_threshold_gaps": 292,
+  "reused_rule_approvals": 8,
+  "review_packet": "build/gbncc-associated-review-packet-2026-11-30",
+  "review_packet_files_sha256": {
+    "decisions.csv": "a2c9fe642793e7c8e1126398c893228d1662055ffb89677c84d1b2626f70af0b",
+    "fit-proposals.json": "193cab7ee167c71c9c6703ffc9b48ba3e89a5c7041ef8152161bb4a6b7cfde4b",
+    "grouped-review.json": "1eb6222b538162c587238ad3081995d40464dc541e343ff8b785ca935402cb0d",
+    "packet.json": "e6ab991eda33e7ed0305e94abbefcb8a150e0d2e2a5a47fe257a69832f040ece",
+    "rule-approvals.json": "959bcdc722e0aa0d7b555acd223f5e17138dbc50e51561eb39c75f2307b84f05",
+    "rule-decisions.json": "959bcdc722e0aa0d7b555acd223f5e17138dbc50e51561eb39c75f2307b84f05",
+    "sample-review.json": "43de6dfbfa145fa32c9549b8e8a3be7c5309e5429212989c76412d06c5f4c098"
+  },
+  "scope": "Source association and indexing only. Separate pinned ATNF identities preserved; no scientific fit adoption, clock conversion, calibration refit or acceleration release.",
+  "snapshot_directory": "build/gbncc-checked-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "9eedbbd8043cdf986159d291945157b4643b29b677e1975c3c48569dde7e9d76",
+  "source_verification_sha256": {
+    "docs/validation/gbncc-ii-source-verification.json": "d162957eee6f69e9822c4cfd62e24bbcbdbb65f697d98473f10eb012661c970d",
+    "docs/validation/gbncc-ix-identity-check.json": "89a09bd32abb6af81e6116c616380391ec4a4ad0b12f1c4e5e5e11f80055ac9e"
+  },
+  "status": "gbncc_source_associations_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 34
+  },
+  "timing_files": 2647,
+  "web_check": {
+    "counts": {
+      "catalog_pages": 6,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2647,
+      "solution_pages": 2779,
+      "timing_csvs": 1019
+    },
+    "status": "passed"
+  }
+}

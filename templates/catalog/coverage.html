@@ -1,0 +1,42 @@
+{% extends "catalog/base.html" %}
+{% block title %}Coverage · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+<section class="intro compact">
+  <div class="detail-heading">
+    <h1>Timing coverage</h1>
+    <a class="button secondary" href="{{ url_for('catalog_coverage_csv', q=query, screen=screen, coverage=coverage, environment=environment) }}">Download selection CSV</a>
+  </div>
+  <p>Explore published timing coverage across the pinned discovery roster. Coverage refers to the sources in this snapshot. Acceleration eligibility is reviewed separately.</p>
+  <form action="{{ url_for('catalog_coverage') }}" class="coverage-filter" role="search">
+    <label for="coverage-query">Pulsar name or alias<input id="coverage-query" name="q" type="search" value="{{ query }}"></label>
+    <label for="screen">Discovery field estimate<select name="screen" id="screen">
+      {% for key, label in screen_labels.items() %}<option value="{{ key }}"{% if screen == key %} selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select></label>
+    <label for="coverage">Source coverage<select name="coverage" id="coverage">
+      {% for key, label in coverage_labels.items() %}<option value="{{ key }}"{% if coverage == key %} selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select></label>
+    {% include "catalog/environment_filter.html" %}
+    <label>Per page<select name="per_page">{% for size in [25,50,100] %}<option{% if per_page == size %} selected{% endif %}>{{ size }}</option>{% endfor %}</select></label>
+    <button type="submit">Apply</button>
+  </form>
+  <p>{{ indexed_count }} indexed · {{ missing_count }} without indexed timing · {{ scope_total }} in the selected screen, environment and search.</p>
+  {% if threshold %}<p class="metadata">The provisional discovery screen uses the observed dipole-field proxy with threshold {{ threshold }} G. Sources with unavailable estimates remain accessible in the filter.</p>{% endif %}
+</section>
+<section aria-labelledby="coverage-heading">
+  <div class="section-heading"><h2 id="coverage-heading">Discovery roster</h2><p>{{ total_rows }} matching entries · Page {{ page }} of {{ pages }}</p></div>
+  {% if rows %}
+  <div class="table-scroll"><table>
+    <thead><tr><th scope="col">Pulsar</th><th scope="col">Environment</th><th scope="col">Coverage</th><th scope="col" class="numeric">Timing files</th><th scope="col" class="numeric">Table columns</th><th scope="col">Derivative references</th></tr></thead>
+    <tbody>{% for row in rows %}<tr>
+      <th scope="row" class="identifier">{% if row.canonical in groups %}<a href="{{ url_for('catalog_pulsar', name=row.canonical) }}">{{ row.pulsar }}</a>{% else %}{{ row.pulsar }}{% endif %}{% if row.aliases %}<small class="coverage-aliases">{{ row.aliases|join(', ') }}</small>{% endif %}</th>
+      <td>{{ row.cluster.label if row.cluster else 'Field' }}</td>
+      <td>{{ 'Indexed' if row.indexed else 'No indexed timing' }}</td>
+      <td class="numeric">{{ row.timing_files }}</td><td class="numeric">{{ row.table_columns }}</td>
+      <td>{% if row.citations %}<details><summary>{{ row.citations|map(attribute='reference_code')|join(', ') }}</summary><ul>{% for citation in row.citations %}<li><code>{{ citation.reference_code }}</code>: {{ citation.citation }}</li>{% endfor %}</ul></details>{% else %}—{% endif %}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p>No roster entries match this selection.</p>{% endif %}
+</section>
+{% include 'catalog/paging.html' %}
+<footer>Timing snapshot SHA-256 <code title="{{ snapshot_id }}">{{ snapshot_id[:16] }}</code></footer>
+{% endblock %}

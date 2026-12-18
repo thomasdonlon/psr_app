@@ -1,0 +1,51 @@
+{
+  "pulsar": "J1909-3744",
+  "base": {
+    "id": "epta-dr2full-plus",
+    "publication": "https://www.aanda.org/articles/aa/full_html/2023/10/aa46841-23/aa46841-23.html",
+    "artifact": "https://zenodo.org/records/8300645/files/EPTA-DR2.zip",
+    "member": "EPTA-DR2/EPTA-DR2/DR2full+/J1909-3744/J1909-3744.par",
+    "fields": {"PMRA": 12, "PMDEC": 13, "PX": 14, "SINI": 15, "PB": 17, "A1": 18, "PBDOT": 19, "EPS1": 22, "EPS2": 23, "M2": 24}
+  },
+  "benchmark": {
+    "publication": "https://academic.oup.com/view-large/298269117",
+    "locator": "Table A6, J1909-3744 column",
+    "fields": {
+      "pb_days": {"value": "1.533449474571", "reported": "1.533449474571(1)"},
+      "pbdot": {"value": "5.093e-13", "reported": "5.093(7)e-13"},
+      "pmra_mas_yr": {"value": "-9.5146", "reported": "-9.5146(8)"},
+      "pmdec_mas_yr": {"value": "-35.776", "reported": "-35.776(3)"},
+      "parallax_distance_kpc": {"value": "1.157", "reported": "1.157 +0.014/-0.013"},
+      "eccentricity": {"value": "1.07e-7", "reported": "1.07(5)e-7"},
+      "pulsar_mass_solar": {"value": "1.486", "reported": "1.486(11)"},
+      "companion_mass_solar": {"value": "0.2081", "reported": "0.2081(9)"}
+    }
+  },
+  "candidates": [
+    {
+      "id": "nancay-annual-parallax",
+      "publication": "https://doi.org/10.1093/mnras/staa2993",
+      "locator": "Measured and derived timing parameters, annual parallax row",
+      "method": "annual timing parallax",
+      "fields": {"PX_mas": "0.861(13)"},
+      "review": ["Check Nancay observation overlap and PX covariance with the base orbital and astrometric parameters.", "Review parallax-to-distance inference before using it in the Shklovskii correction."]
+    },
+    {
+      "id": "meerkat-shapiro-mass-pair",
+      "publication": "https://arxiv.org/abs/2212.04051",
+      "locator": "Abstract, J1909-3744 mass measurements",
+      "method": "orthometric Shapiro delay",
+      "fields": {"MP_solar": "1.45(3)", "M2_solar": "0.205(3)"},
+      "review": ["Review shared-data or timing-prior dependence.", "Keep the pair together for the GR term and assess covariance.", "Compare with a mass-function derivation from the intact base fit before substituting the pair."]
+    },
+    {
+      "id": "parkes-shklovskii-distance",
+      "publication": "https://academic.oup.com/view-large/298269117",
+      "locator": "Table A6, Shklovskii distance row",
+      "method": "orbital-decay-derived distance",
+      "fields": {"DIST_kpc": "1.152(3)"},
+      "depends_on": ["PBDOT"],
+      "review": ["Distance derived from orbital decay would feed the target observable into the correction."]
+    }
+  ]
+}

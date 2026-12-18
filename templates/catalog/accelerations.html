@@ -1,0 +1,83 @@
+{% extends "catalog/base.html" %}
+{% block title %}Accelerations · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+  <section class="intro compact">
+    <div class="detail-heading">
+      <h1>Accelerations</h1>
+      {% if has_apparent and not include_apparent %}
+        <a class="button secondary" href="{{ url_for('catalog_acceleration_csv', sample='galactic') }}">Download Galactic sample CSV</a>
+      {% elif release %}
+        <a class="button secondary" href="{{ url_for('catalog_acceleration_csv') }}">Download science CSV</a>
+      {% elif methods %}
+        <a class="button secondary" href="{{ url_for('catalog_acceleration_csv', filter=1, methods=methods|list, environment=environment) }}">Download CSV</a>
+      {% endif %}
+    </div>
+    <form action="{{ url_for('catalog_accelerations') }}" class="acceleration-filter">
+      <input type="hidden" name="filter" value="1">
+      <label>Pulsar name or alias<input type="search" name="q" value="{{ query }}"></label>
+      <fieldset aria-describedby="filter-description">
+        <legend>Acceleration method</legend>
+        <label><input type="checkbox" name="methods" value="binary"{% if 'binary' in methods %} checked{% endif %}> Binary</label>
+        <label><input type="checkbox" name="methods" value="spin"{% if 'spin' in methods %} checked{% endif %}> Spin</label>
+        {% include "catalog/environment_filter.html" %}
+        <label>Display<select name="display"><option value="preferred"{% if display == 'preferred' %} selected{% endif %}>One per pulsar (binary first)</option><option value="both"{% if display == 'both' %} selected{% endif %}>Both methods as separate rows</option></select></label>
+        <label>Per page<select name="per_page">{% for size in [25,50,100] %}<option{% if per_page == size %} selected{% endif %}>{{ size }}</option>{% endfor %}</select></label>
+        {% if has_apparent %}
+          <label><input type="checkbox" name="include_apparent" value="1"{% if include_apparent %} checked{% endif %}> Include excluded apparent accelerations</label>
+        {% endif %}
+        <button type="submit">Apply</button>
+      </fieldset>
+      <p id="filter-description">The one-row display uses spin when a binary acceleration is unavailable. This display order does not adopt a scientific fit.</p>
+    </form>
+    <p><a href="{{ url_for('catalog_acceleration_selection_csv', q=query, filter=1, methods=methods|list, environment=environment, include_apparent=1 if include_apparent else 0, display=display) }}">Download filtered selection CSV</a> · Exports all matching pulsars, across every page.{% if release %} Both method columns and provenance are retained.{% endif %}</p>
+  </section>
+  <section aria-labelledby="reference-heading">
+    <div class="section-heading">
+      <h2 id="reference-heading">{% if release %}Release candidate {{ release.version }}{% else %}Published reference values{% endif %}</h2>
+      <p>{{ total_rows }} estimate{{ 's' if total_rows != 1 else '' }} for {{ pulsar_count }} pulsar{{ 's' if pulsar_count != 1 else '' }} · Page {{ page }} of {{ pages }}</p>
+    </div>
+    {% if release %}
+    <p class="metadata">Acceleration estimates are pending review. The science CSV includes both methods and their provenance.
+      <a href="{{ url_for('catalog_acceleration_release') }}">Release metadata and changelog</a>
+      {% if has_apparent and not include_apparent %} · <a href="{{ url_for('catalog_acceleration_csv') }}">Full science CSV</a>{% endif %}
+      {% if has_dictionary %} · <a href="{{ url_for('catalog_acceleration_dictionary') }}">Data dictionary</a>{% endif %}
+      {% if has_dm_distances %} · <a href="{{ url_for('catalog_dm_distances') }}">Supplemental YMW16 distances</a>{% endif %}
+      {% if has_joint_uncertainty %}
+        · <a href="{{ url_for('catalog_joint_uncertainty', filename='joint-draws.csv') }}">Joint uncertainty draws</a>
+        · <a href="{{ url_for('catalog_joint_uncertainty', filename='joint-uncertainty.json') }}">68% and 95% intervals</a>
+      {% endif %}
+    </p>
+    {% else %}
+    <p class="metadata">Line-of-sight accelerations and uncertainties as reported by
+      <a href="{{ source.publication }}">Donlon et al. (2025)</a> in the
+      <a href="{{ source.dataset }}">v3 dataset</a>. PAD’s current timing records may use different inputs.</p>
+    {% endif %}
+    {% if rows %}
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th scope="col">Pulsar</th><th scope="col">Method</th><th scope="col" class="numeric">Acceleration (mm/s/yr)</th>
+          <th scope="col" class="numeric">Uncertainty (mm/s/yr)</th></tr>
+        </thead>
+        <tbody>
+        {% for row in rows %}
+          <tr>
+            <th scope="row" class="identifier">
+              {% if row.canonical in detail_names %}<a href="{{ url_for('catalog_pulsar', name=row.canonical) }}">{{ row.pulsar }}</a>
+              {% else %}{{ row.pulsar }}{% endif %}
+            </th>
+            <td>{{ row.method|capitalize }}{% if row.diagnostic %} · Diagnostic{% endif %}</td>
+            <td class="numeric"><code>{{ row.acceleration }}</code></td>
+            <td class="numeric"><code>{{ row.uncertainty }}</code></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+      <p>{% if methods %}No accelerations match this selection.{% else %}Select Binary, Spin, or both to view accelerations.{% endif %}</p>
+    {% endif %}
+  </section>
+  {% include 'catalog/paging.html' %}
+  <script src="{{ url_for('static', filename='js/acceleration-filter.js') }}" defer></script>
+{% endblock %}

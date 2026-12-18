@@ -1,0 +1,1035 @@
+{
+  "tables": [
+    {
+      "pulsar": "J1537-5312",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Table 7",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "15:37:37.69466(18)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-53:12:25.057(3)"
+        ],
+        [
+          "P0",
+          "ms",
+          "6.9270955083835(15)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "0.01586(11)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "117.52(5)"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "PB",
+          "day",
+          "3.55014838(2)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.982433(4)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "57295.061729(3)"
+        ],
+        [
+          "START",
+          "MJD",
+          "57259"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "58136"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57575"
+        ],
+        [
+          "NTOA",
+          null,
+          "92"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "21"
+        ],
+        [
+          "REDUCED_CHI2",
+          null,
+          "0.8"
+        ],
+        [
+          "GL",
+          "deg",
+          "326.35"
+        ],
+        [
+          "GB",
+          "deg",
+          "1.94"
+        ],
+        [
+          "ABS_EPS1_LIMIT",
+          null,
+          {
+            "reported": "e\\sin{\\omega}\\righte-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ABS_EPS2_LIMIT",
+          null,
+          {
+            "reported": "e\\cos{\\omega}\\righte-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ECC_LIMIT",
+          null,
+          {
+            "reported": "<11.9e-6",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "0.663721(4)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "2.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "3.1",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1547-5709",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Table 7",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "15:47:24.1248(12)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-57:09:17.5699(16)"
+        ],
+        [
+          "P0",
+          "ms",
+          "4.2911460641714(6)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "0.00745(3)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "95.727(8)"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "PB",
+          "day",
+          "3.077476982(5)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "2.668161(2)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "57297.5850363(6)"
+        ],
+        [
+          "START",
+          "MJD",
+          "57091"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "58136"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57445"
+        ],
+        [
+          "NTOA",
+          null,
+          "90"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "11"
+        ],
+        [
+          "REDUCED_CHI2",
+          null,
+          "1.4"
+        ],
+        [
+          "GL",
+          "deg",
+          "325.08"
+        ],
+        [
+          "GB",
+          "deg",
+          "-2.05"
+        ],
+        [
+          "ABS_EPS1_LIMIT",
+          null,
+          {
+            "reported": ", \\lefte-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ABS_EPS2_LIMIT",
+          null,
+          {
+            "reported": ", \\lefte-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ECC_LIMIT",
+          null,
+          {
+            "reported": "<4.75e-6",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "2.153422(5)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "1.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "2.7",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1618-4624",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Table 7",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "16:18:52.77579(13)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-46:24:34.950(4)"
+        ],
+        [
+          "P0",
+          "ms",
+          "5.9313674952810(16)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "0.00310(10)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "125.364(16)"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "PB",
+          "day",
+          "1.780433535(2)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "5.329375(4)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "57560.5896560(4)"
+        ],
+        [
+          "START",
+          "MJD",
+          "57404"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "58136"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57637"
+        ],
+        [
+          "NTOA",
+          null,
+          "98"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "18"
+        ],
+        [
+          "REDUCED_CHI2",
+          null,
+          "0.8"
+        ],
+        [
+          "GL",
+          "deg",
+          "335.82"
+        ],
+        [
+          "GB",
+          "deg",
+          "2.79"
+        ],
+        [
+          "ABS_EPS1_LIMIT",
+          null,
+          {
+            "reported": "\\epsilon_{1}\\righte-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ABS_EPS2_LIMIT",
+          null,
+          {
+            "reported": "\\epsilon_{2}\\righte-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ECC_LIMIT",
+          null,
+          {
+            "reported": "<4.27e-6",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "51.26961(11)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "2.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "3.0",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1727-2951",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Table 7",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:27:00.402(5)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-29:51:40.8(8)"
+        ],
+        [
+          "P0",
+          "ms",
+          "28.4049534402(6)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "0.31(6)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "215.1(3)"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "PB",
+          "day",
+          "0.3951890(4)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.05783(11)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "57845.1434(2)"
+        ],
+        [
+          "START",
+          "MJD",
+          "57839"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "58299"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57958"
+        ],
+        [
+          "NTOA",
+          null,
+          "106"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "755"
+        ],
+        [
+          "REDUCED_CHI2",
+          null,
+          "1.0"
+        ],
+        [
+          "GL",
+          "deg",
+          "357.04"
+        ],
+        [
+          "GB",
+          "deg",
+          "2.92"
+        ],
+        [
+          "ABS_EPS1_LIMIT",
+          null,
+          {
+            "reported": "(10^{-4})e-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ABS_EPS2_LIMIT",
+          null,
+          {
+            "reported": "(10^{-4})e-4",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "ECC_LIMIT",
+          null,
+          {
+            "reported": "<14200e-6",
+            "role": "upper_limit"
+          }
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "0.001330(7)e-3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "3.8",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "5.4",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1223-5856",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Tables 5–6",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "12:23:40.14(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-58:56:48.9(2)"
+        ],
+        [
+          "P0",
+          "ms",
+          "288.54142685(2)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "5.7(8)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "233(3)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "5.3",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "4.8",
+            "role": "derived"
+          }
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57372-58058"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57405"
+        ],
+        [
+          "NTOA",
+          null,
+          "46"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "2074"
+        ],
+        [
+          "UNITS",
+          null,
+          "TCB"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE421"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1514-5316",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Tables 5–6",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "15:14:40.160(11)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-53:16:02.3(2)"
+        ],
+        [
+          "P0",
+          "ms",
+          "296.279212139(4)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "1.6(5)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "27.1(3)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "0.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "0.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57837-58337"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57892"
+        ],
+        [
+          "NTOA",
+          null,
+          "46"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "561"
+        ],
+        [
+          "UNITS",
+          null,
+          "TCB"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE421"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1719-3458",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Tables 5–6",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:19:12.141(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-34:58:22.4(2)"
+        ],
+        [
+          "P0",
+          "ms",
+          "493.774733755(3)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "14.9(3)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "530.0(3)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "7.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "16.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57473-58059"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57637"
+        ],
+        [
+          "NTOA",
+          null,
+          "55"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "421"
+        ],
+        [
+          "UNITS",
+          null,
+          "TCB"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE421"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1734-2859",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Tables 5–6",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "17:34:00.114(10)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-28:59:53.4(16)"
+        ],
+        [
+          "P0",
+          "ms",
+          "301.455877926(9)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "8.0(6)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "313.9(9)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "4.9",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "11.4",
+            "role": "derived"
+          }
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57500-58117"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57674"
+        ],
+        [
+          "NTOA",
+          null,
+          "27"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "673"
+        ],
+        [
+          "UNITS",
+          null,
+          "TCB"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE421"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1822-0719",
+      "publication": "https://doi.org/10.1093/mnras/staa039",
+      "artifact_url": "https://arxiv.org/html/2001.01823",
+      "table": "Tables 5–6",
+      "columns": [
+        {
+          "label": "HTRU XVI phase-connected timing fit"
+        }
+      ],
+      "context": {
+        "distance": "NE2001 and YMW16 are DM-model distances."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:22:28.073(15)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-07:19:55.0(7)"
+        ],
+        [
+          "P0",
+          "ms",
+          "499.07553362(4)"
+        ],
+        [
+          "P1",
+          "s/s",
+          "19(2)e-18"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "199(5)"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "4.2",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "4.6",
+            "role": "derived"
+          }
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "57657-58137"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "57700"
+        ],
+        [
+          "NTOA",
+          null,
+          "21"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "836"
+        ],
+        [
+          "UNITS",
+          null,
+          "TCB"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE421"
+        ]
+      ]
+    }
+  ]
+}

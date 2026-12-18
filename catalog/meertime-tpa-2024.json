@@ -1,0 +1,14 @@
+{
+  "releases": [
+    {
+      "root": "tpa_data",
+      "archive": "tpa_data.zip",
+      "archive_sha256": "3c4d3993983299337d9653b728eec13c2354b056aae6deda8434b24e8d7092ef",
+      "patterns": ["*.par"],
+      "publication": "https://doi.org/10.1093/mnras/stae937",
+      "artifact_url": "https://zenodo.org/records/8430591/files/tpa_data.zip",
+      "version": "Zenodo 8430591, v1",
+      "retrieved": "2026-11-25"
+    }
+  ]
+}

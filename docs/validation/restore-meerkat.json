@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "https://docs.datacentral.org.au/documents/52/partim.tar.gz": {
+      "artifact_path": "mpta-4.5yr-partim.tar.gz",
+      "attempted_utc": "2026-11-30T21:22:51+00:00",
+      "expected_sha256": "172eb9472f4788f22bfe3b24faad2dc0169fca680b80340e4c829201fdafc393",
+      "filename": "mpta-4.5yr-partim.tar.gz",
+      "publication": "https://doi.org/10.1093/mnras/stae2572",
+      "publications": [
+        "https://doi.org/10.1093/mnras/stae2572"
+      ],
+      "resolved_url": "https://docs.datacentral.org.au/documents/52/partim.tar.gz",
+      "sha256": "172eb9472f4788f22bfe3b24faad2dc0169fca680b80340e4c829201fdafc393",
+      "status": "available",
+      "url": "https://docs.datacentral.org.au/documents/52/partim.tar.gz"
+    }
+  },
+  "manifest_sha256": "ba64ea0e65be89c7a51aac631b4f275c780c4a49d0c12335bda637e74cde8e24"
+}

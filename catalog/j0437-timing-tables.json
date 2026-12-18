@@ -1,0 +1,47 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0437-4715",
+      "publication": "https://arxiv.org/abs/2407.07132",
+      "artifact_url": "https://arxiv.org/html/2407.07132#S3.T1",
+      "table": "Table 1",
+      "columns": [{"label": "PPTA-DR2e"}, {"label": "PPTA-DR3"}],
+      "context": {
+        "ephemerides": "https://doi.org/10.25919/20rx-5f63",
+        "distance": "Use the fitted timing parallax PX for acceleration calculations. DIST_PBDOT depends on orbital decay and is retained for provenance.",
+        "dispersion_measure": "The authors take DM from PPTA-DR2.5 for both columns."
+      },
+      "rows": [
+        ["PEPOCH", "MJD", "55486", "55486"],
+        ["CLK", null, "BIPM(2018)", "BIPM(2020)"],
+        ["EPHEM", null, "DE436", "DE440"],
+        ["DATA_SPAN_YR", "yr", "22.016", "14.641"],
+        ["NTOA", null, "6396", "3161"],
+        ["BINARY", null, "T2", "T2"],
+        ["F0", "Hz", "173.6879456649435(2)", "173.6879456649439(4)"],
+        ["F1", "Hz/s", "-1.7283626(13)e-15", "-1.728367(3)e-15"],
+        ["F2", "Hz/s^2", "-61(15)e-30", null],
+        ["RAJ", "h:m:s (J2000)", "04:37:15.9284039(2)", "04:37:15.9284042(4)"],
+        ["DECJ", "d:m:s (J2000)", "-47:15:09.303707(2)", "-47:15:09.303700(4)"],
+        ["DM", "pc cm^-3", "2.64539(3)", "2.64539(3)"],
+        ["PMRA", "mas/yr", "121.4429(5)", "121.4420(6)"],
+        ["PMDEC", "mas/yr", "-71.4715(5)", "-71.4717(7)"],
+        ["PX", "mas", "6.43(4)", "6.43(5)"],
+        ["PB", "day", "5.74104582(16)", "5.74104635(19)"],
+        ["T0", "MJD", "54530.17223(19)", "54530.1722(2)"],
+        ["A1", "light-second", "3.36671463(3)", "3.36671466(3)"],
+        ["OM", "deg", "1.358(12)", "1.359(13)"],
+        ["ECC", null, "1.91819(11)e-5", "1.91805(10)e-5"],
+        ["PBDOT", "s/s", "3.7329(15)e-12", "3.733(3)e-12"],
+        ["OMDOT", "deg/yr", "0.0134(6)", "0.0155(8)"],
+        ["M2", "solar mass", "0.224(4)", "0.221(4)"],
+        ["KOM", "deg", "208.5(9)", "208.3(8)"],
+        ["KIN", "deg", "137.504(18)", "137.506(16)"],
+        ["M1", "solar mass", {"reported": "1.446(45)", "role": "derived"}, {"reported": "1.418(44)", "role": "derived"}],
+        ["DIST_PBDOT", "pc", {"reported": "156.96(11)", "role": "derived"}, {"reported": "156.98(15)", "role": "derived"}],
+        ["DIST_PX", "pc", {"reported": "155.4(9)", "role": "derived"}, {"reported": "155.4(12)", "role": "derived"}],
+        ["VRAD", "km/s", {"reported": "-75(18)", "role": "derived"}, null]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aliases": {
+    "J0557+1550": ["J0557+1551"],
+    "J1600-3053": ["J1600-3053GBT"],
+    "J1643-1224": ["J1643-1224GBT"],
+    "J1713+0747": ["J1713+0747AO", "J1713+0747GBT"],
+    "J1857+0943": ["B1855+09"],
+    "J1903+0327": ["J1903+0327AO"],
+    "J1909-3744": ["J1909-3744GBT"],
+    "J1939+2134": ["B1937+21", "B1937+21AO", "B1937+21GBT"],
+    "J1955+2908": ["B1953+29"]
+  },
+  "releases": [
+    {
+      "root": "NANOGrav_15yr_v1.0.1",
+      "archive": "nanograv-15yr-v1.0.1.tar.gz",
+      "archive_sha256": "15c029824cea837ae1da19fb5b553274cf9e745e90a9af166b2f44c22cd5f77a",
+      "patterns": ["narrowband/par/*.par", "wideband/par/*.par", "narrowband/alternate/tempo2/*.par"],
+      "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+      "artifact_url": "https://zenodo.org/records/8104459/files/NANOGrav15yr_PulsarTiming_v1.0.1.tar.gz",
+      "version": "Zenodo 8104459, v1.0.1",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

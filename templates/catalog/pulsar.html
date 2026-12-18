@@ -1,0 +1,132 @@
+{% extends "catalog/base.html" %}
+{% block title %}{{ name }} · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+  <section class="intro compact">
+    <div class="detail-heading">
+      <div>
+        <h1 class="identifier">PSR {{ name }}</h1>
+        {% if aliases %}<p>Indexed aliases: {{ aliases|join(', ') }}</p>{% endif %}
+        {% if cluster %}
+        <p>{{ cluster.label }}{% if cluster.offset_arcmin is defined %} · {{ '%.3f'|format(cluster.offset_arcmin) }} arcmin from center (projected) ·
+          {% if position_source %}<a href="{{ position_source }}">Pulsar coordinates</a> · {% endif %}<a href="{{ cluster.center.publication }}">Cluster center</a>
+          {% else %} · Center offset unavailable{% endif %}</p>
+        {% endif %}
+      </div>
+      <a class="button secondary" href="{{ url_for('catalog_csv', name=name) }}">Download timing CSV</a>
+    </div>
+  </section>
+  {% include 'catalog/acceleration_details.html' %}
+  <p><a class="button secondary" href="{{ url_for('catalog_compare', name=name, left=selected) }}">Compare timing fits</a></p>
+  <div class="detail-grid">
+    <nav class="record-nav" aria-label="Timing records">
+      <h2>Timing records</h2>
+      <ul>
+      {% for solution in records %}
+        {% set publication_table = solution.get('source_type') == 'publication_table' %}
+        {% set source_label = sources[loop.index0] %}
+        <li>
+          <a href="{{ url_for('catalog_pulsar', name=name, solution=loop.index) }}"
+             {% if loop.index == selected %}aria-current="page"{% endif %}>
+            <span>{{ solution.column.label if publication_table else solution.path.rsplit('/', 1)[-1] }}</span>
+            {% if roles[loop.index0] %}<small class="fit-role">{{ roles[loop.index0] }}</small>{% endif %}
+            <small>{{ source_label.name }}{% if source_label.edition %} · {{ source_label.edition }}{% elif publication_table %} · {{ solution.table }}{% endif %}</small>
+            {% if not publication_table and '/' in solution.path %}
+              <small>{{ solution.path.rsplit('/', 3)[1:-1]|join('/') }}</small>
+            {% endif %}
+          </a>
+        </li>
+      {% endfor %}
+      </ul>
+    </nav>
+    <article class="record">
+      {% set publication_table = record.get('source_type') == 'publication_table' %}
+      {% set source_label = sources[selected - 1] %}
+      {% set publication_status = source_label.publication_status %}
+      <h2>{{ record.column.label if publication_table else record.path.rsplit('/', 1)[-1] }}</h2>
+      {% if roles[selected - 1] %}<p class="fit-role">{{ roles[selected - 1] }}</p>{% endif %}
+      <ul class="source-links">
+        {% if publication_table %}
+          <li><a href="{{ record.publication }}">{{ source_label.name }}</a></li>
+          <li><a href="{{ record.artifact_url }}">{{ record.table }}</a></li>
+          {% if record.column.antecedent_publication %}
+            <li><a href="{{ record.column.antecedent_publication }}">Original publication</a></li>
+          {% endif %}
+        {% else %}
+          <li><a href="{{ record.source.publication }}">{{ source_label.name }}</a></li>
+          {% if source_label.release_url != record.source.artifact_url %}
+            <li><a href="{{ source_label.release_url }}">{{ source_label.release_label }}</a>{% if source_label.edition %} · {{ source_label.edition }}{% endif %}</li>
+          {% endif %}
+          <li><a href="{{ record.source.artifact_url }}">Source archive or file</a></li>
+          <li><a href="{{ url_for('catalog_par', name=name, number=selected) }}">Download .par</a></li>
+        {% endif %}
+      </ul>
+      {% if publication_status %}
+        <p class="metadata">
+          {{ {'published': 'Published', 'accepted_in_press': 'Accepted · in press', 'preprint': 'Preprint'}[publication_status.status] }}
+          {% if publication_status.journal_url %} · <a href="{{ publication_status.journal_url }}">Journal record</a>{% endif %}
+          · <a href="{{ publication_status.evidence_url }}">Status checked {{ publication_status.checked }}</a>
+        </p>
+      {% endif %}
+      {% if publication_table and record.context %}
+        <p class="metadata">{% for key, value in record.context.items() %}{{ key }} {{ value }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+      {% endif %}
+      <div class="table-scroll">
+        <table>
+          <thead>
+          {% if publication_table %}
+            <tr><th scope="col">Parameter</th><th scope="col">Reported value</th><th scope="col">Units</th><th scope="col">Notes</th></tr>
+          {% else %}
+            <tr><th scope="col">Parameter</th><th scope="col">Value token</th><th scope="col">Fit and error tokens</th><th scope="col" class="numeric">File line</th></tr>
+          {% endif %}
+          </thead>
+          <tbody>
+          {% if publication_table %}
+            {% for parameter, field in fields.items() %}
+              <tr><th scope="row"><code>{{ parameter }}</code></th><td><code>{{ field.reported if field.reported is not none else '—' }}</code></td>
+              <td>{{ field.units or '—' }}</td><td>
+                {% if field.role %}{{ field.role | replace('_', ' ') }}{% endif %}
+                {% if field.source_column %} from {{ field.source_column }}{% endif %}
+                {% if field.note %}<div>{{ field.note }}</div>{% endif %}
+              </td></tr>
+            {% endfor %}
+          {% else %}
+            {% for parameter, entries in fields.items() %}
+              {% for field in entries %}
+                <tr><th scope="row"><code>{{ parameter }}</code></th><td><code>{{ field.value_token }}</code></td>
+                <td><code>{{ field.trailing_tokens|join(' ') or '—' }}</code></td><td class="numeric">{{ field.line }}
+                {% if field.lineage %}<details class="field-lineage"><summary>Earlier source</summary>
+                  <a href="{{ field.lineage.antecedent_publication }}">Publication</a>, line {{ field.lineage.antecedent_line }}
+                  <p>Inferred from matching values and uncertainties.</p>
+                </details>{% endif %}</td></tr>
+              {% endfor %}
+            {% endfor %}
+          {% endif %}
+          </tbody>
+        </table>
+      </div>
+      {% if not publication_table %}
+        <details class="provenance"><summary>File provenance</summary>
+          <dl><dt>Archive member</dt><dd>{{ record.path }}</dd><dt>Release</dt><dd>{{ record.source.version }}</dd>
+          <dt>Retrieved</dt><dd>{{ record.source.retrieved }}</dd><dt>File SHA-256</dt><dd><code>{{ record.sha256 }}</code></dd></dl>
+        </details>
+      {% endif %}
+    </article>
+  </div>
+  {% if matrices %}
+  <section class="matrix-section" aria-labelledby="matrix-heading">
+    <h2 id="matrix-heading">Parameter correlations</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Published HDF5 member</th><th scope="col">Dimensions</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+        {% for matrix in matrices %}
+          <tr><th scope="row"><code title="{{ matrix.matrix_path }}">{{ matrix.matrix_path.rsplit('/', 1)[-1] }}</code></th>
+          <td>{{ matrix.shape|join(' × ') }}</td>
+          <td><a href="{{ url_for('catalog_matrix_detail', name=name, number=loop.index) }}">Correlation evidence</a> · <a href="{{ matrix.embedded_model.source.artifact_url }}">Archive</a> · <a href="{{ url_for('catalog_matrix_model', name=name, number=loop.index) }}">Embedded model</a></td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endif %}
+{% endblock %}

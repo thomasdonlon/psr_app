@@ -1,0 +1,77 @@
+{
+  "decisions": [
+    {
+      "decision": "adopt_intact_fit",
+      "identity": {
+        "path": "NANOGrav15yr_PulsarTiming_v2.1.0/wideband/par/J0613-0200_PINT_20230131.wb.par",
+        "sha256": "1650e3771978dfcd8ed86dc1c95eb6822ce65b5b6cc80436ea23edd73d68f74e",
+        "source": {
+          "archive_sha256": "91476bf20d4c8baa9f5ad39c6e114b581478a5a7e269876489cafc8f62c5708f",
+          "artifact_url": "https://zenodo.org/records/16051178/files/NANOGrav15yr_PulsarTiming_v2.1.0.tar.gz",
+          "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+          "retrieved": "2026-11-21",
+          "version": "Zenodo 16051178, v2.1.0"
+        }
+      },
+      "method": "orbital",
+      "pulsar": "J0613-0200",
+      "rationale": "Orbital pilot under the approved method-specific rule. Primary NANOGrav wideband model has the smaller formal fitted PBDOT error than the other indexed intact ELL1 options and supports matched covariance propagation."
+    },
+    {
+      "decision": "adopt_intact_fit",
+      "identity": {
+        "path": "NANOGrav15yr_PulsarTiming_v2.1.0/wideband/par/J1614-2230_PINT_20230131.wb.par",
+        "sha256": "e253481c799eca5117c3f82286f7e92ee50a09e2090728ad940f9ce32c406391",
+        "source": {
+          "archive_sha256": "91476bf20d4c8baa9f5ad39c6e114b581478a5a7e269876489cafc8f62c5708f",
+          "artifact_url": "https://zenodo.org/records/16051178/files/NANOGrav15yr_PulsarTiming_v2.1.0.tar.gz",
+          "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+          "retrieved": "2026-11-21",
+          "version": "Zenodo 16051178, v2.1.0"
+        }
+      },
+      "method": "orbital",
+      "pulsar": "J1614-2230",
+      "rationale": "Orbital pilot under the approved method-specific rule. Primary NANOGrav wideband model has the smaller formal fitted PBDOT error than the other indexed intact ELL1 options and supports matched covariance propagation."
+    },
+    {
+      "decision": "adopt_intact_fit",
+      "identity": {
+        "path": "NANOGrav15yr_PulsarTiming_v2.1.0/narrowband/par/J0740+6620_PINT_20220302.nb.par",
+        "sha256": "d4debf634a49d4be7425de80cf117e0cead7e3306f52dc0ed7a525ade764b68d",
+        "source": {
+          "archive_sha256": "91476bf20d4c8baa9f5ad39c6e114b581478a5a7e269876489cafc8f62c5708f",
+          "artifact_url": "https://zenodo.org/records/16051178/files/NANOGrav15yr_PulsarTiming_v2.1.0.tar.gz",
+          "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+          "retrieved": "2026-11-21",
+          "version": "Zenodo 16051178, v2.1.0"
+        }
+      },
+      "method": "orbital",
+      "pulsar": "J0740+6620",
+      "rationale": "User approved retaining the primary narrowband fit as the preferred initial timing profile. The narrowband and wideband central values differ by less than either quoted one-sigma uncertainty. Retain the comparison in the fit audit."
+    },
+    {
+      "decision": "adopt_intact_fit",
+      "identity": {
+        "path": "J1125-6014.par",
+        "sha256": "deefbd881658d3ed19197eaccb20ac14f0a05d026412acd94eb430788deda7a5",
+        "source": {
+          "artifact_url": "https://github.com/danielreardon/PPTA-DR3/tree/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all",
+          "publication": "https://doi.org/10.1017/pasa.2023.36",
+          "retrieved": "2026-11-21",
+          "version": "fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa"
+        }
+      },
+      "method": "orbital",
+      "pulsar": "J1125-6014",
+      "rationale": "Pilot under the approved intact-fit rule. The pinned PPTA DR3 T2 fit supplies a fitted secular derivative and all same-fit correction inputs. The diagnostic is compatible with the archived v3 comparison."
+    },
+    {
+      "decision": "defer",
+      "method": "orbital",
+      "pulsar": "J1713+0747",
+      "rationale": "Consequential disagreement among overlapping EPTA timing solutions."
+    }
+  ]
+}

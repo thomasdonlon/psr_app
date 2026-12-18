@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "https://www.ncra.tifr.res.in/~ymaan/parfiles/1840%2B1102.par": {
+      "artifact_path": "scope-2026/1840+1102.par",
+      "attempted_utc": "2026-12-01T01:33:41+00:00",
+      "expected_sha256": "01e58dada42be1b2e1a609459c4062e0a00f492ad56a3f0d1404acaea271c689",
+      "filename": "1840+1102.par",
+      "publication": "https://arxiv.org/abs/2611.29523v1",
+      "publications": [
+        "https://arxiv.org/abs/2611.29523v1"
+      ],
+      "sha256": "01e58dada42be1b2e1a609459c4062e0a00f492ad56a3f0d1404acaea271c689",
+      "status": "available",
+      "url": "https://www.ncra.tifr.res.in/~ymaan/parfiles/1840%2B1102.par"
+    }
+  },
+  "manifest_sha256": "415830f225dcf98b998880b3f2a70aefd752ed153345007b5923f95cdd890091"
+}

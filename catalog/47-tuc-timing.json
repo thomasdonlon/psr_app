@@ -1,0 +1,550 @@
+{
+  "aliases": {
+    "J0024-7204AA": [
+      "J0024-7205AA"
+    ],
+    "J0024-7204D": [
+      "0024-7204D"
+    ],
+    "J0024-7204E": [
+      "0024-7205E",
+      "J0024-7205E"
+    ],
+    "J0024-7204F": [
+      "0024-7204F"
+    ],
+    "J0024-7204G": [
+      "0024-7204G"
+    ],
+    "J0024-7204H": [
+      "0024-7204H"
+    ],
+    "J0024-7204I": [
+      "0024-7204I"
+    ],
+    "J0024-7204J": [
+      "0023-7203J",
+      "J0023-7203J"
+    ],
+    "J0024-7204L": [
+      "0024-7204L"
+    ],
+    "J0024-7204M": [
+      "0023-7205M",
+      "J0023-7205M"
+    ],
+    "J0024-7204N": [
+      "0024-7204N"
+    ],
+    "J0024-7204O": [
+      "0024-7204O"
+    ],
+    "J0024-7204Q": [
+      "0024-7204Q"
+    ],
+    "J0024-7204S": [
+      "0024-7204S"
+    ],
+    "J0024-7204T": [
+      "0024-7204T"
+    ],
+    "J0024-7204U": [
+      "0024-7203U",
+      "J0024-7203U"
+    ],
+    "J0024-7204W": [
+      "0024-7204W"
+    ],
+    "J0024-7204X": [
+      "0021-72X",
+      "B0021-72X",
+      "J0024-7201X"
+    ],
+    "J0024-7204Z": [
+      "J0024-7205Z"
+    ]
+  },
+  "releases": [
+    {
+      "root": ".",
+      "patterns": [
+        "D_51600.par"
+      ],
+      "files_sha256": {
+        "D_51600.par": "2b5b09c0f191f8041bf77afaf6d9d90eab4b9e7cb782c03f5317290292d9419b"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/D_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucD_final3.par"
+      ],
+      "files_sha256": {
+        "47TucD_final3.par": "f6445398216ae062c166f12f034e2d6698ec3e26836b4c7f9a62b6cb99ad6bf7"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucD_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "E_51600.par"
+      ],
+      "files_sha256": {
+        "E_51600.par": "7cf567bc7a9a9c545552ab020f18b4c9fc441031425bc70a5b5d1e1dd7745f1c"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/E_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucE_final3.par"
+      ],
+      "files_sha256": {
+        "47TucE_final3.par": "aa8a125350357c7a8d9f94c181d396e9eff0d6363dace54f0c745e34ae820437"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucE_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "F_51600.par"
+      ],
+      "files_sha256": {
+        "F_51600.par": "9754215d6c6161ede0f19ecd964474facea256bfc515b132d9debcc5c22b3913"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/F_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucF_final3.par"
+      ],
+      "files_sha256": {
+        "47TucF_final3.par": "e7da16fcbb2de4919b530d841f0640cce0e4ead54a2cde6d1ed22fe630bd94fc"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucF_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "G_51600.par"
+      ],
+      "files_sha256": {
+        "G_51600.par": "e99b865ece8ce8d7126d9d91cfdd3beb290e54144103f34723402b77f04a33ff"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/G_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucG_final3.par"
+      ],
+      "files_sha256": {
+        "47TucG_final3.par": "ce08650e330a16ab29d120089c8eb469fca2691f61d2ec828eb34516ae51bbf1"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucG_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "H_51600.par"
+      ],
+      "files_sha256": {
+        "H_51600.par": "cb8947a794f21d1c76bfb9f2ed51aa3b24201513bcef44a786bd8715c19c4de4"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/H_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucH_final3.par"
+      ],
+      "files_sha256": {
+        "47TucH_final3.par": "6d2e404cc5f1b0ba6389f032d7580e3eb8277a00b721c31c82d5ca895ed1b108"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucH_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "I_51600.par"
+      ],
+      "files_sha256": {
+        "I_51600.par": "7b2fe5dbfbeb6811b1528a7748775860a527fd6236d3868277b379e89ad51808"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/I_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucI_final3.par"
+      ],
+      "files_sha256": {
+        "47TucI_final3.par": "4f3b248a0637e230e972accde36d3fe4d21c7da1467b440f8c4e46f1e66886f8"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucI_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "J_51600.par"
+      ],
+      "files_sha256": {
+        "J_51600.par": "c0332d4b32f0744b738e291bf37856cf4a2702d0db8ed5342fd9260be879e662"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/J_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucJ_final3.par"
+      ],
+      "files_sha256": {
+        "47TucJ_final3.par": "3e1f5e7feed211dd2347b3481be176e1593685f34850e78f1e9e90d5801d7b88"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucJ_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "L_51600.par"
+      ],
+      "files_sha256": {
+        "L_51600.par": "e10bb3ce6f1ae990f56fab01817458bf036514c33fda51466eaa40cde66d2af4"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/L_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucL_final3.par"
+      ],
+      "files_sha256": {
+        "47TucL_final3.par": "78d0cddec74bdbda9a6438e77fdd31459a3d507612c732c6bb5f1101920224cc"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucL_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "M_51600.par"
+      ],
+      "files_sha256": {
+        "M_51600.par": "5e081a2cde46e0699a155c89319dbcc8fb468b8b2b2ac6a7a32ac917b29c45d4"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/M_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucM_final3.par"
+      ],
+      "files_sha256": {
+        "47TucM_final3.par": "72c707d6a92e579ab9a5e2b886a1d6b46b658b826c1f6ab230834632967c1c6c"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucM_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "N_51600.par"
+      ],
+      "files_sha256": {
+        "N_51600.par": "3eb093103f4e2aec9f7ba79fb8fb3638b5472bbb44923fe44d1aaedff02d4a5b"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/N_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucN_final3.par"
+      ],
+      "files_sha256": {
+        "47TucN_final3.par": "a6d43a8d7a6d1711237b382b1d6947c2e138c3787a5b8d52ee95131481588d3f"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucN_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "O_51600.par"
+      ],
+      "files_sha256": {
+        "O_51600.par": "c2b772eb58181f940a48aa11049eab0bf28790b812a2e7968ec98acc28626fad"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/O_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucO_final3.par"
+      ],
+      "files_sha256": {
+        "47TucO_final3.par": "3f0c68a712c3e3fb456f711a1d205757e030ec8ee2a4c45453e351fc2cb69140"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucO_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "Q_51600.par"
+      ],
+      "files_sha256": {
+        "Q_51600.par": "70a8462593f56fb3251f787b832681ab9f668856a1e3faa2243838e86e3c0ba5"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/Q_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucQ_final3.par"
+      ],
+      "files_sha256": {
+        "47TucQ_final3.par": "ff57b0afcc3d5d33671266bf9258577cb3a325116d1333a98942ac51ee80d218"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucQ_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucR_final3.par"
+      ],
+      "files_sha256": {
+        "47TucR_final3.par": "61bd8038710e1a61cb4c4065fe6aaf2595f7a42e1765e0f4b1e7831931463212"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucR_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "S_51600.par"
+      ],
+      "files_sha256": {
+        "S_51600.par": "de6be5097db2e8fbc76f9180d580de9eb5223ee2acc3248c6a80f6eb38237d6b"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/S_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucS_final3.par"
+      ],
+      "files_sha256": {
+        "47TucS_final3.par": "93a8aed841bf7b97a0afcea46d914c842d2cb12f1b8855df90b413dbf9066aa7"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucS_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "T_51600.par"
+      ],
+      "files_sha256": {
+        "T_51600.par": "c18ae623b1894cf644acf5237371b4635a7cf479992725162da7fd521e32c4ff"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/T_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucT_final3.par"
+      ],
+      "files_sha256": {
+        "47TucT_final3.par": "12fd4b73f2250a8a85d7055b3332050fc93eb574c52205ec2c14de77915800fc"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucT_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "U_51600.par"
+      ],
+      "files_sha256": {
+        "U_51600.par": "4298069ee76fdaf78a691f8377421d4a9feacd74131c0b81fbfac64374282d58"
+      },
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/U_51600.par",
+      "version": "Freire et al. 2003",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucU_final3.par"
+      ],
+      "files_sha256": {
+        "47TucU_final3.par": "a428b008edc880fe900c887e64a7f8b824ec9a897d17ccd223e38a9d7889a595"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucU_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucW_final3.par"
+      ],
+      "files_sha256": {
+        "47TucW_final3.par": "aba35a7e17cca6a04dc676265673646ef66751ccdd5f1a5783b4082f2f28ec19"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stw1850",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucW_final3.par",
+      "version": "Ridolfi et al. 2016",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucX_final3.par"
+      ],
+      "files_sha256": {
+        "47TucX_final3.par": "75ed8fd3d116605b9e00b9991fc18f9807e0ad3db208dc72e635e3ae213051bf"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stw1850",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucX_final3.par",
+      "version": "Ridolfi et al. 2016",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucY_final3.par"
+      ],
+      "files_sha256": {
+        "47TucY_final3.par": "e75ffbf76bcdd54435bc21ac486698773225c3dd52d4b50db9155d6e4393da25"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucY_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucZ_final3.par"
+      ],
+      "files_sha256": {
+        "47TucZ_final3.par": "928c50be641927b1c2f9b0bad4d4e6792cb593b0b2d0c34cbcb3037a6db5571b"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucZ_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucAA_final3.par"
+      ],
+      "files_sha256": {
+        "47TucAA_final3.par": "f7bc4a4d0b85b4d7179b81145d38c47abb3094664f9320dfb2918e9ad28141ba"
+      },
+      "publication": "https://doi.org/10.1093/mnras/sty524",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucAA_final3.par",
+      "version": "Freire & Ridolfi 2018, historical spin harmonic",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": [
+        "47TucAB_final3.par"
+      ],
+      "files_sha256": {
+        "47TucAB_final3.par": "ca559410cbc38501f0d306f15db35e2d0a97b68a5d3df081d5e5fe97fa225f74"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucAB_final3.par",
+      "version": "Freire et al. 2017",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

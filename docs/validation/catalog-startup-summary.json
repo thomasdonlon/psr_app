@@ -1,0 +1,45 @@
+{
+  "code_sha256": {
+    "catalog/release_browser.py": "23ad91ebd1b7f4019ecd73d0844a113847029b31da25ff3c16360632b47f0016",
+    "catalog/web.py": "37e5fb3ac699e1c2ae814db1c3cff72f368b265b596a6fbb7bf8cefee9bb67fe",
+    "tests/test_catalog_web.py": "cdcb96fa86844b4f74d724136b80e21de04b6d9efbf3f2667b508e8c85dec51a",
+    "tests/test_release_structure.py": "31be79138798799e40bac4026c54d9a21615e6b21085f7ace24d45a84f90cd36",
+    "tests/test_snapshot.py": "652d74feab60ab6542b18a7f34108469acedfd13a9f680987d87a5043cf61a1e"
+  },
+  "implemented": [
+    "Automatic adjacent lineage/correlation/roster loading with verified-snapshot binding",
+    "Explicit sidecar overrides must retain the verified bundle checksum; relocated identical bytes accepted",
+    "A single validated cached release source for active pages, historical comparison and downloads",
+    "CSV duplicate-column, ragged-row, duplicate-identity and malformed provenance JSON rejection at startup",
+    "Required active acceleration-column validation before serving",
+    "Readiness reports supporting-index fingerprints and correlation/lineage counts"
+  ],
+  "minimal_configuration": {
+    "correlation_products": 151,
+    "lineage_field_links": 18,
+    "reference_method_rows_exact": 68
+  },
+  "minimal_configuration_validation_sha256": "5beeff907bb6e15bc0f2a4970fbd0c1ce4c9eaa0aba1275c355aedfe2b12aa86",
+  "scope": "Software input structure, provenance association and read-only display only; all scientific value tokens and original download bytes preserved. No fit adoption, data collection, scientific calculations or deployment.",
+  "snapshot": "build/november-sources-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "status": "startup_and_compiled_release_structure_verified",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 64
+  },
+  "web_check": {
+    "counts": {
+      "catalog_pages": 11,
+      "comparison_pages": 1022,
+      "correlation_evidence_exports": 151,
+      "correlation_pages": 151,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "sha256": "c7357b2e912086c9aaa80668b5d2d1c64a9ea140d28d754b3232b8bbaa1a835d",
+    "status": "passed"
+  }
+}

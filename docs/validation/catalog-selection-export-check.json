@@ -1,0 +1,9 @@
+{
+  "missing_coverage_csv_rows": 292,
+  "reference_method_rows_exact": 68,
+  "selection_csv_sha256": "9d87a090beec9aa9de074226f1022389b655f1c426fdd2e153eb617a18b459fa",
+  "selection_page_argument_does_not_truncate_export": true,
+  "source_acceleration_sha256": "2e371d0db9a05595fae8486a77a6afd1412654ed4e5b4233dd5544ceda20b2d3",
+  "source_timing_sha256": "8f7779c2d1f3334cf07ee510f881758a5237eeb441190a40a54a21543282a9f9",
+  "status": "passed"
+}

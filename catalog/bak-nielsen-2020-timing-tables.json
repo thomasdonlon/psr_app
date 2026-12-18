@@ -1,0 +1,149 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0023+0923",
+      "publication": "https://doi.org/10.1093/mnras/staa874",
+      "artifact_url": "https://openaccess.inaf.it/bitstreams/3a19a538-3efd-408e-81ca-a8f90caca0f0/download#page=5",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "EPTA radio timing"
+        }
+      ],
+      "context": {
+        "uncertainty": "Quoted nominal TEMPO2 1-sigma marginal errors. Section 3.1 interprets the eccentricities as upper limits.",
+        "dm_scope": "Table 2 describes the DM terms as fitted only to low-frequency WSRT data.",
+        "distance": "Both distances are dispersion-measure model estimates. No parallax is reported in Table 2.",
+        "stability": "Section 4.1 reports orbital variability. The table lists higher orbital frequency derivatives, and PBDOT is derived from FB0 and FB1."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "55309.6–58167.8"],
+        ["DATA_SPAN_YR", "yr", "7.83"],
+        ["NTOA", null, "1073"],
+        ["RMS", "microsecond", "3.5"],
+        ["REDUCED_CHI2_PRE_EFAC", null, "2.49"],
+        ["RAJ", "h:m:s", "00:23:16.877787(18)"],
+        ["DECJ", "d:m:s", "+09:23:23.8620(7)"],
+        ["F0", "Hz", "327.8470154891364(8)"],
+        ["F1", "Hz/s", "-1.22773(3)e-15"],
+        ["DM", "pc cm^-3", {"reported": "14.32726(10)", "role": "separate_fit", "note": "Low-frequency WSRT fit (Table 2 caption and Section 3.2)."}],
+        ["PMRA", "mas/yr", "-12.79(15)"],
+        ["PMDEC", "mas/yr", "-5.4(4)"],
+        ["PB", "day", {"reported": "0.138799141(1)", "role": "derived"}],
+        ["A1", "light-second", "0.03484127(18)"],
+        ["FB0", "s^-1", "8.33872167(8)e-5"],
+        ["FB1", "s^-2", "-3(2)e-20"],
+        ["FB2", "s^-3", "-4(30)e-29"],
+        ["FB3", "s^-4", "3(2)e-36"],
+        ["TASC", "MJD", "55186.113622(4)"],
+        ["EPS1", null, "2.1(11)e-5"],
+        ["EPS2", null, "-5(100)e-7"],
+        ["PBDOT", "s/s", {"reported": "3.9(24)e-12", "role": "derived"}],
+        ["ECC", null, {"reported": "2.1(25)e-5", "role": "derived"}],
+        ["MASS_FUNCTION", "10^-6 solar mass", {"reported": "2.35717(4)", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.11", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "0.69", "role": "derived"}],
+        ["PEPOCH", "MJD", "56738"],
+        ["POSEPOCH", "MJD", "56738"],
+        ["DMEPOCH", "MJD", "56452"],
+        ["CLOCK", null, "TT(TAI)"],
+        ["EPHEM", null, "DE421"],
+        ["BINARY", null, "ELL1"]
+      ]
+    },
+    {
+      "pulsar": "J2214+3000",
+      "publication": "https://doi.org/10.1093/mnras/staa874",
+      "artifact_url": "https://openaccess.inaf.it/bitstreams/3a19a538-3efd-408e-81ca-a8f90caca0f0/download#page=5",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "EPTA radio timing"
+        }
+      ],
+      "context": {
+        "uncertainty": "Quoted nominal TEMPO2 1-sigma marginal errors. Section 3.1 interprets the eccentricities as upper limits.",
+        "dm_scope": "Table 2 describes the DM terms as fitted only to low-frequency WSRT data.",
+        "distance": "Both distances are dispersion-measure model estimates. No parallax is reported in Table 2.",
+        "stability": "The paper reports no orbital variability over this data span. Table 2 supplies no orbital period derivative."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "55112.9–58168.8"],
+        ["DATA_SPAN_YR", "yr", "8.37"],
+        ["NTOA", null, "648"],
+        ["RMS", "microsecond", "4.3"],
+        ["REDUCED_CHI2_PRE_EFAC", null, "2.12"],
+        ["RAJ", "h:m:s", "22:14:38.852794(14)"],
+        ["DECJ", "d:m:s", "+30:00:38.1964(3)"],
+        ["F0", "Hz", "320.5922873902387(20)"],
+        ["F1", "Hz/s", "-1.51368(5)e-15"],
+        ["DM", "pc cm^-3", {"reported": "22.5519(6)", "role": "separate_fit", "note": "Low-frequency WSRT fit (Table 2 caption and Section 3.2)."}],
+        ["DM1", "pc cm^-3/yr", {"reported": "3.6(4)e-4", "role": "separate_fit", "note": "Low-frequency WSRT fit (Table 2 caption and Section 3.2)."}],
+        ["PMRA", "mas/yr", "20.77(8)"],
+        ["PMDEC", "mas/yr", "-1.46(12)"],
+        ["PB", "day", "0.4166329517(3)"],
+        ["A1", "light-second", "0.0590811(3)"],
+        ["TASC", "MJD", "55094.1380407(6)"],
+        ["EPS1", null, "1.1(9)e-5"],
+        ["EPS2", null, "1(1)e-5"],
+        ["XDOT", null, {"reported": "-8.4(58)e-15", "role": "upper_limit", "note": "Table token as printed. The heading separately displays a 10^-12 scale. Section 3.1 says the term was omitted from the final timing fit."}],
+        ["ECC", null, {"reported": "1.5(9)e-5", "role": "derived"}],
+        ["MASS_FUNCTION", "10^-6 solar mass", {"reported": "1.27561(2)", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "0.60", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "1.54", "role": "derived"}],
+        ["PEPOCH", "MJD", "56640"],
+        ["POSEPOCH", "MJD", "56640"],
+        ["DMEPOCH", "MJD", "56203"],
+        ["CLOCK", null, "TT(TAI)"],
+        ["EPHEM", null, "DE421"],
+        ["BINARY", null, "ELL1"]
+      ]
+    },
+    {
+      "pulsar": "J2234+0944",
+      "publication": "https://doi.org/10.1093/mnras/staa874",
+      "artifact_url": "https://openaccess.inaf.it/bitstreams/3a19a538-3efd-408e-81ca-a8f90caca0f0/download#page=5",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "EPTA radio timing"
+        }
+      ],
+      "context": {
+        "uncertainty": "Quoted nominal TEMPO2 1-sigma marginal errors. Section 3.1 interprets the eccentricities as upper limits.",
+        "dm_scope": "Table 2 describes the DM terms as fitted only to low-frequency WSRT data.",
+        "distance": "Both distances are dispersion-measure model estimates. No parallax is reported in Table 2.",
+        "stability": "The paper reports no orbital variability over this data span. Table 2 supplies no orbital period derivative."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "55523.7–58160.5"],
+        ["DATA_SPAN_YR", "yr", "7.22"],
+        ["NTOA", null, "986"],
+        ["RMS", "microsecond", "2.1"],
+        ["REDUCED_CHI2_PRE_EFAC", null, "4.45"],
+        ["RAJ", "h:m:s", "22:34:46.853741(6)"],
+        ["DECJ", "d:m:s", "+09:44:30.2564(2)"],
+        ["F0", "Hz", "275.7078283945944(6)"],
+        ["F1", "Hz/s", "-1.527888(17)e-15"],
+        ["DM", "pc cm^-3", {"reported": "17.8253(7)", "role": "separate_fit", "note": "Low-frequency WSRT fit (Table 2 caption and Section 3.2)."}],
+        ["PMRA", "mas/yr", "6.96(6)"],
+        ["PMDEC", "mas/yr", "-32.22(10)"],
+        ["PB", "day", "0.41966004343(7)"],
+        ["A1", "light-second", "0.06842948(12)"],
+        ["TASC", "MJD", "55517.4822998(3)"],
+        ["EPS1", null, "5.8(33)e-6"],
+        ["EPS2", null, "7.7(33)e-6"],
+        ["ECC", null, {"reported": "9.6(33)e-6", "role": "derived"}],
+        ["MASS_FUNCTION", "10^-6 solar mass", {"reported": "1.95351(1)", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "0.77", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "1.00", "role": "derived"}],
+        ["PEPOCH", "MJD", "56842"],
+        ["POSEPOCH", "MJD", "56842"],
+        ["DMEPOCH", "MJD", "56763"],
+        ["CLOCK", null, "TT(TAI)"],
+        ["EPHEM", null, "DE421"],
+        ["BINARY", null, "ELL1"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "files_sha256": {
+    "discovery-roster.json": "2260bf4ad919be63b621abd0a37bf69999fa5f6d33efd390e8740c51cb699e7f",
+    "fit-proposals.json": "9099975965c5c7980fd7a770a3f36127fc456147236f0b64c395b0be1f3b3c89",
+    "grouped-review.json": "50543f3f0e030cdc5d35b57904c5f3dc9f67b4d63232437d0853487d7ed47143",
+    "preflight.json": "5378f7b4d7428b5903d355f0ec298aed09f4a9c6fa6def04aefca38d90a01d52",
+    "primary-review.json": "0ab1cf7330e50af89d2cbe7e92b3602d72b82b4a5c4436c96db97f368c82eaaf",
+    "sample-review.json": "831f942029ff1315b07bc86089b8ec2b44e402896d4bd789cd036b7d3aa7a09f",
+    "timing.json": "f5d6f6bd20ba9bd5f1612fe08bc4b2d34d5fc19c0ee2724b7f1f28f65f51b537"
+  },
+  "generator_sha256": "166b7e8b13e945bd0421b467288219adf79fb1b4ac6924ac949ac1d6d0049a38",
+  "indexed_pulsars": 915,
+  "limitations": [
+    "Only complete source manifests with available checksum-matched artifacts are indexed.",
+    "This audit omits cross-release field lineage and correlation products.",
+    "Roster coverage, when requested, describes available sources only; missing manifests remain unsearched here.",
+    "Proposal evidence is not fit adoption, acceleration eligibility or a science release.",
+    "Indexed pulsar counts describe these sources, not coverage of the full discovery roster."
+  ],
+  "publication_table_columns": 131,
+  "roster_coverage": {
+    "coverage_by_field_screen": {
+      "at_or_above_threshold": {
+        "roster_count": 2291,
+        "with_timing_data": 581,
+        "with_timing_files": 580
+      },
+      "below_threshold": {
+        "roster_count": 607,
+        "with_timing_data": 285,
+        "with_timing_files": 210
+      },
+      "unavailable": {
+        "roster_count": 1605,
+        "with_timing_data": 49,
+        "with_timing_files": 20
+      }
+    },
+    "scope": "available_registered_sources_only"
+  },
+  "source_registry_sha256": "98994c45ad433573a8633bf780da379aed245f82b263b5be3e37c1f38f9afda3",
+  "source_status_counts": {
+    "artifacts_incomplete": 3,
+    "indexed": 27
+  },
+  "sources": [
+    {
+      "manifest": "47-tuc-c.json",
+      "status": "indexed",
+      "timing_files": 2
+    },
+    {
+      "manifest": "47-tuc-timing.json",
+      "status": "indexed",
+      "timing_files": 37
+    },
+    {
+      "manifest": "epta-dr2.json",
+      "status": "indexed",
+      "timing_files": 101
+    },
+    {
+      "manifest": "inpta-dr1.json",
+      "status": "indexed",
+      "timing_files": 28
+    },
+    {
+      "manifest": "inpta-dr2-pilot.json",
+      "status": "indexed",
+      "timing_files": 54
+    },
+    {
+      "manifest": "ipta-dr2.json",
+      "status": "indexed",
+      "timing_files": 260
+    },
+    {
+      "manifest": "meerkat-pta-4.5yr.json",
+      "status": "indexed",
+      "timing_files": 83
+    },
+    {
+      "manifest": "meertime-tpa-2024.json",
+      "status": "indexed",
+      "timing_files": 1194
+    },
+    {
+      "manifest": "nanograv-15yr-v1.0.1.json",
+      "status": "artifacts_incomplete"
+    },
+    {
+      "manifest": "nanograv-15yr-v2.1.0.json",
+      "status": "artifacts_incomplete"
+    },
+    {
+      "manifest": "ppta-dr3.json",
+      "status": "indexed",
+      "timing_files": 32
+    },
+    {
+      "manifest": "fermi-3pc-timing.json",
+      "status": "indexed",
+      "timing_files": 131
+    },
+    {
+      "manifest": "trapum-uhf-supplement.json",
+      "status": "artifacts_incomplete"
+    },
+    {
+      "manifest": "gbncc-viii-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 15
+    },
+    {
+      "manifest": "htru-xvi-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 9
+    },
+    {
+      "manifest": "published-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 7
+    },
+    {
+      "manifest": "relativistic-binary-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 7
+    },
+    {
+      "manifest": "reference-gap-tables.json",
+      "status": "indexed",
+      "table_columns": 6
+    },
+    {
+      "manifest": "fast-followup-tables.json",
+      "status": "indexed",
+      "table_columns": 4
+    },
+    {
+      "manifest": "fast-gpps-viii-tables.json",
+      "status": "indexed",
+      "table_columns": 29
+    },
+    {
+      "manifest": "j1231-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 1
+    },
+    {
+      "manifest": "j0437-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 2
+    },
+    {
+      "manifest": "j0610-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 1
+    },
+    {
+      "manifest": "bak-nielsen-2020-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 3
+    },
+    {
+      "manifest": "trapum-uhf-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 8
+    },
+    {
+      "manifest": "j1910-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 1
+    },
+    {
+      "manifest": "ngc6517-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 14
+    },
+    {
+      "manifest": "m3-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 5
+    },
+    {
+      "manifest": "terzan5-2024-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 10
+    },
+    {
+      "manifest": "m62-2024-timing-tables.json",
+      "status": "indexed",
+      "table_columns": 9
+    }
+  ],
+  "status": "source_audit_not_a_full_snapshot",
+  "supporting_inputs_sha256": {
+    "acceleration_context": "c5b28dcf5a4c31bf38c8cad6ff723e4b92899fa3edd8d0a7c268adb5b13288d0",
+    "reference": "2e371d0db9a05595fae8486a77a6afd1412654ed4e5b4233dd5544ceda20b2d3",
+    "shared_binary_orbits": "8db3838b84bb9550d62ef81099fffaaacd56b48f2fb9ab479efa49343527d47d"
+  },
+  "timing_files": 1922
+}

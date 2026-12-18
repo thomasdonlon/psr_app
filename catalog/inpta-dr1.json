@@ -1,0 +1,14 @@
+{
+  "releases": [
+    {
+      "root": "InPTA.DR1-2c400d51428abd59d6cf842cd8fe7c840e819d0d",
+      "archive": "inpta-dr1.tar.gz",
+      "archive_sha256": "089dc5b1c563de5b96b35be93cc1dbe2e8b2e28b652d08ef16db34550674ad92",
+      "patterns": ["J*/J*.NB.par", "J*/J*.WB.par"],
+      "publication": "https://doi.org/10.1017/pasa.2022.46",
+      "artifact_url": "https://codeload.github.com/inpta/InPTA.DR1/tar.gz/2c400d51428abd59d6cf842cd8fe7c840e819d0d",
+      "version": "2c400d51428abd59d6cf842cd8fe7c840e819d0d",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

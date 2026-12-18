@@ -1,0 +1,14 @@
+{% extends 'catalog/base.html' %}
+{% block title %}Compare releases · Pulsar Acceleration Database{% include 'catalog/paging.html' %}
+{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>Compare compiled releases</h1><p>Recorded central values and uncertainties in mm/s/yr. Each version retains its own input snapshot and review status.</p>
+<form method="get" class="coverage-filter">{% for side, selected in [('left',left),('right',right)] %}<label>{{ side|capitalize }}<select name="{{ side }}">{% for version in releases %}<option{% if version == selected %} selected{% endif %}>{{ version }}</option>{% endfor %}</select></label>{% endfor %}<label>Pulsar name<input type="search" name="q" value="{{ query }}"></label>
+<label><input type="checkbox" name="changed" value="1"{% if changed %} checked{% endif %}> Recorded rows differ (including provenance)</label>
+<label>Per page<select name="per_page">{% for size in [25,50,100] %}<option{% if per_page == size %} selected{% endif %}>{{ size }}</option>{% endfor %}</select></label><button type="submit">Compare</button></form>
+<p>{{ total_rows }} matching pulsar{{ 's' if total_rows != 1 else '' }} · Page {{ page }} of {{ pages }}</p>
+<p>{% for version in [left,right] %}<a href="{{ url_for('catalog_release_detail', version=version) }}">{{ version }} metadata, inputs and downloads</a>{% if not loop.last %} · {% endif %}{% endfor %}</p></section>
+<div class="table-scroll"><table><thead><tr><th>Pulsar</th><th>Method</th><th>{{ left }} · value ± uncertainty</th><th>{{ right }} · value ± uncertainty</th></tr></thead>
+<tbody>{% for name in names %}{% for method in ['binary','spin'] %}<tr><th scope="row">{{ name }}</th><td>{{ method }}</td>{% for table in tables %}{% set row=table.get(name,{}) %}<td>{% if row.get(method+'_acceleration_mm_s_yr','') != '' %}<code>{{ row[method+'_acceleration_mm_s_yr'] }} ± {{ row.get(method+'_uncertainty_mm_s_yr') or 'Unavailable' }}</code>{% else %}Unavailable{% endif %}<small class="comparison-note">{{ row.get(method+'_status','') }}</small></td>{% endfor %}</tr>{% endfor %}{% endfor %}</tbody></table></div>
+{% include 'catalog/paging.html' %}
+{% endblock %}

@@ -1,0 +1,673 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0737-3039A",
+      "publication": "https://doi.org/10.1103/PhysRevX.11.041050",
+      "artifact_url": "https://arxiv.org/html/2112.06795#S6.SS1",
+      "table": "Table IV",
+      "columns": [
+        {
+          "label": "30-second ToAs with astrometry propagated by Monte Carlo"
+        }
+      ],
+      "context": {
+        "EPHEM": "DE436",
+        "UNITS": "TDB",
+        "astrometry": "Table reports combined timing and VLBI parallax. The timing proper motion was used as a VLBI prior.",
+        "uncertainty": "Paper reports standard deviations or maximum TEMPO errors, whichever is larger"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "07:37:51.248115(10)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-30:39:40.70485(17)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-2.567(30)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "2.082(38)"
+        ],
+        [
+          "PX",
+          "mas",
+          "1.36(+0.12,-0.10)"
+        ],
+        [
+          "POSEPOCH",
+          "MJD",
+          "55045.0000"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "55700.0"
+        ],
+        [
+          "F0",
+          "Hz",
+          "44.05406864196281(17)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-3.4158071(11)e-15"
+        ],
+        [
+          "F2",
+          "Hz/s^2",
+          "-2.286(29)e-27"
+        ],
+        [
+          "F3",
+          "Hz/s^3",
+          "1.28(26)e-36"
+        ],
+        [
+          "F4",
+          "Hz/s^4",
+          "4.580(86)e-43"
+        ],
+        [
+          "FD1",
+          null,
+          "0.0000180(75)"
+        ],
+        [
+          "FD2",
+          null,
+          "-0.0001034(10)"
+        ],
+        [
+          "FD3",
+          null,
+          "0.0000474(26)"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          {
+            "reported": "48.917208",
+            "role": "fixed"
+          }
+        ],
+        [
+          "PB",
+          "day",
+          "0.1022515592973(10)"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "-1.247920(78)e-12"
+        ],
+        [
+          "T0",
+          "MJD",
+          "55700.233017540(13)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.415028603(92)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.087777023(61)"
+        ],
+        [
+          "OM",
+          "deg",
+          "204.753686(47)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "16.899323(13)"
+        ],
+        [
+          "GAMMA",
+          "ms",
+          "0.384045(94)"
+        ],
+        [
+          "ZSHAPIRO",
+          null,
+          "9.65(15)"
+        ],
+        [
+          "SHAPIRO_RANGE",
+          "microsecond",
+          "6.162(21)"
+        ],
+        [
+          "Q_NLO",
+          null,
+          "1.15(13)"
+        ],
+        [
+          "DTHETA",
+          null,
+          "13(13)e-6"
+        ],
+        [
+          "XDOT",
+          "light-second/s",
+          "8(7)e-16"
+        ],
+        [
+          "EDOT",
+          "1/s",
+          "3(6)e-16"
+        ],
+        [
+          "SINI",
+          null,
+          {
+            "reported": "0.999936(+9,-10)",
+            "role": "derived"
+          }
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          {
+            "reported": "2.587052(+9,-7)",
+            "role": "derived"
+          }
+        ],
+        [
+          "M1",
+          "solar mass",
+          {
+            "reported": "1.338185(+12,-14)",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2",
+          "solar mass",
+          {
+            "reported": "1.248868(+13,-11)",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST",
+          "pc",
+          {
+            "reported": "735(60)",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J0737-3039A",
+      "publication": "https://doi.org/10.1126/science.1132305",
+      "artifact_url": "https://www.parkes.atnf.csiro.au/people/sar049/papers/JMS_33.pdf",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "Pulsar A"
+        }
+      ],
+      "context": {
+        "EPHEM": "DE405",
+        "UNITS": "TDB",
+        "model": "DD and DDS",
+        "uncertainty": "Twice TEMPO formal errors"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s",
+          "07:37:51.24927(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s",
+          "-30:39:40.7195(5)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-3.3(4)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "2.6(5)"
+        ],
+        [
+          "PX",
+          "mas",
+          "3(2)"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "48.920(5)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "44.054069392744(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-3.4156(1)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "53156.0"
+        ],
+        [
+          "PB",
+          "day",
+          "0.10225156248(5)"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          "-1.252(17)e-12"
+        ],
+        [
+          "ECC",
+          null,
+          "0.0877775(9)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.415032(1)"
+        ],
+        [
+          "OM",
+          "deg",
+          "87.0331(8)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "53155.9074280(2)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "16.89947(68)"
+        ],
+        [
+          "GAMMA",
+          "ms",
+          "0.3856(26)"
+        ],
+        [
+          "SINI",
+          null,
+          "0.99974(-39,+16)"
+        ],
+        [
+          "SHAPIRO_RANGE",
+          "microsecond",
+          "6.21(33)"
+        ],
+        [
+          "TIMING_SPAN",
+          "MJD",
+          "52760–53736"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J0737-3039B",
+      "publication": "https://doi.org/10.1126/science.1132305",
+      "artifact_url": "https://www.parkes.atnf.csiro.au/people/sar049/papers/JMS_33.pdf",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "Pulsar B"
+        }
+      ],
+      "context": {
+        "EPHEM": "DE405",
+        "UNITS": "TDB",
+        "uncertainty": "Twice TEMPO formal errors",
+        "dependencies": "Position, PB, ECC and T0 from A were assumed in the B fit. The independently fitted periastron advance is shown in brackets. The final analysis adopted A's value."
+      },
+      "rows": [
+        [
+          "F0",
+          "Hz",
+          "0.36056035506(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-0.116(1)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "53156.0"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.5161(16)"
+        ],
+        [
+          "OM",
+          "deg",
+          {
+            "reported": "87.0331 + 180.0",
+            "role": "fixed"
+          }
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "[16.96(5)]"
+        ],
+        [
+          "PB",
+          "day",
+          null
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          null
+        ],
+        [
+          "TIMING_SPAN",
+          "MJD",
+          "52760–53736"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J2222-0137",
+      "publication": "https://doi.org/10.1051/0004-6361/202141450",
+      "artifact_url": "https://arxiv.org/html/2107.09474#S4.SS3",
+      "table": "Table 4",
+      "columns": [
+        {
+          "label": "DDGR"
+        },
+        {
+          "label": "DDK"
+        },
+        {
+          "label": "DDK Bayesian grid"
+        }
+      ],
+      "context": {
+        "UNITS": "TDB",
+        "astrometry": "The DDGR and DDK columns use VLBI proper motion. DDK uses the DDGR Einstein delay."
+      },
+      "rows": [
+        [
+          "BINARY",
+          null,
+          "DDGR",
+          "DDK",
+          "DDK"
+        ],
+        [
+          "PB",
+          "day",
+          "2.44576436(2)",
+          "2.44576437(2)",
+          null
+        ],
+        [
+          "A1",
+          "light-second",
+          "10.84802354(10)",
+          "10.8480235(2)",
+          null
+        ],
+        [
+          "T0",
+          "MJD",
+          "58002.019280(10)",
+          "58002.01928(1)",
+          null
+        ],
+        [
+          "ECC",
+          null,
+          "0.00038092(1)",
+          "0.00038092(1)",
+          null
+        ],
+        [
+          "OM",
+          "deg",
+          "120.458(1)",
+          "120.458(2)",
+          null
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          "3.135(19)",
+          null,
+          "3.150(14)"
+        ],
+        [
+          "M2",
+          "solar mass",
+          "1.3153(56)",
+          "1.315(12)",
+          "1.3194(40)"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          null,
+          "0.09605(48)",
+          null
+        ],
+        [
+          "PBDOT",
+          "10^-12 s/s",
+          {
+            "reported": "0.2634(74)",
+            "role": "DDGR model dependent"
+          },
+          "0.2509(76)",
+          null
+        ],
+        [
+          "XDOT",
+          "10^-15 light-second/s",
+          "-7.76(48)",
+          null,
+          null
+        ],
+        [
+          "KIN",
+          "deg",
+          null,
+          "85.284(87)",
+          "85.269(41)"
+        ],
+        [
+          "KOM",
+          "deg",
+          null,
+          "191.3(7.0)",
+          "187.7(5.7)"
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar mass",
+          {
+            "reported": "0.229142359(10)",
+            "role": "derived"
+          },
+          {
+            "reported": "0.229142358(12)",
+            "role": "derived"
+          },
+          null
+        ],
+        [
+          "M1",
+          "solar mass",
+          {
+            "reported": "1.820(14)",
+            "role": "derived"
+          },
+          null,
+          {
+            "reported": "1.831(10)",
+            "role": "derived"
+          }
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1518+4904",
+      "publication": "https://doi.org/10.1051/0004-6361:200810076",
+      "artifact_url": "https://pure.uva.nl/ws/files/1088874/65596_301869.pdf",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Five-telescope solution"
+        }
+      ],
+      "context": {
+        "EPHEM": "DE405",
+        "CLK": "TT(TAI)",
+        "uncertainty": "Nominal TEMPO2 values",
+        "orbital_decay": "The paper discusses PBDOT as an upper limit rather than a significant measurement."
+      },
+      "rows": [
+        [
+          "BINARY",
+          null,
+          "DD"
+        ],
+        [
+          "TIMING_SPAN",
+          "MJD",
+          "49670.7–54337.7"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "52000"
+        ],
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "15:18:16.799084(16)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+49:04:34.25119(16)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "24.4289793809236(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.62263(12)e-17"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "11.61139(8)"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-0.67(4)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-8.53(4)"
+        ],
+        [
+          "PB",
+          "day",
+          "8.6340050964(11)"
+        ],
+        [
+          "PBDOT",
+          "s/s",
+          {
+            "reported": "2.4(22)e-13",
+            "role": "fit consistent with zero"
+          }
+        ],
+        [
+          "T0",
+          "MJD",
+          "52857.71084163(17)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "20.0440029(4)"
+        ],
+        [
+          "OM",
+          "deg",
+          "342.554394(7)"
+        ],
+        [
+          "ECC",
+          null,
+          "0.24948451(3)"
+        ],
+        [
+          "XDOT",
+          "light-second/s",
+          "-1.1(3)e-14"
+        ],
+        [
+          "OMDOT",
+          "deg/yr",
+          "0.0113725(19)"
+        ],
+        [
+          "MTOT",
+          "solar mass",
+          {
+            "reported": "2.7183(7)",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM",
+          "pc",
+          {
+            "reported": "625(+90,-83)",
+            "role": "derived"
+          }
+        ]
+      ]
+    }
+  ]
+}

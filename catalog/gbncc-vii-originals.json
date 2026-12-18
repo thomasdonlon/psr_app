@@ -1,0 +1,39 @@
+{
+  "releases": [
+    {
+      "root": "data-1af36acecb2e609e064d3d7bf870c9920241f574",
+      "archive": "gbncc-published-timing.tar.gz",
+      "archive_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "patterns": [
+        "J0742+4110_swiggum+22.par",
+        "J1018-1523_swiggum+22.par",
+        "J1045-0436_swiggum+22.par",
+        "J1122-3546_swiggum+22.par",
+        "J1221-0633_swiggum+22.par",
+        "J1317-0157_swiggum+22.par",
+        "J1742-0203_swiggum+22.par",
+        "J2017-2737_swiggum+22.par",
+        "J2018-0414_swiggum+22.par",
+        "J2022+2534_swiggum+22.par",
+        "J2039-3616_swiggum+22.par"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/acb43f",
+      "artifact_url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574",
+      "version": "1af36acecb2e609e064d3d7bf870c9920241f574, Swiggum et al. 2023 published timing models",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "source_evidence": {
+    "survey_page": "https://astro.phys.wvu.edu/GBNCC/",
+    "repository": "https://github.com/GBNCC/data/tree/1af36acecb2e609e064d3d7bf870c9920241f574",
+    "scope": "11 readable, uniquely identified original timing files labeled swiggum+22.par."
+  },
+  "unindexed_artifacts": [
+    {
+      "path": "J0405+3347_swiggum+22.par",
+      "sha256": "2414b56e3e1e9903f67e601840ba418fd16a70d0e075c4bbbae14f8dd98be64a",
+      "git_blob_sha1": "fb63e6998837f10a7bf1781294c503d2a45bf383",
+      "reason": "Binary tar container mislabeled as .par; not a standalone timing solution."
+    }
+  ]
+}

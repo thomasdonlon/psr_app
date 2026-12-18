@@ -1,0 +1,424 @@
+{
+  "tables": [
+    {
+      "artifact_url": "https://arxiv.org/html/2611.29523v1#S3.T1",
+      "columns": [
+        {
+          "label": "Printed SCOPE timing column"
+        }
+      ],
+      "context": {
+        "compatibility": "Original file declares UNITS TCB, CLK TT(TAI), EPHEM DE405 and has CHI2R 1.6614; table prints 1.08769. Do not silently merge fit contexts.",
+        "fit_context": "ELL1 fit, eclipse phases 0.2\u20130.3 excluded, TOA errors EFAC-scaled; original author file is a separate record.",
+        "uncertainty": "Parentheses retained in last printed digits. Native scales represented with e-notation; no fitted-value conversion."
+      },
+      "publication": "https://arxiv.org/abs/2611.29523v1",
+      "pulsar": "J1840+1102",
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:40:09.4336593(61)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "+11:02:09.55669(15)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "624.7862114899211(51)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.55844(41)e-15"
+        ],
+        [
+          "PB",
+          "day",
+          "1.67988890549(14)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.69902219(18)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "60072.787868705(48)"
+        ],
+        [
+          "EPS1",
+          null,
+          "1.81(21)e-6"
+        ],
+        [
+          "EPS2",
+          null,
+          "-0.33(21)e-6"
+        ],
+        [
+          "PMRA",
+          "mas/yr",
+          "-1.73(10)"
+        ],
+        [
+          "PMDEC",
+          "mas/yr",
+          "-6.31(22)"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          {
+            "note": "Dispersion measure used for the reported timing fit.",
+            "reported": "98.8",
+            "role": "fixed"
+          }
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "60506.79"
+        ],
+        [
+          "POSEPOCH",
+          "MJD",
+          "60506.79"
+        ],
+        [
+          "DMEPOCH",
+          "MJD",
+          "60506.79"
+        ],
+        [
+          "DATA_SPAN",
+          "MJD",
+          "60112.82\u201361110.97"
+        ],
+        [
+          "NTOA",
+          null,
+          "368"
+        ],
+        [
+          "REDUCED_CHI2",
+          null,
+          "1.08769"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "2.142"
+        ],
+        [
+          "EFAC",
+          null,
+          "1.2889"
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar_mass",
+          {
+            "reported": "0.00186603057(46)",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "5.60",
+            "role": "DM_model_estimate"
+          }
+        ],
+        [
+          "DIST_DM_NE2025",
+          "kpc",
+          {
+            "reported": "5.50",
+            "role": "DM_model_estimate"
+          }
+        ]
+      ],
+      "table": "Table 1"
+    },
+    {
+      "artifact_url": "https://arxiv.org/html/2611.06640v2#S3.T1",
+      "columns": [
+        {
+          "label": "PINT refit after repeat blind APOLLO run (PEPOCH 60604)"
+        }
+      ],
+      "context": {
+        "dispersion_measure": "The table measurement is 39.495(1), while the table note says the timing fit fixed DM=39.48. Both are explicitly labeled; no reconciliation performed.",
+        "fit_context": "The reported repeat blind run and final PINT fit; retained as published evidence, not a reproduced phase connection.",
+        "original_models": "Code repository is linked in the paper; no original model file verified in this pass.",
+        "uncertainty": "Parenthetical marginal uncertainties retained. No posterior or covariance inferred."
+      },
+      "publication": "https://arxiv.org/abs/2611.06640v2",
+      "pulsar": "J1912-1215",
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s",
+          "19:12:34.49733(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s",
+          "-12:15:21.980(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "189.047239445402(8)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-3.024(2)e-16"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          {
+            "note": "Table note says the timing fit held DM fixed at 39.48; the reported DM measurement is retained separately.",
+            "reported": "39.495(1)",
+            "role": "separate_DM_measurement"
+          }
+        ],
+        [
+          "DM_FIT_FIXED",
+          "pc cm^-3",
+          {
+            "note": "Fixed timing-fit value from the Table 1 note; not substituted for the table DM measurement.",
+            "reported": "39.48",
+            "role": "fixed"
+          }
+        ],
+        [
+          "RM",
+          "rad/m^2",
+          "-31(26)"
+        ],
+        [
+          "PB",
+          "day",
+          "17.526125680(7)"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "60606.87637480(14)"
+        ],
+        [
+          "A1",
+          "light-second",
+          "23.4476454(6)"
+        ],
+        [
+          "EPS1",
+          null,
+          "-2.558(6)e-5"
+        ],
+        [
+          "EPS2",
+          null,
+          "6.76(6)e-6"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "START",
+          "MJD",
+          "59367.8"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "60805.9"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "60604.0"
+        ],
+        [
+          "NTOA",
+          null,
+          "96"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE421"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ],
+        [
+          "CHI2",
+          null,
+          "188.01"
+        ],
+        [
+          "REDUCED_CHI2",
+          null,
+          "2.19"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "5.08"
+        ],
+        [
+          "P0",
+          "s",
+          {
+            "reported": "0.0052896831656132(2)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "8.462(5)e-21",
+            "role": "derived"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "1.27",
+            "role": "DM_model_estimate"
+          }
+        ],
+        [
+          "DIST_DM_NE2025",
+          "kpc",
+          {
+            "reported": "1.67",
+            "role": "DM_model_estimate"
+          }
+        ]
+      ],
+      "table": "Table 1"
+    },
+    {
+      "artifact_url": "https://arxiv.org/html/2611.07668v1#S3.T3",
+      "columns": [
+        {
+          "label": "Radio orbital fit with independent session phase offsets"
+        }
+      ],
+      "context": {
+        "classification": "Reported redback classification; existing spider-orbit review applies.",
+        "fit_context": "Section 3.1 reports no unique phase connection across four sessions; the authors fit arbitrary session jumps and assumed zero eccentricity.",
+        "independent_optical_model": "Table 4 optical mass/distance model is not combined with this radio fit.",
+        "raw_data_availability": "Paper states raw GBT data public after 2027-01-09; none retrieved here.",
+        "uncertainty": "1-sigma uncertainties after EFAC scaling; original ms, hour and MJD TDB units retained. No spin/orbital derivative supplied."
+      },
+      "publication": "https://arxiv.org/abs/2611.07668v1",
+      "pulsar": "J2053+6905",
+      "rows": [
+        [
+          "P0",
+          "ms",
+          {
+            "note": "Printed as intrinsic spin period; no spin derivative reported in this table.",
+            "reported": "1.6755356257(69)",
+            "role": "reported"
+          }
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.682187(14)"
+        ],
+        [
+          "PB",
+          "hour",
+          "7.46657907(35)"
+        ],
+        [
+          "TASC",
+          "MJD TDB",
+          "60977.0508876(27)"
+        ],
+        [
+          "RMS",
+          "microsecond",
+          "~24"
+        ],
+        [
+          "REDUCED_CHI2_BEFORE_EFAC",
+          null,
+          "~1.29"
+        ],
+        [
+          "MASS_FUNCTION",
+          "solar_mass",
+          {
+            "reported": "0.00352186(22)",
+            "role": "derived"
+          }
+        ],
+        [
+          "M2_MIN",
+          "solar_mass",
+          {
+            "note": "Calculated with pulsar mass 1.35 solar masses and inclination 90 degrees; not an independent mass constraint.",
+            "reported": "0.2",
+            "role": "assumption_dependent"
+          }
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "44.13"
+        ],
+        [
+          "DIST_DM_NE2001",
+          "kpc",
+          {
+            "reported": "2.3",
+            "role": "DM_model_estimate"
+          }
+        ],
+        [
+          "DIST_DM_NE2025",
+          "kpc",
+          {
+            "reported": "3.0",
+            "role": "DM_model_estimate"
+          }
+        ],
+        [
+          "DIST_DM_YMW16",
+          "kpc",
+          {
+            "reported": "2.7",
+            "role": "DM_model_estimate"
+          }
+        ]
+      ],
+      "table": "Table 3"
+    }
+  ]
+}

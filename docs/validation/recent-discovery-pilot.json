@@ -1,0 +1,64 @@
+{
+  "code_sha256": {
+    "catalog/recent_discovery.py": "a2b4b796ca4609161d48f7cdf62f73d90788499caaab64675559e2e42d85914c",
+    "tests/test_recent_discovery.py": "700c6b6731da0865afa8c338bcfc1e60ca1e29bc6484e6f2a5face89efccfa6f"
+  },
+  "configuration": {
+    "end": "2026-11-30",
+    "parser_version": 1,
+    "providers": [
+      "arxiv",
+      "crossref"
+    ],
+    "query_terms": "pulsar timing",
+    "roster_sha256": "461bfabdc7ee1c9cd5b98d1d95741928687c9c2ae6fd6bedd038b03750c9b5c4",
+    "rows": 25,
+    "schema_version": 1,
+    "snapshot_manifest_sha256": "9eedbbd8043cdf986159d291945157b4643b29b677e1975c3c48569dde7e9d76",
+    "start": "2026-11-01",
+    "timing_sha256": "74ccd1b54f224b665dbd8e18678d1429fb8f923f9aaf2a7df58d748490e3e8c3"
+  },
+  "limitations": [
+    "Four out-of-roster metadata name mentions include a white-dwarf timing paper; they are not four verified pulsar discoveries.",
+    "Crossref remains incomplete (25/867); arXiv query-window exhaustion does not establish complete literature coverage.",
+    "Metadata discovery does not ingest timing values or change the 315/607 source-coverage result."
+  ],
+  "outside_roster_metadata_mentions": [
+    "J1840+1102",
+    "J1912-1215",
+    "J1912-4410",
+    "J2053+6905"
+  ],
+  "provider_coverage": {
+    "arxiv": {
+      "last_error": null,
+      "reported_total_results": 55,
+      "retrieved_records": 55,
+      "status": "query_window_exhausted"
+    },
+    "crossref": {
+      "last_error": null,
+      "reported_total_results": 867,
+      "retrieved_records": 25,
+      "status": "incomplete_search"
+    }
+  },
+  "publication_count": 80,
+  "run_directory": "build/discovery/recent-2026-11-pilot",
+  "run_files_sha256": {
+    "arxiv-000000.response": "6124cb8c53dd053b9c6352875a85c68cacc4eeb329e72bb4fdb0ba9f11b93ee7",
+    "arxiv-000025.response": "cee83bb6c3ed65a42d7222d42912cf8c194b16916fee415e9d3a11518aa9f527",
+    "arxiv-000050.response": "fbfec22b830e4551ee5b5bdf579769d1e72c54fb334e4cf6ee6ea976df63ad73",
+    "crossref-000000.response": "01f7eb561bb9a41d28672eb0ebf656c10b70725269a83e4862e394f0a1ea111d",
+    "publications.json": "06a2fd8a80cdfa5d36ca882a503892bf251cf399763264d118f1f7a6b2f88365",
+    "run.json": "dfc0f4408fe9178ff6d92d713d7b39dd3793eeddfdf4899b9ac6fb11794a30a6"
+  },
+  "scope": "Approved update-discovery implementation and bounded public metadata retrieval; no scientific selection, adoption or calibration changes.",
+  "snapshot_directory": "build/gbncc-checked-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "9eedbbd8043cdf986159d291945157b4643b29b677e1975c3c48569dde7e9d76",
+  "status": "bounded_live_discovery_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 41
+  }
+}

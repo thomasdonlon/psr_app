@@ -1,0 +1,27 @@
+{
+  "aliases": {
+    "J1939+2134": ["B1937+21"]
+  },
+  "releases": [
+    {
+      "root": "InPTA.DR2-e2806fcb2c238ec38dd80784dfcb1e6c82f54728",
+      "archive": "inpta-dr2.tar.gz",
+      "archive_sha256": "1c3f59e1e3c07c05ae1c37952e2125bd25d18448e4fa6b540814741517852c48",
+      "patterns": ["J*/*.DMX.par"],
+      "publication": "https://doi.org/10.1017/pasa.2025.10066",
+      "artifact_url": "https://codeload.github.com/inpta/InPTA.DR2/tar.gz/e2806fcb2c238ec38dd80784dfcb1e6c82f54728",
+      "version": "e2806fcb2c238ec38dd80784dfcb1e6c82f54728",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": "InPTA.DR2-e2806fcb2c238ec38dd80784dfcb1e6c82f54728",
+      "archive": "inpta-dr2.tar.gz",
+      "archive_sha256": "1c3f59e1e3c07c05ae1c37952e2125bd25d18448e4fa6b540814741517852c48",
+      "patterns": ["DM12.par/*.par"],
+      "publication": "https://arxiv.org/abs/2512.20455",
+      "artifact_url": "https://codeload.github.com/inpta/InPTA.DR2/tar.gz/e2806fcb2c238ec38dd80784dfcb1e6c82f54728",
+      "version": "e2806fcb2c238ec38dd80784dfcb1e6c82f54728",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

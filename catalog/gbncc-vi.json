@@ -1,0 +1,21 @@
+{
+  "releases": [
+    {
+      "root": "data-1af36acecb2e609e064d3d7bf870c9920241f574",
+      "archive": "gbncc-published-timing.tar.gz",
+      "archive_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "patterns": [
+        "J1759+5036_agazie+21.par"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/ac142b",
+      "artifact_url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574",
+      "version": "1af36acecb2e609e064d3d7bf870c9920241f574, Agazie et al. 2021 collaboration timing files",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "source_evidence": {
+    "survey_page": "https://astro.phys.wvu.edu/GBNCC/",
+    "paper": "https://arxiv.org/abs/2102.10214",
+    "scope": "1 original files with source identity checks. Other model versions and printed tables remain separate evidence."
+  }
+}

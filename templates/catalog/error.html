@@ -1,0 +1,9 @@
+{% extends "catalog/base.html" %}
+{% block title %}Record unavailable · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+<section class="intro">
+  <h1>Record unavailable</h1>
+  <p>The requested pulsar or timing record is absent from this snapshot.</p>
+  <a href="{{ url_for('catalog_index') }}">Browse the catalog</a>
+</section>
+{% endblock %}

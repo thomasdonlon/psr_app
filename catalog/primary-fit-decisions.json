@@ -1,0 +1,114 @@
+{
+  "decisions": [
+    {
+      "pulsar": "J0437-4715",
+      "method": "orbital",
+      "identity": {
+        "artifact_url": "https://arxiv.org/html/2407.07132#S3.T1",
+        "column": {
+          "label": "PPTA-DR3"
+        },
+        "publication": "https://arxiv.org/abs/2407.07132",
+        "table": "Table 1",
+        "transcription_sha256": "9970988134a5e6991b1e0c1780bbb7b12f37766857c90d6b5e3de507ff68d465"
+      },
+      "decision": "adopt_intact_fit",
+      "rationale": "Approved use of dedicated Parkes PPTA-DR3 solution with its timing parallax."
+    },
+    {
+      "pulsar": "J1909-3744",
+      "method": "orbital",
+      "decision": "adopt_intact_fit",
+      "rationale": "Approved use of the smallest comparable propagated uncertainty among the three reviewed fits. Preserve their spread separately.",
+      "identity": {
+        "path": "3PC_TimingModels/J1909-3744_NRT.par",
+        "sha256": "6493dc04ccb4241d9a532679a2f02c21384e2e8df0e612427b627775c02edcd5",
+        "source": {
+          "archive_sha256": "7315d6c62d8b75a9a672e8beed7fc50eb58913fa97194fba0e92c5b8eee07207",
+          "artifact_url": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/3rd_PSR_catalog/3PC_TimingModels_20230725.tgz",
+          "publication": "https://doi.org/10.3847/1538-4357/acee67",
+          "retrieved": "2026-11-21",
+          "version": "Fermi 3PC electronic supplement, 2023-07-25"
+        }
+      }
+    },
+    {
+      "pulsar": "J1231-1411",
+      "method": "orbital",
+      "decision": "adopt_intact_fit",
+      "rationale": "Approved use of the published Table 1 orbital derivative and diagonal propagation of the intact timing column. Retain the result across zero.",
+      "identity": {
+        "artifact_url": "https://arxiv.org/pdf/2511.10529v2#page=6",
+        "column": {
+          "label": "GBT and Nançay radio linear regression"
+        },
+        "publication": "https://doi.org/10.3847/1538-4357/ae3d95",
+        "table": "Table 1",
+        "transcription_sha256": "03a40c6b22a40e0b72b72d0a1e6990ecc326deefa6fed67ea7447df8da837139"
+      }
+    }
+  ],
+  "fit_sensitivity": {
+    "J1909-3744": {
+      "timing_sha256": "06b923144c6b65f62fb634d97d841c8a266021d53cba60f9419be61e2484aa74",
+      "estimates": [
+        {
+          "fit": {
+            "path": "3PC_TimingModels/J1909-3744_NRT.par",
+            "sha256": "6493dc04ccb4241d9a532679a2f02c21384e2e8df0e612427b627775c02edcd5",
+            "source": {
+              "archive_sha256": "7315d6c62d8b75a9a672e8beed7fc50eb58913fa97194fba0e92c5b8eee07207",
+              "artifact_url": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/3rd_PSR_catalog/3PC_TimingModels_20230725.tgz",
+              "publication": "https://doi.org/10.3847/1538-4357/acee67",
+              "retrieved": "2026-11-21",
+              "version": "Fermi 3PC electronic supplement, 2023-07-25"
+            }
+          },
+          "acceleration_mm_s_yr": 0.4924493976321737,
+          "uncertainty_mm_s_yr": 0.2864375391386196
+        },
+        {
+          "fit": {
+            "path": "J1909-3744.par",
+            "sha256": "00eabe71929ff387bd08ee1395e7c6459f41f0c161d6bf62222b36d2df8df4bd",
+            "source": {
+              "artifact_url": "https://github.com/danielreardon/PPTA-DR3/tree/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all",
+              "publication": "https://doi.org/10.1017/pasa.2023.36",
+              "retrieved": "2026-11-21",
+              "version": "fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa"
+            }
+          },
+          "acceleration_mm_s_yr": 3.889205943684331,
+          "uncertainty_mm_s_yr": 0.35349975626062324
+        },
+        {
+          "fit": {
+            "path": "NANOGrav15yr_PulsarTiming_v2.1.0/narrowband/par/J1909-3744_PINT_20220303.nb.par",
+            "sha256": "1198bdee5ce08c58161b9959d1c54efe323ffb7423cd6c3d16759be1f8cec901",
+            "source": {
+              "archive_sha256": "91476bf20d4c8baa9f5ad39c6e114b581478a5a7e269876489cafc8f62c5708f",
+              "artifact_url": "https://zenodo.org/records/16051178/files/NANOGrav15yr_PulsarTiming_v2.1.0.tar.gz",
+              "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+              "retrieved": "2026-11-21",
+              "version": "Zenodo 16051178, v2.1.0"
+            }
+          },
+          "acceleration_mm_s_yr": 1.2052405131730002,
+          "uncertainty_mm_s_yr": 0.6269147534947868
+        }
+      ]
+    }
+  },
+  "external_distances": {
+    "J1231-1411": {
+      "publication": "https://doi.org/10.1093/mnras/stv1908",
+      "locator": "Testa et al. (2015), Table 6 and Figure 6",
+      "method": "helium white dwarf model photometric distance",
+      "interval_95_kpc": [
+        0.35,
+        0.51
+      ],
+      "interpretation": "Approved PAD approximation treating the published model range as a central 95% interval. The source imposes a white dwarf age below 10 Gyr."
+    }
+  }
+}

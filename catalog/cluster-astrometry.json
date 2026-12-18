@@ -1,0 +1,44 @@
+{
+  "Terzan5": {
+    "distance": {
+      "mean": 6.62,
+      "sigma": 0.15,
+      "publication": "https://doi.org/10.1051/0004-6361/202449303",
+      "locator": "Section 1"
+    },
+    "proper_motion": {
+      "mean": [
+        -1.989,
+        -5.243
+      ],
+      "sigma": [
+        0.068,
+        0.066
+      ],
+      "publication": "https://academic.oup.com/mnras/article/510/4/5945/6482848",
+      "locator": "Moreno et al., Terzan 5 input catalog row"
+    },
+    "timing_publication": "https://doi.org/10.1051/0004-6361/202449303"
+  },
+  "M62": {
+    "distance": {
+      "mean": 6.03,
+      "sigma": 0.09,
+      "publication": "https://doi.org/10.1093/mnras/stae816",
+      "locator": "Section 1 footnote 1, kinematic cluster distance"
+    },
+    "proper_motion": {
+      "mean": [
+        -4.982,
+        -2.962
+      ],
+      "sigma": [
+        0.011,
+        0.011
+      ],
+      "publication": "https://academic.oup.com/mnras/article/504/1/1355/6237524",
+      "locator": "Vasiliev and Baumgardt, NGC 6266 catalog row"
+    },
+    "timing_publication": "https://doi.org/10.1093/mnras/stae816"
+  }
+}

@@ -1,0 +1,8 @@
+{% extends 'catalog/base.html' %}
+{% block title %}{{ product.record.title }} · Compiled maps{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>{{ product.record.title }}</h1><p><a href="{{ url_for('catalog_maps') }}">All compiled maps</a> · <a href="{{ url_for('catalog_map_download', identifier=identifier) }}">Download original plot</a> · <a href="{{ url_for('catalog_map_provenance', identifier=identifier) }}">Download provenance JSON</a></p></section>
+<figure>{% if product.preview %}<img class="compiled-map" src="{{ url_for('catalog_map_plot', identifier=identifier) }}" alt="{{ product.record.caption }}">{% else %}<p>This plot is a PDF. Use the original-plot download to view it.</p>{% endif %}<figcaption>{{ product.record.caption }}</figcaption></figure>
+<section><h2>Recorded provenance</h2><pre class="provenance-json">{{ product.record.provenance|tojson(indent=2) }}</pre></section>
+<details><summary>Verified product identity</summary><dl><dt>Plot SHA-256</dt><dd><code>{{ product.record.sha256 }}</code></dd><dt>Manifest SHA-256</dt><dd><code>{{ product.manifest_sha256 }}</code></dd>{% for key,value in product.inputs.items() %}<dt>{{ key }}</dt><dd><code>{{ value }}</code></dd>{% endfor %}</dl></details>
+{% endblock %}

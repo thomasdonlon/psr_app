@@ -1,0 +1,27 @@
+{
+  "artifacts": {
+    "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucC_final3.par": {
+      "artifact_path": "47TucC_final3.par",
+      "attempted_utc": "2026-11-30T21:12:14+00:00",
+      "expected_sha256": "bc82c1d6744444701dd8b8c3774606b76e0c35e7828f0654d4168a9b3756a12a",
+      "filename": "47TucC_final3.par",
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "resolved_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucC_final3.par",
+      "sha256": "bc82c1d6744444701dd8b8c3774606b76e0c35e7828f0654d4168a9b3756a12a",
+      "status": "available",
+      "url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucC_final3.par"
+    },
+    "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/C_51600.par": {
+      "artifact_path": "C_51600.par",
+      "attempted_utc": "2026-11-30T21:12:12+00:00",
+      "expected_sha256": "9626422ab591a6fcb6a3b0bfc869c31e499c1a9a2078f36b7cf5a2ff74f61727",
+      "filename": "C_51600.par",
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "resolved_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/C_51600.par",
+      "sha256": "9626422ab591a6fcb6a3b0bfc869c31e499c1a9a2078f36b7cf5a2ff74f61727",
+      "status": "available",
+      "url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/C_51600.par"
+    }
+  },
+  "manifest_sha256": "0758c0a464233ab9b992f1e5575988d474fc175ee40217f765fe31911fc2a233"
+}

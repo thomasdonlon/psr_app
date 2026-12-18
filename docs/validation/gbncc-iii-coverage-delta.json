@@ -1,0 +1,577 @@
+{
+  "changed_record_counts": {
+    "J0054+6946": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0058+4950": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0111+6624": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0137+6349": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0212+5222": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0325+6744": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0335+6623": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0358+4155": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0358+6627": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0509+3801": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0518+5416": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0612+3721": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0738+6904": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0740+6620": {
+      "current": {
+        "timing_files_in_searched_inventories": 11,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 10,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0747+6646": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J0944+4106": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1059+6459": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1125+7819": {
+      "current": {
+        "timing_files_in_searched_inventories": 10,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 9,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1624+8643": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1628+4406": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1641+8049": {
+      "current": {
+        "timing_files_in_searched_inventories": 2,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1647+6608": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1710+4923": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1800+5034": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1815+5546": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1821+4147": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1859+7654": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1923+4243": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1934+5219": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1938+6604": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1941+4320": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1942+8106": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1954+4357": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J1955+6708": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2001+4258": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2017+5906": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2027+7502": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2123+5434": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "below_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2137+6428": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2208+4056": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2228+6447": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2241+6941": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2310+6706": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2312+6931": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    },
+    "J2351+8533": {
+      "current": {
+        "timing_files_in_searched_inventories": 1,
+        "timing_table_columns_in_searched_inventories": 0
+      },
+      "field_screen": "at_or_above_threshold",
+      "previous": {
+        "timing_files_in_searched_inventories": 0,
+        "timing_table_columns_in_searched_inventories": 0
+      }
+    }
+  },
+  "coverage_by_field_screen": {
+    "at_or_above_threshold": {
+      "coverage_lost": [],
+      "current_with_timing_data": 615,
+      "newly_covered": [
+        "J0054+6946",
+        "J0058+4950",
+        "J0111+6624",
+        "J0137+6349",
+        "J0212+5222",
+        "J0325+6744",
+        "J0335+6623",
+        "J0358+4155",
+        "J0518+5416",
+        "J0612+3721",
+        "J0738+6904",
+        "J0747+6646",
+        "J0944+4106",
+        "J1059+6459",
+        "J1624+8643",
+        "J1647+6608",
+        "J1800+5034",
+        "J1815+5546",
+        "J1821+4147",
+        "J1859+7654",
+        "J1923+4243",
+        "J1934+5219",
+        "J1941+4320",
+        "J1954+4357",
+        "J2001+4258",
+        "J2017+5906",
+        "J2027+7502",
+        "J2137+6428",
+        "J2208+4056",
+        "J2228+6447",
+        "J2241+6941",
+        "J2310+6706",
+        "J2312+6931",
+        "J2351+8533"
+      ],
+      "previous_with_timing_data": 581,
+      "roster_count": 2291
+    },
+    "below_threshold": {
+      "coverage_lost": [],
+      "current_with_timing_data": 300,
+      "newly_covered": [
+        "J0358+6627",
+        "J0509+3801",
+        "J1628+4406",
+        "J1710+4923",
+        "J1938+6604",
+        "J1942+8106",
+        "J1955+6708",
+        "J2123+5434"
+      ],
+      "previous_with_timing_data": 292,
+      "roster_count": 607
+    },
+    "unavailable": {
+      "coverage_lost": [],
+      "current_with_timing_data": 50,
+      "newly_covered": [],
+      "previous_with_timing_data": 50,
+      "roster_count": 1605
+    }
+  },
+  "current_snapshot_manifest_sha256": "f0866f92f30f26f4a8e98bba278a6aa686f3d2d8b81b9afacd8fe8ef8d1a6a07",
+  "current_timing_sha256": "b2d8e93298937307638484d1e853a54754373fbba40f1251f2892e87b45b4a0e",
+  "database_sha256": "bac32471fef3e60cfd734f1db85503a9bd0a565018cb98edff54475f87eb642f",
+  "generator_sha256": "23c194d1f259154346bc064bd486d1d8a0c5bb8a6eaa258c4158c6b2f1f011cc",
+  "limitations": [
+    "Timing-source coverage does not establish acceleration eligibility or scientific fit adoption.",
+    "Different ATNF rosters or field-screen thresholds require a separate identity and scope review."
+  ],
+  "previous_snapshot_manifest_sha256": "3d7a1798ba6c77afceb944b911970e6614aae2fbece430c9fbe2dddd2865c391",
+  "previous_timing_sha256": "d624f5365d572db28477d54f1d59cf59b98d87be2250992bc44d5faa225bbcf3",
+  "status": "same_roster_coverage_comparison"
+}

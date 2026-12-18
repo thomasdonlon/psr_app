@@ -1,0 +1,188 @@
+{
+  "apollo_DM_context": {
+    "action": "Preserve separately; no reconciliation.",
+    "fit_fixed_in_table_note": "39.48",
+    "table": "39.495(1)"
+  },
+  "j2053_phase_connection": "Authors report nonunique phase connection; session jumps retained as context.",
+  "scope": "Published source collection only; no new eligibility, adopted timing fit, converted clock system, calibrated model or acceleration release.",
+  "scope_file_table_discrepancies": {
+    "original_declared_context": {
+      "CLK": "TT(TAI)",
+      "EPHEM": "DE405",
+      "UNITS": "TCB"
+    },
+    "reduced_chi_square": {
+      "original": "1.6614 356",
+      "table": "1.08769"
+    }
+  },
+  "scope_original_comparisons": [
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 2,
+        "trailing_tokens": [
+          "1",
+          "0.00000611970688044783"
+        ],
+        "value_token": "18:40:09.4336593"
+      },
+      "parameter": "RAJ",
+      "reported": "18:40:09.4336593(61)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 3,
+        "trailing_tokens": [
+          "1",
+          "0.00014690415677167973"
+        ],
+        "value_token": "+11:02:09.55669"
+      },
+      "parameter": "DECJ",
+      "reported": "+11:02:09.55669(15)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 4,
+        "trailing_tokens": [
+          "1",
+          "0.00000000000506653822"
+        ],
+        "value_token": "624.78621148992105105"
+      },
+      "parameter": "F0",
+      "reported": "624.7862114899211(51)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 5,
+        "trailing_tokens": [
+          "1",
+          "4.1081039386773177596e-19"
+        ],
+        "value_token": "-4.5584372690619145812e-15"
+      },
+      "parameter": "F1",
+      "reported": "-4.55844(41)e-15"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 15,
+        "trailing_tokens": [
+          "1",
+          "0.00000000014172822301"
+        ],
+        "value_token": "1.6798889054922656229"
+      },
+      "parameter": "PB",
+      "reported": "1.67988890549(14)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 16,
+        "trailing_tokens": [
+          "1",
+          "0.00000018433434475815"
+        ],
+        "value_token": "1.6990221898563597411"
+      },
+      "parameter": "A1",
+      "reported": "1.69902219(18)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 20,
+        "trailing_tokens": [
+          "1",
+          "0.00000004779084913708"
+        ],
+        "value_token": "60072.787868704817402"
+      },
+      "parameter": "TASC",
+      "reported": "60072.787868705(48)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 21,
+        "trailing_tokens": [
+          "1",
+          "0.00000021221094221988"
+        ],
+        "value_token": "1.811275729779599512e-06"
+      },
+      "parameter": "EPS1",
+      "reported": "1.81(21)e-6"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 22,
+        "trailing_tokens": [
+          "1",
+          "0.00000021017580078223"
+        ],
+        "value_token": "-3.2960841968397644073e-07"
+      },
+      "parameter": "EPS2",
+      "reported": "-0.33(21)e-6"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 10,
+        "trailing_tokens": [
+          "1",
+          "0.10355450850596688295"
+        ],
+        "value_token": "-1.7294375998291690781"
+      },
+      "parameter": "PMRA",
+      "reported": "-1.73(10)"
+    },
+    {
+      "matches_printed_precision": true,
+      "original": {
+        "line": 11,
+        "trailing_tokens": [
+          "1",
+          "0.21563739840438089779"
+        ],
+        "value_token": "-6.3121250437562652354"
+      },
+      "parameter": "PMDEC",
+      "reported": "-6.31(22)"
+    }
+  ],
+  "sources": [
+    {
+      "path": "artifacts/scope-j1840-2026.html",
+      "sha256": "65eb8fbee6e4ae063a38d83a8bb3a1c344567b5071c5d9d784bbf32a7e440f4b",
+      "url": "https://arxiv.org/html/2611.29523v1"
+    },
+    {
+      "path": "artifacts/apollo-j1912-2026.html",
+      "sha256": "5f55be2520ba794bbfd7c0abbdc59ed287dab4d15d7667586e79d56f55fe4377",
+      "url": "https://arxiv.org/html/2611.06640v2"
+    },
+    {
+      "path": "artifacts/j2053-discovery-2026.html",
+      "sha256": "d92d82a3b5817c293da31e065b67d70942b287c246a947328306fc048ccd9374",
+      "url": "https://arxiv.org/html/2611.07668v1"
+    },
+    {
+      "path": "artifacts/scope-2026/1840+1102.par",
+      "sha256": "01e58dada42be1b2e1a609459c4062e0a00f492ad56a3f0d1404acaea271c689",
+      "url": "https://www.ncra.tifr.res.in/~ymaan/parfiles/1840%2B1102.par"
+    }
+  ],
+  "status": "three_primary_sources_checked"
+}

@@ -1,0 +1,10 @@
+{% extends 'catalog/base.html' %}
+{% block title %}Data dictionary · {{ version }}{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>Data dictionary · {{ version }}</h1>
+<p><a href="{{ url_for('catalog_release_detail', version=version) }}">Release details</a> · <a href="{{ url_for('catalog_release_file', version=version, filename='data-dictionary.json') }}">Download original dictionary JSON</a></p>
+<p>{{ dictionary.missing_value or 'See individual field descriptions for missing-value conventions.' }}</p></section>
+<div class="table-scroll"><table><thead><tr><th>CSV column</th><th>Recorded definition and units</th></tr></thead><tbody>
+{% for column in dictionary.columns %}<tr><th scope="row"><code>{{ column.name }}</code></th><td>{{ column.description }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}

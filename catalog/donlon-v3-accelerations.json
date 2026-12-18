@@ -1,0 +1,353 @@
+{
+  "binary": [
+    {
+      "acceleration": "4.544793156",
+      "pulsar": "J0218+4232",
+      "uncertainty": "1.365747581"
+    },
+    {
+      "acceleration": "-0.5611459307",
+      "pulsar": "J0437-4715",
+      "uncertainty": "0.920054578"
+    },
+    {
+      "acceleration": "1.239267425",
+      "pulsar": "J0613-0200",
+      "uncertainty": "0.7709218836"
+    },
+    {
+      "acceleration": "-0.4888098616",
+      "pulsar": "J0737-3039A",
+      "uncertainty": "18.2143155"
+    },
+    {
+      "acceleration": "-0.4888098616",
+      "pulsar": "J0737-3039B",
+      "uncertainty": "18.2143155"
+    },
+    {
+      "acceleration": "-1.137339625",
+      "pulsar": "J0740+6620",
+      "uncertainty": "7.128393678"
+    },
+    {
+      "acceleration": "-1.188269743",
+      "pulsar": "J0751+1807",
+      "uncertainty": "1.690308847"
+    },
+    {
+      "acceleration": "-4.641502774",
+      "pulsar": "J1012+5307",
+      "uncertainty": "6.078491572"
+    },
+    {
+      "acceleration": "3.441376858",
+      "pulsar": "J1017-7156",
+      "uncertainty": "3.644175716"
+    },
+    {
+      "acceleration": "-6.536207071",
+      "pulsar": "J1022+1001",
+      "uncertainty": "2.411477804"
+    },
+    {
+      "acceleration": "3.137383925",
+      "pulsar": "J1125-6014",
+      "uncertainty": "1.878949458"
+    },
+    {
+      "acceleration": "5.305778146",
+      "pulsar": "J1455-3330",
+      "uncertainty": "3.161666155"
+    },
+    {
+      "acceleration": "1.701941734",
+      "pulsar": "J1518+4904",
+      "uncertainty": "2.790869102"
+    },
+    {
+      "acceleration": "1.717378235",
+      "pulsar": "J1600-3053",
+      "uncertainty": "0.7634160992"
+    },
+    {
+      "acceleration": "-0.4370652143",
+      "pulsar": "J1603-7202",
+      "uncertainty": "1.926577956"
+    },
+    {
+      "acceleration": "1.098115326",
+      "pulsar": "J1614-2230",
+      "uncertainty": "1.463337413"
+    },
+    {
+      "acceleration": "2.626548873",
+      "pulsar": "J1640+2224",
+      "uncertainty": "1.461288186"
+    },
+    {
+      "acceleration": "-0.6078783338",
+      "pulsar": "J1713+0747",
+      "uncertainty": "0.1183714051"
+    },
+    {
+      "acceleration": "1.133996065",
+      "pulsar": "J1738+0333",
+      "uncertainty": "4.125751232"
+    },
+    {
+      "acceleration": "3.516412665",
+      "pulsar": "J1741+1351",
+      "uncertainty": "2.816039945"
+    },
+    {
+      "acceleration": "-0.02775848316",
+      "pulsar": "J1909-3744",
+      "uncertainty": "3.154757624"
+    },
+    {
+      "acceleration": "-6.825482869",
+      "pulsar": "B1913+16",
+      "uncertainty": "0.3399265855"
+    },
+    {
+      "acceleration": "0.9011184618",
+      "pulsar": "J1933-6211",
+      "uncertainty": "1.682035552"
+    },
+    {
+      "acceleration": "10.12400499",
+      "pulsar": "J2129-5721",
+      "uncertainty": "5.951322894"
+    },
+    {
+      "acceleration": "-0.400590657",
+      "pulsar": "J2145-0750",
+      "uncertainty": "0.3260564205"
+    },
+    {
+      "acceleration": "-0.7426882733",
+      "pulsar": "J2222-0137",
+      "uncertainty": "0.3355595398"
+    },
+    {
+      "acceleration": "-5.792644097",
+      "pulsar": "J2234+0611",
+      "uncertainty": "8.572858279"
+    }
+  ],
+  "source": {
+    "dataset": "https://github.com/thomasdonlon/Empirical_Model_MSP_Spindown_Accels/blob/6cb4e31f6b2e732f5973b024634507c2e4f59988/v3/data.csv",
+    "dataset_sha256": "35a03b5db490fc90ec0360d06b6bc8046e4df4eb8b436dabc0001a1a5ca59e02",
+    "name": "Donlon et al. 2025 \u00b7 v3",
+    "publication": "https://arxiv.org/abs/2501.03409",
+    "units": "mm/s/yr"
+  },
+  "spin": [
+    {
+      "acceleration": "-0.4769475599",
+      "pulsar": "J0030+0451",
+      "uncertainty": "0.5324964178"
+    },
+    {
+      "acceleration": "8.386202387",
+      "pulsar": "J0125-2327",
+      "uncertainty": "1.266725949"
+    },
+    {
+      "acceleration": "2.244767907",
+      "pulsar": "J0340+4130",
+      "uncertainty": "0.6700164215"
+    },
+    {
+      "acceleration": "-0.3943517387",
+      "pulsar": "J0437-4715",
+      "uncertainty": "1.055823384"
+    },
+    {
+      "acceleration": "5.680056465",
+      "pulsar": "J0613-0200",
+      "uncertainty": "0.7550533088"
+    },
+    {
+      "acceleration": "-4.366579563",
+      "pulsar": "J0645+5158",
+      "uncertainty": "0.4208307856"
+    },
+    {
+      "acceleration": "21.26660127",
+      "pulsar": "J0740+6620",
+      "uncertainty": "3.936712695"
+    },
+    {
+      "acceleration": "0.667764432",
+      "pulsar": "J0751+1807",
+      "uncertainty": "0.6360110447"
+    },
+    {
+      "acceleration": "-2.462616333",
+      "pulsar": "J0931-1902",
+      "uncertainty": "0.9157356516"
+    },
+    {
+      "acceleration": "-2.55519319",
+      "pulsar": "J1012+5307",
+      "uncertainty": "1.565562574"
+    },
+    {
+      "acceleration": "2.353404835",
+      "pulsar": "J1012-4235",
+      "uncertainty": "1.019036266"
+    },
+    {
+      "acceleration": "4.144113802",
+      "pulsar": "J1017-7156",
+      "uncertainty": "1.580052806"
+    },
+    {
+      "acceleration": "9.508125082",
+      "pulsar": "J1125-6014",
+      "uncertainty": "1.534281862"
+    },
+    {
+      "acceleration": "4.711417624",
+      "pulsar": "J1400-1431",
+      "uncertainty": "7.954031187"
+    },
+    {
+      "acceleration": "2.344191802",
+      "pulsar": "J1600-3053",
+      "uncertainty": "0.6394692084"
+    },
+    {
+      "acceleration": "0.7221042503",
+      "pulsar": "J1614-2230",
+      "uncertainty": "1.318512354"
+    },
+    {
+      "acceleration": "1.214875907",
+      "pulsar": "J1640+2224",
+      "uncertainty": "1.013472234"
+    },
+    {
+      "acceleration": "-1.095888927",
+      "pulsar": "J1713+0747",
+      "uncertainty": "0.5214687818"
+    },
+    {
+      "acceleration": "-0.2353011386",
+      "pulsar": "J1721-2457",
+      "uncertainty": "4.536051562"
+    },
+    {
+      "acceleration": "-0.3435690412",
+      "pulsar": "J1744-1134",
+      "uncertainty": "0.5545913877"
+    },
+    {
+      "acceleration": "3.115569526",
+      "pulsar": "J1751-2857",
+      "uncertainty": "0.8518570619"
+    },
+    {
+      "acceleration": "-2.019572226",
+      "pulsar": "J1801-1417",
+      "uncertainty": "1.642753968"
+    },
+    {
+      "acceleration": "2.5353836",
+      "pulsar": "J1832-0836",
+      "uncertainty": "7.360091285"
+    },
+    {
+      "acceleration": "0.5702426926",
+      "pulsar": "J1853+1303",
+      "uncertainty": "0.5768365778"
+    },
+    {
+      "acceleration": "-2.070369417",
+      "pulsar": "J1909-3744",
+      "uncertainty": "3.213641801"
+    },
+    {
+      "acceleration": "-1.986094037",
+      "pulsar": "J1910+1256",
+      "uncertainty": "0.7267709434"
+    },
+    {
+      "acceleration": "1.074862899",
+      "pulsar": "J1911-1114",
+      "uncertainty": "6.932631747"
+    },
+    {
+      "acceleration": "0.1255604209",
+      "pulsar": "J1923+2515",
+      "uncertainty": "2.775262066"
+    },
+    {
+      "acceleration": "-2.220519254",
+      "pulsar": "J1933-6211",
+      "uncertainty": "1.538106286"
+    },
+    {
+      "acceleration": "-2.604017243",
+      "pulsar": "J1944+0907",
+      "uncertainty": "13.53439246"
+    },
+    {
+      "acceleration": "-8.945084411",
+      "pulsar": "J1946+3417",
+      "uncertainty": "13.04027998"
+    },
+    {
+      "acceleration": "-3.729746854",
+      "pulsar": "J2010-1323",
+      "uncertainty": "1.087198433"
+    },
+    {
+      "acceleration": "5.658116453",
+      "pulsar": "J2017+0603",
+      "uncertainty": "0.7451141122"
+    },
+    {
+      "acceleration": "-3.09949187",
+      "pulsar": "J2033+1734",
+      "uncertainty": "1.823226786"
+    },
+    {
+      "acceleration": "-2.754436505",
+      "pulsar": "J2124-3358",
+      "uncertainty": "1.508572004"
+    },
+    {
+      "acceleration": "10.04932624",
+      "pulsar": "J2129-5721",
+      "uncertainty": "5.807571549"
+    },
+    {
+      "acceleration": "5.113512884",
+      "pulsar": "J2229+2643",
+      "uncertainty": "6.355776217"
+    },
+    {
+      "acceleration": "0.1814775406",
+      "pulsar": "J2234+0611",
+      "uncertainty": "0.8666704806"
+    },
+    {
+      "acceleration": "0.6092616284",
+      "pulsar": "J2302+4442",
+      "uncertainty": "4.40019553"
+    },
+    {
+      "acceleration": "-0.4120172339",
+      "pulsar": "J2317+1439",
+      "uncertainty": "0.5233874797"
+    },
+    {
+      "acceleration": "1.67927956",
+      "pulsar": "J2322-2650",
+      "uncertainty": "2.069637395"
+    }
+  ]
+}

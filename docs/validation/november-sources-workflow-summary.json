@@ -1,0 +1,62 @@
+{
+  "below_threshold_covered": 315,
+  "code_sha256": {
+    "catalog/discovery_reassessment.py": "5f0e899295e221195ecb8bc4a6d62dd6039f58145c32d5531a7061524a624f83",
+    "catalog/recent_discovery.py": "bface817db7a7317f6e89ea12cb104e70e806b31e42e8059217dedc7aa6e01b3",
+    "tests/test_recent_discovery.py": "7d4ad19ede20a57811c2708ddc75172c6db5b0958a2af12c20fceb1cb378dcd6"
+  },
+  "fit_decisions_blank": true,
+  "indexed_pulsars": 1022,
+  "new_original_models": 1,
+  "new_outside_roster_pulsars": [
+    "J1840+1102",
+    "J1912-1215",
+    "J2053+6905"
+  ],
+  "new_table_columns": 3,
+  "orbital_diagnostic": {
+    "intact_fits": 89,
+    "report_sha256": "94d740e359b18a1c9202c9ca64c53a6a6f08af3706a1f85250f73012e09528a1",
+    "systems": 13
+  },
+  "primary_review": "build/november-sources-reviewed-context-2026-11-30.json",
+  "primary_review_sha256": "5dd22727258e0a161c9286532eafdbcc7a68462a3e87fe9439e8d4533ac21afb",
+  "publication_table_columns": 135,
+  "reassessment": "build/discovery/november-sources-reassessment.json",
+  "reassessment_sha256": "8b93f3635edf2a6600d052e14c0b86c0e80c4f1d7ab25fa0fb05358b7b9b942b",
+  "registered_artifacts": {
+    "available": 92
+  },
+  "remaining_below_threshold_gaps": 292,
+  "reused_rule_approvals": 8,
+  "review_packet": "build/november-sources-review-packet-2026-11-30",
+  "review_packet_files_sha256": {
+    "decisions.csv": "e1064c700b971c900150cbf02ee447cad487ca9f1d6493b8be791223aa5cbbe9",
+    "fit-proposals.json": "66b906c1e480d209ba332caf761446142d183fe780826900264653ac898ea56c",
+    "grouped-review.json": "fc4a3cda8edcdaa65eb6115607601ad8d66a96acc908817aba6363086e21c97d",
+    "packet.json": "44d9d3b75d799391d81c388056b8b9ccde38b9b4368a694954cafdd2e947fdd0",
+    "rule-approvals.json": "959bcdc722e0aa0d7b555acd223f5e17138dbc50e51561eb39c75f2307b84f05",
+    "rule-decisions.json": "959bcdc722e0aa0d7b555acd223f5e17138dbc50e51561eb39c75f2307b84f05",
+    "sample-review.json": "f6ed750d2431f73319c6939f4fee6439ed35d8684096d91577e5cf905ac07f66"
+  },
+  "scope": "Original-source ingestion, literal table transcription and offline metadata reassessment. No adoption of scientific fits, clock conversions, eligibility changes, calibration refit or acceleration release.",
+  "snapshot_directory": "build/november-sources-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "source_verification_sha256": "09ef51889e849fdcf828e6f7abdbca964a0ad349be4988e6552fe2f4faa4c82c",
+  "status": "november_primary_sources_ingested_and_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 42
+  },
+  "timing_files": 2648,
+  "web_check": {
+    "counts": {
+      "catalog_pages": 6,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "status": "passed"
+  }
+}

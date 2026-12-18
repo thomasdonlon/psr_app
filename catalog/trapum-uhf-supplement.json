@@ -1,0 +1,31 @@
+{
+  "releases": [
+    {
+      "root": "stag406_supplemental_files",
+      "patterns": [
+        "J0657-4657.par",
+        "J1259-8148.par",
+        "J1346-2610.par",
+        "J1356+0230.par",
+        "J1712-1920.par",
+        "J1823+1208.par",
+        "J1831-6503.par",
+        "J2029-4239.par"
+      ],
+      "files_sha256": {
+        "J0657-4657.par": "277f8c61a8ab01ebb1f2e111a803347f537bd2f642524dc08075afda29d8dbe4",
+        "J1259-8148.par": "b12f18e2eb88ab19c4e2d1f44c496cc309d8d5c1fa753204242c430a9566f309",
+        "J1346-2610.par": "4bf93b2b596116dae21a9804ac2e339170e3f18a218b10b640477baf9f0364e9",
+        "J1356+0230.par": "7a9eda10c61391ac26570ff80fd7b4d6dd25403a99c4015827e05a0f3f46880c",
+        "J1712-1920.par": "b5594795a4b05f6548b866a38c30bdec53625e63638987d777f274bf13370716",
+        "J1823+1208.par": "83ac51be7410fb2cd892c9e6d9e9be3a85825564e51c387fa34141e4a1fb4d29",
+        "J1831-6503.par": "cc82021f6641dec4cecee6b56fe3c23e0ce0d1d34e150b7f50d3b392452bf985",
+        "J2029-4239.par": "dcfa94420043d40bbf9bd21bfc2acd0ca1ae0dce8537af8a1847da4cf598ddb5"
+      },
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://academic.oup.com/mnras/article/547/4/stag406/8501212#supplementary-data",
+      "version": "TRAPUM UHF publisher supplement",
+      "retrieved": "2026-11-24"
+    }
+  ]
+}

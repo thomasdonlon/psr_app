@@ -1,0 +1,51 @@
+[
+  {
+    "manifest": "ipta-dr2.json",
+    "url": "https://ipta4gw.org/files/data/ipta_dr2_A.tar.gz",
+    "status": 200,
+    "size": "6561915",
+    "resolved_url": "https://ipta4gw.org/files/data/ipta_dr2_A.tar.gz"
+  },
+  {
+    "manifest": "ipta-dr2.json",
+    "url": "https://ipta4gw.org/files/data/ipta_dr2_B.tar.gz",
+    "status": 200,
+    "size": "6403521",
+    "resolved_url": "https://ipta4gw.org/files/data/ipta_dr2_B.tar.gz"
+  },
+  {
+    "manifest": "meerkat-pta-4.5yr.json",
+    "url": "https://docs.datacentral.org.au/documents/52/partim.tar.gz",
+    "status": 200,
+    "size": "7283924",
+    "resolved_url": "https://docs.datacentral.org.au/documents/52/partim.tar.gz"
+  },
+  {
+    "manifest": "meertime-tpa-2024.json",
+    "url": "https://zenodo.org/records/8430591/files/tpa_data.zip",
+    "status": 200,
+    "size": "12971124",
+    "resolved_url": "https://zenodo.org/records/8430591/files/tpa_data.zip"
+  },
+  {
+    "manifest": "nanograv-15yr-v1.0.1.json",
+    "url": "https://zenodo.org/records/8104459/files/NANOGrav15yr_PulsarTiming_v1.0.1.tar.gz",
+    "status": 200,
+    "size": "551135371",
+    "resolved_url": "https://zenodo.org/records/8104459/files/NANOGrav15yr_PulsarTiming_v1.0.1.tar.gz"
+  },
+  {
+    "manifest": "nanograv-15yr-v2.1.0.json",
+    "url": "https://zenodo.org/records/16051178/files/NANOGrav15yr_PulsarTiming_v2.1.0.tar.gz",
+    "status": 200,
+    "size": "638719668",
+    "resolved_url": "https://zenodo.org/records/16051178/files/NANOGrav15yr_PulsarTiming_v2.1.0.tar.gz"
+  },
+  {
+    "manifest": "atnf-2.9.0.json",
+    "url": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz",
+    "status": 200,
+    "size": "1249005",
+    "resolved_url": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz"
+  }
+]

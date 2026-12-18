@@ -1,0 +1,1322 @@
+{
+  "tables": [
+    {
+      "pulsar": "J1801-0857A",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517A phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.61097(7)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:31.905(3)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "139.36088855893(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "9.9034(4)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "182.655(3)"
+        ],
+        [
+          "NTOA",
+          null,
+          "149"
+        ],
+        [
+          "TRES",
+          "us",
+          "17.78"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "7.175614409039(1)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-5.0992(2)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857B",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517B phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.5654(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:32.867(7)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "34.52849284047(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-2.6270(2)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "182.402(3)"
+        ],
+        [
+          "NTOA",
+          null,
+          "152"
+        ],
+        [
+          "TRES",
+          "us",
+          "25.10"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "28.96158846609(1)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "2.2034(2)e-18",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ],
+        [
+          "BINARY",
+          null,
+          "BT"
+        ],
+        [
+          "A1",
+          "light-second",
+          "33.87542(1)"
+        ],
+        [
+          "ECC",
+          null,
+          "3.82259(6)e-2"
+        ],
+        [
+          "OM",
+          "deg",
+          "-57.8927(7)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "54757.7229(1)"
+        ],
+        [
+          "PB",
+          "day",
+          "59.8364531(8)"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857C",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517C phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.73891(5)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:32.761(3)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "267.47267670678(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "4.5058(8)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "182.356(2)"
+        ],
+        [
+          "NTOA",
+          null,
+          "150"
+        ],
+        [
+          "TRES",
+          "us",
+          "15.15"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "3.7386996395757(5)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-6.298(1)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857D",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517D phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:55.36430(7)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:24.316(3)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "236.60059797388(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.211(8)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "174.537(3)"
+        ],
+        [
+          "NTOA",
+          null,
+          "151"
+        ],
+        [
+          "TRES",
+          "us",
+          "17.36"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "4.2265320061042(6)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "7.52(1)e-21",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857E",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517E phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.6240(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:31.331(8)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "131.55003246018(5)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "1.7928(1)e-14"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "183.184(5)"
+        ],
+        [
+          "NTOA",
+          null,
+          "146"
+        ],
+        [
+          "TRES",
+          "us",
+          "40.32"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "7.601670492196(3)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-1.03598(6)e-18",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857F",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517F phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.7417(1)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:31.292(8)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "40.17357389120(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "4.3105(3)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "183.785(5)"
+        ],
+        [
+          "NTOA",
+          null,
+          "152"
+        ],
+        [
+          "TRES",
+          "us",
+          "34.35"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "24.891985032456(8)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-2.6708(2)e-18",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857G",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517G phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.0979(7)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:26.364(8)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "19.38308799410(3)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-4.01(7)e-17"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "185.06(2)"
+        ],
+        [
+          "NTOA",
+          null,
+          "145"
+        ],
+        [
+          "TRES",
+          "us",
+          "136.77"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "51.59136667513(8)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "1.07(2)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857H",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517H phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:51.2857(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:32.647(7)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "177.21938880576(8)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.078(2)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "179.634(9)"
+        ],
+        [
+          "NTOA",
+          null,
+          "141"
+        ],
+        [
+          "TRES",
+          "us",
+          "49.96"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "5.642723444307(3)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "3.431(6)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857I",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517I phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.5496(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:30.511(3)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "307.2974449774(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "1.550(4)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58871.058570"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "181.668(9)"
+        ],
+        [
+          "NTOA",
+          null,
+          "70"
+        ],
+        [
+          "TRES",
+          "us",
+          "34.58"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "3.254176096627(2)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-1.642(4)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857K",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517K phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.7212(9)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:32.56(4)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "104.2699714144(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-8.893(4)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58868.079260"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "182.38(2)"
+        ],
+        [
+          "NTOA",
+          null,
+          "54"
+        ],
+        [
+          "TRES",
+          "us",
+          "108.18"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "9.59048886688(2)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "8.180(3)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857L",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517L phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:49.5847(7)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:08.06(4)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "165.0902463911(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "9.21(6)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58868.079260"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "185.74(2)"
+        ],
+        [
+          "NTOA",
+          null,
+          "60"
+        ],
+        [
+          "TRES",
+          "us",
+          "93.82"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "6.057293037354(9)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-3.38(2)e-20",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857M",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517M phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.6297(4)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:31.45(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "186.6773548929(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.6932(3)e-14"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58868.079260"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "183.18(1)"
+        ],
+        [
+          "NTOA",
+          null,
+          "59"
+        ],
+        [
+          "TRES",
+          "us",
+          "55.52"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "5.356836133518(4)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "4.8586(9)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58659"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857N",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517N phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.6318(5)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:34.50(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "200.2170232280(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "2.1306(5)e-14"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "58868.079200"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "182.642(9)"
+        ],
+        [
+          "NTOA",
+          null,
+          "57"
+        ],
+        [
+          "TRES",
+          "us",
+          "48.74"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "4.994580300304(5)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "-5.315(1)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58688"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1801-0857O",
+      "publication": "https://doi.org/10.3847/2041-8213/ad534e",
+      "artifact_url": "https://arxiv.org/html/2405.18228#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "NGC 6517O phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "NGC 6517"
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "18:01:50.7720(3)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "-08:57:33.37(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "233.2571878284(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-7.149(4)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "59941.134200"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "182.49(1)"
+        ],
+        [
+          "NTOA",
+          null,
+          "54"
+        ],
+        [
+          "TRES",
+          "us",
+          "46.74"
+        ],
+        [
+          "P0",
+          "ms",
+          {
+            "reported": "4.287113333183(4)",
+            "role": "derived"
+          }
+        ],
+        [
+          "P1",
+          "s/s",
+          {
+            "reported": "1.3139(8)e-19",
+            "role": "derived"
+          }
+        ],
+        [
+          "START",
+          "MJD",
+          "58688"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59944"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "CLK",
+          null,
+          "UNCORR"
+        ]
+      ]
+    }
+  ]
+}

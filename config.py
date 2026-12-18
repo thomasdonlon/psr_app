@@ -1,6 +1,13 @@
 import os
 
 class Config:
+    TIMING_INVENTORY = os.environ.get("PSR_TIMING_INVENTORY")
+    DISCOVERY_ROSTER = os.environ.get("PSR_DISCOVERY_ROSTER")
+    CORRELATION_INVENTORY = os.environ.get("PSR_CORRELATION_INVENTORY")
+    FIELD_LINEAGE = os.environ.get("PSR_FIELD_LINEAGE")
+    ACCELERATION_RELEASE = os.environ.get("PAD_ACCELERATION_RELEASE")
+    ACCELERATION_RELEASES = os.environ.get("PAD_RELEASE_ARCHIVE")
+    COMPILED_MAPS = os.environ.get('PAD_MAP_PRODUCTS')
     SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or 'sqlite:///' + os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app.db')
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     

@@ -1,0 +1,8 @@
+<label class="environment-filter" for="environment">
+  Environment
+  <select name="environment" id="environment">
+    {% for value, label in environments.items() %}
+    <option value="{{ value }}"{% if environment == value %} selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+</label>

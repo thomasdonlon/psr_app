@@ -1,0 +1,37 @@
+{
+  "changed_record_counts": {},
+  "coverage_by_field_screen": {
+    "at_or_above_threshold": {
+      "coverage_lost": [],
+      "current_with_timing_data": 652,
+      "newly_covered": [],
+      "previous_with_timing_data": 652,
+      "roster_count": 2291
+    },
+    "below_threshold": {
+      "coverage_lost": [],
+      "current_with_timing_data": 315,
+      "newly_covered": [],
+      "previous_with_timing_data": 315,
+      "roster_count": 607
+    },
+    "unavailable": {
+      "coverage_lost": [],
+      "current_with_timing_data": 50,
+      "newly_covered": [],
+      "previous_with_timing_data": 50,
+      "roster_count": 1605
+    }
+  },
+  "current_snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "current_timing_sha256": "8f7779c2d1f3334cf07ee510f881758a5237eeb441190a40a54a21543282a9f9",
+  "database_sha256": "bac32471fef3e60cfd734f1db85503a9bd0a565018cb98edff54475f87eb642f",
+  "generator_sha256": "23c194d1f259154346bc064bd486d1d8a0c5bb8a6eaa258c4158c6b2f1f011cc",
+  "limitations": [
+    "Timing-source coverage does not establish acceleration eligibility or scientific fit adoption.",
+    "Different ATNF rosters or field-screen thresholds require a separate identity and scope review."
+  ],
+  "previous_snapshot_manifest_sha256": "9eedbbd8043cdf986159d291945157b4643b29b677e1975c3c48569dde7e9d76",
+  "previous_timing_sha256": "74ccd1b54f224b665dbd8e18678d1429fb8f923f9aaf2a7df58d748490e3e8c3",
+  "status": "same_roster_coverage_comparison"
+}

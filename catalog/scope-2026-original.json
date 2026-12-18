@@ -1,0 +1,25 @@
+{
+  "releases": [
+    {
+      "artifact_url": "https://www.ncra.tifr.res.in/~ymaan/parfiles/1840%2B1102.par",
+      "files_sha256": {
+        "1840+1102.par": "01e58dada42be1b2e1a609459c4062e0a00f492ad56a3f0d1404acaea271c689"
+      },
+      "files_urls": {
+        "1840+1102.par": "https://www.ncra.tifr.res.in/~ymaan/parfiles/1840%2B1102.par"
+      },
+      "patterns": [
+        "1840+1102.par"
+      ],
+      "publication": "https://arxiv.org/abs/2611.29523v1",
+      "retrieved": "2026-11-30",
+      "root": "scope-2026",
+      "version": "SCOPE author-hosted parameter file, retrieved 2026-11-30"
+    }
+  ],
+  "source_evidence": {
+    "author_page": "https://www.ncra.tifr.res.in/~ymaan/scope.html",
+    "compatibility_note": "Original declares TCB, TT(TAI), DE405 and CHI2R 1.6614; Table 1 prints reduced chi-square 1.08769. File PBDOT, PX and SINI zeros are not newly measured derivatives, distance or mass constraints. Retain exact file separately from the printed table; no clock/time conversion or fit adoption.",
+    "paper": "https://arxiv.org/html/2611.29523v1#S3.T1"
+  }
+}

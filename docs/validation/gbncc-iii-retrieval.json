@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574": {
+      "artifact_path": "gbncc-published-timing.tar.gz",
+      "attempted_utc": "2026-11-30T23:54:24+00:00",
+      "expected_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "filename": "gbncc-published-timing.tar.gz",
+      "publication": "https://doi.org/10.3847/1538-4357/aabf8a",
+      "publications": [
+        "https://doi.org/10.3847/1538-4357/aabf8a"
+      ],
+      "sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "status": "available",
+      "url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574"
+    }
+  },
+  "manifest_sha256": "7f0c991f7fe9506cf594ed00f158568ae0012904aa826c25c81414d94757a103"
+}

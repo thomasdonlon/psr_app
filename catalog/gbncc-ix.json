@@ -1,0 +1,1305 @@
+{
+  "releases": [
+    {
+      "root": "data-1af36acecb2e609e064d3d7bf870c9920241f574",
+      "archive": "gbncc-published-timing.tar.gz",
+      "archive_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "patterns": [
+        "J0032+6946_mcewen+23.par",
+        "J0054+6946_mcewen+23.par",
+        "J0058+4950_mcewen+23.par",
+        "J0110-2223_mcewen+23.par",
+        "J0111+6624_mcewen+23.par",
+        "J0120+1837_mcewen+23.par",
+        "J0137+6349_mcewen+23.par",
+        "J0141+6303_mcewen+23.par",
+        "J0212+5222_mcewen+23.par",
+        "J0214+5222_mcewen+23.par",
+        "J0325+6744_mcewen+23.par",
+        "J0335+6623_mcewen+23.par",
+        "J0358+4155_mcewen+23.par",
+        "J0358+6627_mcewen+23.par",
+        "J0405+3347_mcewen+23.par",
+        "J0406+3039_mcewen+23.par",
+        "J0415+6111_mcewen+23.par",
+        "J0509+3801_mcewen+23.par",
+        "J0518+5416_mcewen+23.par",
+        "J0530-3847_mcewen+23.par",
+        "J0612+3721_mcewen+23.par",
+        "J0645+5158_mcewen+23.par",
+        "J0738+6904_mcewen+23.par",
+        "J0742+4110_mcewen+23.par",
+        "J0747+6646_mcewen+23.par",
+        "J0749+5720_mcewen+23.par",
+        "J0758-3002_mcewen+23.par",
+        "J0944+4106_mcewen+23.par",
+        "J1045-0436_mcewen+23.par",
+        "J1059+6459_mcewen+23.par",
+        "J1125+7819_mcewen+23.par",
+        "J1221-0633_mcewen+23.par",
+        "J1239+3239_mcewen+23.par",
+        "J1327+3423_mcewen+23.par",
+        "J1354+2453_mcewen+23.par",
+        "J1434+7257_mcewen+23.par",
+        "J1602-1009_mcewen+23.par",
+        "J1604-0057_mcewen+23.par",
+        "J1624+8643_mcewen+23.par",
+        "J1639-1126_mcewen+23.par",
+        "J1641+8049_mcewen+23.par",
+        "J1647+6609_mcewen+23.par",
+        "J1709+5853_mcewen+23.par",
+        "J1720-0534_mcewen+23.par",
+        "J1741-2152_mcewen+23.par",
+        "J1742-0203_mcewen+23.par",
+        "J1759+5036_mcewen+23.par",
+        "J1800+5034_mcewen+23.par",
+        "J1806+2819_mcewen+23.par",
+        "J1815+5546_mcewen+23.par",
+        "J1816+4510_mcewen+23.par",
+        "J1819+0322_mcewen+23.par",
+        "J1821+4147_mcewen+23.par",
+        "J1913+3732_mcewen+23.par",
+        "J1923+4243_mcewen+23.par",
+        "J1929+3817_mcewen+23.par",
+        "J1930+6205_mcewen+23.par",
+        "J1934+5219_mcewen+23.par",
+        "J1938+6604_mcewen+23.par",
+        "J1941+4320_mcewen+23.par",
+        "J1942+8106_mcewen+23.par",
+        "J1948-2730_mcewen+23.par",
+        "J1949+3426_mcewen+23.par",
+        "J1954+3852_mcewen+23.par",
+        "J1954+4347_mcewen+23.par",
+        "J1955+6708_mcewen+23.par",
+        "J2018-0414_mcewen+23.par",
+        "J2022+2534_mcewen+23.par",
+        "J2023+0937_mcewen+23.par",
+        "J2027+4557_mcewen+23.par",
+        "J2027+7502_mcewen+23.par",
+        "J2029+5459_mcewen+23.par",
+        "J2038+3447_mcewen+23.par",
+        "J2040-2156_mcewen+23.par",
+        "J2104+2830_mcewen+23.par",
+        "J2137+6428_mcewen+23.par",
+        "J2145+2158_mcewen+23.par",
+        "J2150-0326_mcewen+23.par",
+        "J2158-2734_mcewen+23.par",
+        "J2206+6151_mcewen+23.par",
+        "J2210+5712_mcewen+23.par",
+        "J2241+6941_mcewen+23.par",
+        "J2252+2455_mcewen+23.par",
+        "J2310+6706_mcewen+23.par",
+        "J2312+6931_mcewen+23.par",
+        "J2316+5619_mcewen+23.par",
+        "J2326+6243_mcewen+23.par",
+        "J2351+6500_mcewen+23.par",
+        "J2351+8533_mcewen+23.par",
+        "J2355+2246_mcewen+23.par"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/ad11f0",
+      "artifact_url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574",
+      "version": "1af36acecb2e609e064d3d7bf870c9920241f574, McEwen et al. 2024 collaboration timing files",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "source_evidence": {
+    "survey_page": "https://astro.phys.wvu.edu/GBNCC/",
+    "paper": "https://arxiv.org/html/2312.07471v1",
+    "scope": "81 original files with source identity checks. Other model versions and printed tables remain separate evidence.",
+    "identity_verification": {
+      "report": "docs/validation/gbncc-ix-identity-check.json",
+      "report_sha256": "89a09bd32abb6af81e6116c616380391ec4a4ad0b12f1c4e5e5e11f80055ac9e",
+      "paper": "https://arxiv.org/html/2312.07471v1",
+      "paper_sha256": "17ffade933fc83e36fc186d55c433d788ca50997b6a7e3b94343a97627152f10",
+      "basis": "14 provisional identities match published ecliptic longitude, latitude and spin frequency at printed precision. Nine are indexed; five collide with separate pinned ATNF identities and remain held. Another 33 associations remain pending. No roster merging, physical tolerance or fit adoption."
+    }
+  },
+  "pending_identity_associations": [
+    {
+      "declared_names": [
+        "J0104+64"
+      ],
+      "expected_filename_identity": "J0104+6438",
+      "git_blob_sha1": "a4e41da031e6abf722300c1e42416386540b4c32",
+      "path": "J0104+6438_mcewen+23.par",
+      "pulsar": "J0104+64",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "d22b3e4fb6ec208282465814da7dde1f634a174bfcf883a7422141e1f410de49"
+    },
+    {
+      "declared_names": [
+        "J0125+62"
+      ],
+      "expected_filename_identity": "J0123+6240",
+      "git_blob_sha1": "c7e9cbf5b4e25428d508ec6b176fcc3350fbb0ca",
+      "path": "J0123+6240_mcewen+23.par",
+      "pulsar": "J0125+62",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "60554835f6d588931ad1621b6b3e5c2b52f330c397504379d41c530ddba47c2b"
+    },
+    {
+      "declared_names": [
+        "J0355+28"
+      ],
+      "expected_filename_identity": "J0355+2838",
+      "git_blob_sha1": "8d05d0dba2f2dc897d19750bee00ffa90ad2ebe0",
+      "path": "J0355+2838_mcewen+23.par",
+      "pulsar": "J0355+28",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "5fa8d07a757d93d4ea6bcaea16c96660af7694eaf2b3323a1333ff4e81022dac"
+    },
+    {
+      "declared_names": [
+        "J0414+31"
+      ],
+      "expected_filename_identity": "J0414+3140",
+      "git_blob_sha1": "992c0cb4f3647050a9280b5a342b422366352221",
+      "path": "J0414+3140_mcewen+23.par",
+      "pulsar": "J0414+31",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "7899e2e9d96d2ebf3f10281b7c831ff8ec714b7898313350df1e2049bc1dcd85"
+    },
+    {
+      "declared_names": [
+        "J0413+58"
+      ],
+      "expected_filename_identity": "J0414+5832",
+      "git_blob_sha1": "e5a20bc4083a9355778d3d9ba130dc066faddc08",
+      "path": "J0414+5832_mcewen+23.par",
+      "pulsar": "J0413+58",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "771be16f83cb70c77a095948541691af9a65973afa6787102145c315f19aae95"
+    },
+    {
+      "declared_names": [
+        "J0614+83"
+      ],
+      "expected_filename_identity": "J0611+8319",
+      "git_blob_sha1": "f6092d5222a9bb0c26802b649d048ad847feeb73",
+      "path": "J0611+8319_mcewen+23.par",
+      "pulsar": "J0614+83",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "6fe09a45f574e898066be0216b4c2eb2414f7e064a8e0b8b1ea091bcfbbd57bd"
+    },
+    {
+      "declared_names": [
+        "J0645+80"
+      ],
+      "expected_filename_identity": "J0641+8021",
+      "git_blob_sha1": "d05cecfec7ae78e8ed2cab222cdcb3b5c90f87a5",
+      "path": "J0641+8021_mcewen+23.par",
+      "pulsar": "J0645+80",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "fceac081a6aba29e6b2cc2b5d1a79b24a84e02b28f012cab2db33c7ce8f6d24c"
+    },
+    {
+      "declared_names": [
+        "J1110+58"
+      ],
+      "expected_filename_identity": "J1110+5901",
+      "git_blob_sha1": "ed9627bff3e2f8af4011b56466cb39c88971fc95",
+      "path": "J1110+5901_mcewen+23.par",
+      "pulsar": "J1110+58",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "35b5442d2ade7600f44c84f86e0a01c863ecabb06218d418b337287189873853"
+    },
+    {
+      "declared_names": [
+        "J1320+67"
+      ],
+      "expected_filename_identity": "J1319+6735",
+      "git_blob_sha1": "f02c52cd49098a1db3737ceaff95976b97b546bf",
+      "path": "J1319+6735_mcewen+23.par",
+      "pulsar": "J1320+67",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "c7bd6388c45488901ef5f7ab1685505dea7aac659986c759d8833512521a3035"
+    },
+    {
+      "declared_names": [
+        "J1629+43"
+      ],
+      "expected_filename_identity": "J1628+4406",
+      "git_blob_sha1": "d62fc8851f39002a30cc13437b7c1567e9654c7c",
+      "path": "J1628+4406_mcewen+23.par",
+      "pulsar": "J1629+43",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "564d7bebb16b4200f6da83e2d2a81a76b8a94bb683517f5ddae4bb53d0807f1b"
+    },
+    {
+      "declared_names": [
+        "J1629+33"
+      ],
+      "expected_filename_identity": "J1629+3326",
+      "git_blob_sha1": "3c660a74efc9ffe66200512b90924434eabed686",
+      "path": "J1629+3326_mcewen+23.par",
+      "pulsar": "J1629+33",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "225d5219621732efa18c787f5897ba56d7a114161b9dde64581da2d08c657217"
+    },
+    {
+      "declared_names": [
+        "J1710+49"
+      ],
+      "expected_filename_identity": "J1710+4923",
+      "git_blob_sha1": "e78a1870cd379ff0851dc04f255800563e6ca88c",
+      "path": "J1710+4923_mcewen+23.par",
+      "pulsar": "J1710+49",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "1518ef4d5970b3a002f7e3bf2af250d2c5f73a9e60d7e406944d0870cc3cbb5e"
+    },
+    {
+      "declared_names": [
+        "J1733-01"
+      ],
+      "expected_filename_identity": "J1734-0142",
+      "git_blob_sha1": "dd467f06c622455ef750cfbc81609d6ecb178313",
+      "path": "J1734-0142_mcewen+23.par",
+      "pulsar": "J1733-01",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "60dddf8b173119f16b4b052c22ab38aab2b1ef3a1051473101513d442ac041c7"
+    },
+    {
+      "declared_names": [
+        "J1822+02"
+      ],
+      "expected_filename_identity": "J1822+0228",
+      "git_blob_sha1": "841d451aa2e612a2fb5934776f532a90b60aa733",
+      "path": "J1822+0228_mcewen+23.par",
+      "pulsar": "J1822+02",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "7a9ec2d9a3dc57fd6c734cae84408e623ee6770fcbf46a3e5dedf9d521a263dd"
+    },
+    {
+      "declared_names": [
+        "J1829+25"
+      ],
+      "expected_filename_identity": "J1830+2508",
+      "git_blob_sha1": "a7cc28898f691dbb6cb2a377a98b87da49bae93e",
+      "path": "J1830+2508_mcewen+23.par",
+      "pulsar": "J1829+25",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "b80059304cfa4fc18eb0aca7ea98b9e5f98437bc5666afdd81d2a4a19a481aef"
+    },
+    {
+      "declared_names": [
+        "J1836+51"
+      ],
+      "expected_filename_identity": "J1837+5156",
+      "git_blob_sha1": "3d5e8c796b9e8b3acd2be6d0723cbfb155ce1cec",
+      "path": "J1837+5156_mcewen+23.par",
+      "pulsar": "J1836+51",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "e062981f80c5d969d3a375f43eb7d3f9623bceeb3452dd52b1c25d5dea915e66"
+    },
+    {
+      "declared_names": [
+        "J1859+76"
+      ],
+      "expected_filename_identity": "J1859+7654",
+      "git_blob_sha1": "61a78fa9d1fae69f0a48dce50292284c55444b9e",
+      "path": "J1859+7654_mcewen+23.par",
+      "pulsar": "J1859+76",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "0e98d166ad9fa9f90ca913e18e24868f081512906cf1d743163afcdbcb59381c"
+    },
+    {
+      "declared_names": [
+        "J1904+33"
+      ],
+      "expected_filename_identity": "J1904+3358",
+      "git_blob_sha1": "743fbe4c957f5c1736b189b2dd9698477fa3e0b5",
+      "path": "J1904+3358_mcewen+23.par",
+      "pulsar": "J1904+33",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "de41ff6adae467b26dc35eeca228fdf90fb35ed660746adef9e57137ff0cf56e"
+    },
+    {
+      "declared_names": [
+        "J1907+57"
+      ],
+      "expected_filename_identity": "J1907+5713",
+      "git_blob_sha1": "e6fcbf7637cf416c98f624b82292c6cde5dbbdd2",
+      "path": "J1907+5713_mcewen+23.par",
+      "pulsar": "J1907+57",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "31656c98b8478e9d945323d9f4bf76fbef0840c27083982c57e65bd34fc7f114"
+    },
+    {
+      "declared_names": [
+        "J1921-05"
+      ],
+      "expected_filename_identity": "J1921-0525",
+      "git_blob_sha1": "05b6e56a066f244ba5558c1ca1010ff55aca190a",
+      "path": "J1921-0525_mcewen+23.par",
+      "pulsar": "J1921-05",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "7935e55b39382cf162b91d14350dddb881447c9f189eab30cbad1e183b6a271d"
+    },
+    {
+      "declared_names": [
+        "J1922+58"
+      ],
+      "expected_filename_identity": "J1925+5827",
+      "git_blob_sha1": "a105a7a47840844b79c850c190f94f83cb4b76ff",
+      "path": "J1925+5827_mcewen+23.par",
+      "pulsar": "J1922+58",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "95c2acfc6f787268f0e16c049e2d65f46e4ef245b6e69a5dee3cacb08cd1aeab"
+    },
+    {
+      "declared_names": [
+        "J1928+28"
+      ],
+      "expected_filename_identity": "J1927+2859",
+      "git_blob_sha1": "14e894624dc1ca1989b0a281da3f69bde6cf3142",
+      "path": "J1927+2859_mcewen+23.par",
+      "pulsar": "J1928+28",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "e99dd51ab7df17366edaaa4bd093aef4fa11877154c190cbd9486c5e43812e66"
+    },
+    {
+      "declared_names": [
+        "J1929+66"
+      ],
+      "expected_filename_identity": "J1929+6630",
+      "git_blob_sha1": "649c5b77b2760221e8a5888d3c0e2e5ec5a61090",
+      "path": "J1929+6630_mcewen+23.par",
+      "pulsar": "J1929+66",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "6f646b107d370d0f30b081c81521524eccc46d021dd84fa7871d35c2f29e8a81"
+    },
+    {
+      "declared_names": [
+        "J1941+02"
+      ],
+      "expected_filename_identity": "J1940+0239",
+      "git_blob_sha1": "75ff99ea44b245b4d8587580cdadc557efe8dd04",
+      "path": "J1940+0239_mcewen+23.par",
+      "pulsar": "J1941+02",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "baa2519be5aa622911e48cc4454c10a31d7b4c8786d7deb07f01a7d36b004408"
+    },
+    {
+      "declared_names": [
+        "J2000+29"
+      ],
+      "expected_filename_identity": "J2000+2920",
+      "git_blob_sha1": "cf453c6b7283d39d54aee94a45c20bef8dffad13",
+      "path": "J2000+2920_mcewen+23.par",
+      "pulsar": "J2000+29",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "fbb25a1e05f8d5097c6f042c7b82da4be4f7cdebe11b0a9013c9f17c239440c3"
+    },
+    {
+      "declared_names": [
+        "J2001+42"
+      ],
+      "expected_filename_identity": "J2001+4258",
+      "git_blob_sha1": "cede189fe45196bcaa736e3e68b0302314b319fe",
+      "path": "J2001+4258_mcewen+23.par",
+      "pulsar": "J2001+42",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "2830fe089def377d3aac2c1b5953223da7f88bd98ecad2226fa3d1e25ea8cfda"
+    },
+    {
+      "declared_names": [
+        "J2017+59"
+      ],
+      "expected_filename_identity": "J2017+5906",
+      "git_blob_sha1": "ac9e63a556eedc25c55005e333a51dbfb89eb83e",
+      "path": "J2017+5906_mcewen+23.par",
+      "pulsar": "J2017+59",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "e77ab2f40088db77a408f3c22e9509e955dad11087c531c1d99fb44aaa9d8fe4"
+    },
+    {
+      "declared_names": [
+        "J2044+28"
+      ],
+      "expected_filename_identity": "J2043+2828",
+      "git_blob_sha1": "d58f8e338048a6f03343a80550c2f924e47de34a",
+      "path": "J2043+2828_mcewen+23.par",
+      "pulsar": "J2044+28",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "e56b96adf369da2c699adebb8929ed853007dd81945d72a5d1fe4a54d6d657b0"
+    },
+    {
+      "declared_names": [
+        "J2113+67"
+      ],
+      "expected_filename_identity": "J2115+6702",
+      "git_blob_sha1": "e862800771859100e955bff37f04433c8638d43f",
+      "path": "J2115+6702_mcewen+23.par",
+      "pulsar": "J2113+67",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "7902fec90aa1c8cec7c27ae00c5430d9fc8cac90ca4ff2a2fa591034e39895d8"
+    },
+    {
+      "declared_names": [
+        "J2122+54"
+      ],
+      "expected_filename_identity": "J2123+5434",
+      "git_blob_sha1": "e58335b91cb593ddfd58ff04e2ca7b195140e3ae",
+      "path": "J2123+5434_mcewen+23.par",
+      "pulsar": "J2122+54",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "4837fb0e1170a95982f6eba2e0fc7c8c043f66f02e11f5c5eb17524a91a8906a"
+    },
+    {
+      "declared_names": [
+        "J2207+40"
+      ],
+      "expected_filename_identity": "J2208+4056",
+      "git_blob_sha1": "ac4edba9f6db96f0a1887757bbfa58f31c2adaaa",
+      "path": "J2208+4056_mcewen+23.par",
+      "pulsar": "J2207+40",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "a34a21945111e17257bff2a5cfbd6d89ca2a0049b96628f8a18ac1457d88f1fb"
+    },
+    {
+      "declared_names": [
+        "J2229+64"
+      ],
+      "expected_filename_identity": "J2228+6447",
+      "git_blob_sha1": "045df765d526d19fd4122a3ebd7dc2a956711097",
+      "path": "J2228+6447_mcewen+23.par",
+      "pulsar": "J2229+64",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "6a92f2c7be904c8ed4589e32a4d17ac07c0dbcf775e8dcb75179c9e56398adca"
+    },
+    {
+      "declared_names": [
+        "J2316+64"
+      ],
+      "expected_filename_identity": "J2319+6411",
+      "git_blob_sha1": "19dd496e24eac4c98604350501229c52bf16b67a",
+      "path": "J2319+6411_mcewen+23.par",
+      "pulsar": "J2316+64",
+      "reason": "no identity row in published Tables 1 and 2",
+      "sha256": "51c7fe7a9390e7dc5582c0c158b375129bc875d6063fde2aaf8a6db375b55fd5"
+    }
+  ],
+  "verified_identity_associations": [
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00000684168405846499"
+            ],
+            "value_token": "25.529880552469560"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.6.2",
+          "reported": "25.529881(7)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00003787112230571619"
+            ],
+            "value_token": "9.433712958378583"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.6.3",
+          "reported": "9.43371(4)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "1.7703627248145333224e-12"
+            ],
+            "value_token": "0.76139119292622367395"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.6.2",
+          "reported": "0.761391192926(2)"
+        }
+      ],
+      "declared_names": [
+        "J0120+18"
+      ],
+      "expected_filename_identity": "J0120+1837",
+      "git_blob_sha1": "a3a3210c4ed8e14620e5276b68cc348722faa3d7",
+      "path": "J0120+1837_mcewen+23.par",
+      "pulsar": "J0120+18",
+      "sha256": "b8f0985d23ca6231bc9b41f8ce080c1f0a61050b8d5ef98bc3dd39b5b6d87c92",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 18,
+            "trailing_tokens": [
+              "1",
+              "0.00001206344101771531"
+            ],
+            "value_token": "196.126270409058094"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.15.2",
+          "reported": "196.126270(12)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00001482990284107196"
+            ],
+            "value_token": "33.966656935423813"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.15.3",
+          "reported": "33.966657(15)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 25,
+            "trailing_tokens": [
+              "1",
+              "7.458592266741207559e-12"
+            ],
+            "value_token": "1.1749998921923630924"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.15.2",
+          "reported": "1.174999892192(7)"
+        }
+      ],
+      "declared_names": [
+        "J1354+24"
+      ],
+      "expected_filename_identity": "J1354+2453",
+      "git_blob_sha1": "89c513068d457a7522d7827d3d951485b4aab6f2",
+      "path": "J1354+2453_mcewen+23.par",
+      "pulsar": "J1354+24",
+      "sha256": "a8bc5a6917c85b9853201d216d572e54aeab10327be192fb43aa1240e4115977",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 16,
+            "trailing_tokens": [
+              "1",
+              "0.00002856806876809791"
+            ],
+            "value_token": "239.190702755216563"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.17.2",
+          "reported": "239.19070(3)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 17,
+            "trailing_tokens": [
+              "1",
+              "0.00011435625944836897"
+            ],
+            "value_token": "19.437429229748854"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.17.3",
+          "reported": "19.43743(11)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 22,
+            "trailing_tokens": [
+              "1",
+              "8.40713054164682105e-12"
+            ],
+            "value_token": "0.596705240257216781"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.17.2",
+          "reported": "0.596705240257(8)"
+        }
+      ],
+      "declared_names": [
+        "J1605-01"
+      ],
+      "expected_filename_identity": "J1604-0057",
+      "git_blob_sha1": "7aa42166334f068f2ca62ebfc154151deaf2bb88",
+      "path": "J1604-0057_mcewen+23.par",
+      "pulsar": "J1605-01",
+      "sha256": "454b452bfa51674751db5cb84b7a3b48d6d74edfd35fa051ecdabf7b5adb0fa6",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00003256046985030545"
+            ],
+            "value_token": "250.040384521426262"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.18.2",
+          "reported": "250.04038(3)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00020348036856209539"
+            ],
+            "value_token": "10.626710631335868"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.18.3",
+          "reported": "10.6267(2)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "1.0880865895912060002e-11"
+            ],
+            "value_token": "0.6989612224113972069"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.18.2",
+          "reported": "0.698961222411(11)"
+        }
+      ],
+      "declared_names": [
+        "J1640-11"
+      ],
+      "expected_filename_identity": "J1639-1126",
+      "git_blob_sha1": "774ec4fa11f81f181c0bd3e8a2c221fac1709730",
+      "path": "J1639-1126_mcewen+23.par",
+      "pulsar": "J1640-11",
+      "sha256": "3bf88810a4b43017849c80caea20179830a410b170397f8243dde07d97c1cfd0",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00005537465519839136"
+            ],
+            "value_token": "174.982360505179344"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.19.2",
+          "reported": "174.98236(6)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00000872559358921731"
+            ],
+            "value_token": "82.746773049987198"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.19.3",
+          "reported": "82.746773(9)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "2.5274150873294405882e-12"
+            ],
+            "value_token": "0.62507835870530435534"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.19.2",
+          "reported": "0.625078358705(3)"
+        }
+      ],
+      "declared_names": [
+        "J1647+66"
+      ],
+      "expected_filename_identity": "J1647+6609",
+      "git_blob_sha1": "343a27346b57d6e590d2b410079390c686423c07",
+      "path": "J1647+6609_mcewen+23.par",
+      "pulsar": "J1647+66",
+      "sha256": "cf8a4849ca0730c73c6c22c9560089c1019a83720876f3b49ec7e5ebf148e597",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00004911343847091559"
+            ],
+            "value_token": "275.381353043074228"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.21.2",
+          "reported": "275.38135(5)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00009332576039395373"
+            ],
+            "value_token": "26.723271264430906"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.21.3",
+          "reported": "26.72327(9)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "2.2608515377099103317e-11"
+            ],
+            "value_token": "1.2513051224771016347"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.21.2",
+          "reported": "1.25130512248(2)"
+        }
+      ],
+      "declared_names": [
+        "J1818+03"
+      ],
+      "expected_filename_identity": "J1819+0322",
+      "git_blob_sha1": "223201f457ff29273ae2538f6effd24cec4b2012",
+      "path": "J1819+0322_mcewen+23.par",
+      "pulsar": "J1818+03",
+      "sha256": "ee3618e183e3b3b0c5e9c35987c94584ea5cc1e843b6a79d4b4dd296cff6c193",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00006037792754931637"
+            ],
+            "value_token": "310.871249595134884"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.26.2",
+          "reported": "310.87125(6)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00012802532217026942"
+            ],
+            "value_token": "28.131280938622155"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.26.3",
+          "reported": "28.13128(13)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "1.5558422708515459084e-11"
+            ],
+            "value_token": "0.623154811627055876"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.26.2",
+          "reported": "0.62315481163(2)"
+        }
+      ],
+      "declared_names": [
+        "J2023+09"
+      ],
+      "expected_filename_identity": "J2023+0937",
+      "git_blob_sha1": "cf804f4ec9661468c8a7cf9328d44fc78663f7a8",
+      "path": "J2023+0937_mcewen+23.par",
+      "pulsar": "J2023+09",
+      "sha256": "b58fc7d61d5626f113c74c54b6747dbaa07bee1f83cfdbda29bbcc7b9443a96d",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 17,
+            "trailing_tokens": [
+              "1",
+              "0.00000484486760361290"
+            ],
+            "value_token": "355.093609177153155"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.37.2",
+          "reported": "355.093609(5)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 18,
+            "trailing_tokens": [
+              "1",
+              "0.00000902152992049297"
+            ],
+            "value_token": "29.454279776581963"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.37.3",
+          "reported": "29.454280(9)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 24,
+            "trailing_tokens": [
+              "1",
+              "6.7001796998373346703e-13"
+            ],
+            "value_token": "0.5562019181950224613"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.37.2",
+          "reported": "0.5562019181950(7)"
+        }
+      ],
+      "declared_names": [
+        "J2252+24"
+      ],
+      "expected_filename_identity": "J2252+2455",
+      "git_blob_sha1": "44ebbe1af0e5025ee8e818b3bc28137632954ecb",
+      "path": "J2252+2455_mcewen+23.par",
+      "pulsar": "J2252+24",
+      "sha256": "e4b1f04472f1e8caa28f5c93dff39a45216e1c19bbf8dc5b2444f399cd541d44",
+      "status": "published_coordinates_and_frequency_match"
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 16,
+            "trailing_tokens": [
+              "1",
+              "0.00000841178581933469"
+            ],
+            "value_token": "23.352535584083970"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.38.2",
+          "reported": "23.352536(8)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 17,
+            "trailing_tokens": [
+              "1",
+              "0.00000780250611156084"
+            ],
+            "value_token": "53.631911330441021"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.38.3",
+          "reported": "53.631911(8)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 23,
+            "trailing_tokens": [
+              "1",
+              "1.3857751914088671745e-11"
+            ],
+            "value_token": "0.94197412215946536303"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.38.2",
+          "reported": "0.941974122159(14)"
+        }
+      ],
+      "declared_names": [
+        "J2315+56"
+      ],
+      "expected_filename_identity": "J2316+5619",
+      "git_blob_sha1": "da5005759d7bd16e0cbdb42e2e6b6790b226c2b6",
+      "path": "J2316+5619_mcewen+23.par",
+      "pulsar": "J2315+56",
+      "sha256": "ccc6cb1966603190bba9f95a931eaaf552d87d416364e92ad88c2112a075736a",
+      "status": "published_coordinates_and_frequency_match"
+    }
+  ],
+  "aliases": {
+    "J0120+1837": [
+      "J0120+18"
+    ],
+    "J1354+2453": [
+      "J1354+24"
+    ],
+    "J1604-0057": [
+      "J1605-01"
+    ],
+    "J1639-1126": [
+      "J1640-11"
+    ],
+    "J1647+6609": [
+      "J1647+66"
+    ],
+    "J1819+0322": [
+      "J1818+03"
+    ],
+    "J2023+0937": [
+      "J2023+09"
+    ],
+    "J2252+2455": [
+      "J2252+24"
+    ],
+    "J2316+5619": [
+      "J2315+56"
+    ]
+  },
+  "held_identity_associations": [
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00000809009927061450"
+            ],
+            "value_token": "49.753943758338103"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.4.2",
+          "reported": "49.753944(8)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00000544651500247922"
+            ],
+            "value_token": "53.746402370351255"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.4.3",
+          "reported": "53.746402(5)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "5.585543159070362016e-12"
+            ],
+            "value_token": "0.71931191366786306133"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.4.2",
+          "reported": "0.719311913668(6)"
+        }
+      ],
+      "declared_names": [
+        "J0054+66"
+      ],
+      "expected_filename_identity": "J0054+6650",
+      "git_blob_sha1": "299dcb2baa4fb1a8fb735bf6f3e67e8a63df623c",
+      "path": "J0054+6650_mcewen+23.par",
+      "pulsar": "J0054+66",
+      "sha256": "c9074d2a7ce8c3fd9d8309e171114ac734a1b3382ebd8d3a68b0d313a5f4124f",
+      "status": "published_coordinates_and_frequency_match",
+      "ingestion_hold": "Provisional identity already names a separate pinned ATNF entry; do not merge roster identities.",
+      "conflicting_roster_identities": {
+        "J0054+66": "J0054+66"
+      }
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 16,
+            "trailing_tokens": [
+              "1",
+              "0.00000382699544091628"
+            ],
+            "value_token": "71.064361969112284"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.10.2",
+          "reported": "71.064362(4)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 17,
+            "trailing_tokens": [
+              "1",
+              "0.00000898433652563679"
+            ],
+            "value_token": "23.035515637563432"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.10.3",
+          "reported": "23.035516(9)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 23,
+            "trailing_tokens": [
+              "1",
+              "4.4279323927332084915e-12"
+            ],
+            "value_token": "0.80571978844324095194"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.10.2",
+          "reported": "0.805719788443(4)"
+        }
+      ],
+      "declared_names": [
+        "J0419+44"
+      ],
+      "expected_filename_identity": "J0420+4451",
+      "git_blob_sha1": "289325e2dbc707e3e148ed07daa78efe0b915f0c",
+      "path": "J0420+4451_mcewen+23.par",
+      "pulsar": "J0419+44",
+      "sha256": "0ccd0c5ae1eeaf393db49361b456318d1bee83908f07b93a70b49bab9ab4e919",
+      "status": "published_coordinates_and_frequency_match",
+      "ingestion_hold": "Provisional identity already names a separate pinned ATNF entry; do not merge roster identities.",
+      "conflicting_roster_identities": {
+        "J0419+44": "J0419+44"
+      }
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 17,
+            "trailing_tokens": [
+              "1",
+              "0.00000997254841005095"
+            ],
+            "value_token": "2.308840243410750"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.33.2",
+          "reported": "2.308840(10)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 18,
+            "trailing_tokens": [
+              "1",
+              "0.00000615562827712248"
+            ],
+            "value_token": "56.452519902190723"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.33.3",
+          "reported": "56.452520(6)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 24,
+            "trailing_tokens": [
+              "1",
+              "5.6601202859009546236e-11"
+            ],
+            "value_token": "1.3415988735942290218"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.33.2",
+          "reported": "1.34159887359(6)"
+        }
+      ],
+      "declared_names": [
+        "J2203+50"
+      ],
+      "expected_filename_identity": "J2202+5040",
+      "git_blob_sha1": "bd6e6d1cc6b0f018c725a9b7dfcfa251bb0677c3",
+      "path": "J2202+5040_mcewen+23.par",
+      "pulsar": "J2203+50",
+      "sha256": "1f08aaae73c6f630aa63dd89d069dd81cb8111ea7e7ea5e3faffbd6203f437f8",
+      "status": "published_coordinates_and_frequency_match",
+      "ingestion_hold": "Provisional identity already names a separate pinned ATNF entry; do not merge roster identities.",
+      "conflicting_roster_identities": {
+        "J2203+50": "J2203+50"
+      }
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 16,
+            "trailing_tokens": [
+              "1",
+              "0.00000405065966563718"
+            ],
+            "value_token": "8.906720648040752"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.35.2",
+          "reported": "8.906721(4)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 17,
+            "trailing_tokens": [
+              "1",
+              "0.00000272873743979039"
+            ],
+            "value_token": "57.723429526046480"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.35.3",
+          "reported": "57.723430(3)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 23,
+            "trailing_tokens": [
+              "1",
+              "3.370548591368766946e-12"
+            ],
+            "value_token": "1.3312128242784820448"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.35.2",
+          "reported": "1.331212824278(3)"
+        }
+      ],
+      "declared_names": [
+        "J2213+53"
+      ],
+      "expected_filename_identity": "J2214+5357",
+      "git_blob_sha1": "11dd669303a9acb0980422f5efb5d2436ae3a9cd",
+      "path": "J2214+5357_mcewen+23.par",
+      "pulsar": "J2213+53",
+      "sha256": "e84fa8b5a465d3e4e4e0e4ccb7603e1581d3843ee2bdee8ef014b88d25f350b4",
+      "status": "published_coordinates_and_frequency_match",
+      "ingestion_hold": "Provisional identity already names a separate pinned ATNF entry; do not merge roster identities.",
+      "conflicting_roster_identities": {
+        "J2213+53": "J2213+53"
+      }
+    },
+    {
+      "comparisons": [
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 19,
+            "trailing_tokens": [
+              "1",
+              "0.00001947652264410032"
+            ],
+            "value_token": "28.099765217898604"
+          },
+          "parameter": "ELONG",
+          "published_cell": "S4.T2.3.36.2",
+          "reported": "28.09977(2)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 20,
+            "trailing_tokens": [
+              "1",
+              "0.00002586269774572900"
+            ],
+            "value_token": "61.801379273107933"
+          },
+          "parameter": "ELAT",
+          "published_cell": "S4.T2.3.36.3",
+          "reported": "61.80138(3)"
+        },
+        {
+          "matches_printed_precision": true,
+          "original": {
+            "line": 26,
+            "trailing_tokens": [
+              "1",
+              "3.4194094470675583278e-11"
+            ],
+            "value_token": "2.169396425264829845"
+          },
+          "parameter": "F0",
+          "published_cell": "S4.T1.3.36.2",
+          "reported": "2.16939642526(3)"
+        }
+      ],
+      "declared_names": [
+        "J2244+63"
+      ],
+      "expected_filename_identity": "J2242+6346",
+      "git_blob_sha1": "e56e3e45f7c3aceb2e5626eed4ff081466fd7e8d",
+      "path": "J2242+6346_mcewen+23.par",
+      "pulsar": "J2244+63",
+      "sha256": "0c442ac0f3e72d37d9039340dbe8b9ae8979fec58f4c415cb6b10d374a6e4b17",
+      "status": "published_coordinates_and_frequency_match",
+      "ingestion_hold": "Provisional identity already names a separate pinned ATNF entry; do not merge roster identities.",
+      "conflicting_roster_identities": {
+        "J2244+63": "J2244+63"
+      }
+    }
+  ]
+}

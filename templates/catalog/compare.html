@@ -1,0 +1,28 @@
+{% extends "catalog/base.html" %}
+{% block title %}Compare timing fits · {{ name }}{% endblock %}
+{% block content %}
+<section class="intro compact">
+  <h1>Compare timing fits · {{ name }}</h1>
+  <p><a href="{{ url_for('catalog_pulsar', name=name) }}">Pulsar details</a> · <a href="{{ url_for('catalog_csv', name=name) }}">Complete timing CSV</a></p>
+  <p>Values retain native units, fit/error tokens and duplicate occurrences. Equal-looking tokens do not establish compatible units, independent measurements or a preferred fit.</p>
+  <form method="get" class="coverage-filter">
+    {% for side, selection in [('left', left), ('right', right)] %}
+    <label>{{ side|capitalize }} record<select name="{{ side }}">
+      {% for record in records %}<option value="{{ loop.index }}"{% if loop.index == selection %} selected{% endif %}>{{ loop.index }} · {{ record.column.label if record.source_type == 'publication_table' else record.path }}</option>{% endfor %}
+    </select></label>{% endfor %}<button type="submit">Compare</button>
+  </form>
+</section>
+<div class="table-scroll"><table class="fit-comparison">
+  <thead><tr><th>Parameter</th>{% for record in compared %}<th>{{ record.column.label if record.source_type == 'publication_table' else record.path }}<br>
+  {% set source = record.source if record.source else record %}<a href="{{ source.publication }}">Publication</a> · <a href="{{ source.artifact_url }}">Artifact</a><br>
+  <small>{{ record.transcription_sha256 if record.source_type == 'publication_table' else record.sha256 }}</small>
+  {% if record.context %}<details><summary>Published context</summary>{% for key, value in record.context.items() %}<p>{{ key }}: {{ value }}</p>{% endfor %}</details>{% endif %}
+  </th>{% endfor %}</tr></thead>
+  <tbody>{% for parameter in parameters %}<tr><th scope="row"><code>{{ parameter }}</code></th>
+    {% for column in fields %}<td>{% if parameter in column %}{% for entry in column[parameter] %}
+      <div><code>{{ entry.value if entry.value is not none else 'Not reported' }}</code><small class="comparison-note">{{ entry.units or 'Units not supplied' }} · {{ entry.note }}{% if entry.line %} · Line {{ entry.line }}{% endif %}</small></div>
+    {% endfor %}{% else %}<span class="metadata">Not present</span>{% endif %}</td>{% endfor %}
+  </tr>{% endfor %}</tbody>
+</table></div>
+<footer>Timing snapshot SHA-256 <code>{{ snapshot_id }}</code></footer>
+{% endblock %}

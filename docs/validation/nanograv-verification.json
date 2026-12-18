@@ -1,0 +1,45 @@
+{
+  "correlations": {
+    "embedded_models_readable": true,
+    "inventory_sha256": "726a97a76f8d86a82030f0e35ba540f91bb8c83a975ccad4bf27c60ad0795b4d",
+    "numerical_status_counts": {
+      "passes_numerical_checks": 151
+    },
+    "products": 151,
+    "release": "v2"
+  },
+  "releases": {
+    "v1": {
+      "archive": "nanograv-15yr-v1.0.1.tar.gz",
+      "archive_sha256": "15c029824cea837ae1da19fb5b553274cf9e745e90a9af166b2f44c22cd5f77a",
+      "archive_size_bytes": 551135371,
+      "pulsars": 68,
+      "timing_inventory_sha256": "d199c7cc5b19fe9f9a3f6cdce4f5b0b3b2a810cfad94c5e25604bb6f7f2d9b5c",
+      "timing_models": 220
+    },
+    "v2": {
+      "archive": "nanograv-15yr-v2.1.0.tar.gz",
+      "archive_sha256": "91476bf20d4c8baa9f5ad39c6e114b581478a5a7e269876489cafc8f62c5708f",
+      "archive_size_bytes": 638719668,
+      "pulsars": 68,
+      "timing_inventory_sha256": "9302465efb01077392cee41e65df0c5a806ac2d263b4a254c1e66bb33173b07b",
+      "timing_models": 318
+    }
+  },
+  "remaining_missing_artifacts": [
+    "stag406_supplemental_files/J0657-4657.par",
+    "stag406_supplemental_files/J1259-8148.par",
+    "stag406_supplemental_files/J1346-2610.par",
+    "stag406_supplemental_files/J1356+0230.par",
+    "stag406_supplemental_files/J1712-1920.par",
+    "stag406_supplemental_files/J1823+1208.par",
+    "stag406_supplemental_files/J1831-6503.par",
+    "stag406_supplemental_files/J2029-4239.par"
+  ],
+  "scope": "Archive integrity, timing ingestion and correlation-product readability; not scientific fit adoption or covariance approval.",
+  "staged_artifact_status_counts": {
+    "available": 82,
+    "missing": 8
+  },
+  "status": "verified_available"
+}

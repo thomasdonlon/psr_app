@@ -1,0 +1,65 @@
+{
+  "code_sha256": {
+    "catalog/display.py": "add12087441a22e83b6fa84bb27a0a916e952a962e8ebd3d30b305c9204e7404",
+    "catalog/release_browser.py": "534c5d057457cc9d16d03c7ee45478edcc9e24dce831ffc6d371d06771fb5dfe",
+    "catalog/web.py": "dd301852ed4bd7c7990bb512e3819d06d162556ecbe1308eb8afcebb1e7553c0",
+    "catalog/web_check.py": "7be083c195370bfac7b5a2acb0b93eb21617cef3383f2de73a76dc92e45e82e3",
+    "config.py": "0628613650f8d2eed75bf3daf62fc683e4e3394030289df3be43499002963343",
+    "static/css/catalog.css": "3ca712eba74ae6513fb58c62cffeef792b5f5f0a8cecc041de086adcc530170b",
+    "templates/catalog/acceleration_details.html": "7e06ac8fcde20f5b8cd947b62f4c5856fcb997c70502dd41f8823e3dfce11374",
+    "templates/catalog/base.html": "f8adc64873f1e3e32226dc31901834852f1054847f910d14614baa77337b1b5c",
+    "templates/catalog/compare.html": "3295484f3547273327cedc300b1116356d0270ab097ea86583eca2f6172a1d53",
+    "templates/catalog/index.html": "1e7043d99a24737ceeeb3c2dfab451da71a349177a2568b64197841d156fc78f",
+    "templates/catalog/pulsar.html": "78912650ddfa5bababecf968abc87721784095dd3c4c51de86c4c73aad231a47",
+    "templates/catalog/release.html": "71ebe5d778b33e2e82e61d76f0b38f87710f42d1a60e4158d52ed9fe7c5527b5",
+    "templates/catalog/release_compare.html": "dcbceec6eca2cf84ef527f57602acfc9fb668412a8e0cee73963c1c012b49620",
+    "templates/catalog/releases.html": "6a689845791b5d90204ed57bca86cc1e9fe5557eb5863f13d606fce9299161a8",
+    "tests/test_catalog_web.py": "adab17768191966ac9cf8ecf61f6ec8f57ccda94ea48b2b9dc73dd5fe1813272"
+  },
+  "compiled_reference_exports_checked": 68,
+  "compiled_release_fixture_checks": [
+    "Both methods retained",
+    "Zero components and uncertainties preserved",
+    "Provenance JSON remains exact",
+    "HTML escaped",
+    "Historical timing fingerprints retained",
+    "Archive checksum tampering rejected",
+    "Historical CSV bytes exact",
+    "Release comparison uses recorded values"
+  ],
+  "current_data_limit": "No compiled acceleration release directory is present in this checkout. Current default display uses Donlon v3 reference values; their correction components are unavailable. Rich component panels are verified using compiled-release fixtures and will display a configured release without recomputation.",
+  "implemented": [
+    "Both acceleration methods and recorded status on pulsar pages",
+    "Native correction components and distance/uncertainty methods from compiled science CSV",
+    "Escaped source-fit provenance and method-specific JSON exports",
+    "Side-by-side file/table comparison preserving duplicates, units, missing fields and zero values",
+    "Read-only retained-release index, changelogs, checksummed downloads and release comparison",
+    "Timing pagination (25/50/100), name/record-count sorting, source-type filters"
+  ],
+  "production_plan": "docs/production-plan.md",
+  "reference_values_and_uncertainties_exact": true,
+  "remaining": [
+    "Integrate compatible compiled map products when supplied; current catalog mode bypasses the legacy live calculator/map",
+    "Future public host configuration and explicit publication"
+  ],
+  "scope": "Display compiled data only. CLI/agent review retained; no browser decision interface, installer or browser-level testing project. No new scientific fit, source combination, uncertainty assumption, acceleration recalculation or publication.",
+  "status": "production_display_phase_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 47
+  },
+  "timing_snapshot": "build/november-sources-snapshot-2026-11-30",
+  "timing_snapshot_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "web_check": {
+    "counts": {
+      "catalog_pages": 7,
+      "comparison_pages": 1022,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "report_sha256": "725fe94954878d49515d4d4b3729c1ef9d818768de105c98587d4ad17e866088",
+    "status": "passed"
+  }
+}

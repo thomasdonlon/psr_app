@@ -1,0 +1,52 @@
+{
+  "releases": [
+    {
+      "root": "data-1af36acecb2e609e064d3d7bf870c9920241f574",
+      "archive": "gbncc-published-timing.tar.gz",
+      "archive_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "patterns": [
+        "J0557-2948_kawash+18.par",
+        "J0930-2301_kawash+18.par",
+        "J1116-2444_kawash+18.par",
+        "J1336-2522_kawash+18.par",
+        "J1806+2819_kawash+18.par",
+        "J1929+3817_kawash+18.par",
+        "J1954+3852_kawash+18.par"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/aab61d",
+      "artifact_url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574",
+      "version": "1af36acecb2e609e064d3d7bf870c9920241f574, Kawash et al. 2018 collaboration timing files",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "aliases": {
+    "J0557-2948": [
+      "0557-29"
+    ],
+    "J0930-2301": [
+      "0930-22"
+    ],
+    "J1116-2444": [
+      "1115-24"
+    ],
+    "J1336-2522": [
+      "1336-25"
+    ],
+    "J1806+2819": [
+      "1806+28"
+    ],
+    "J1929+3817": [
+      "1929+38"
+    ],
+    "J1954+3852": [
+      "1954+38"
+    ]
+  },
+  "source_evidence": {
+    "paper": "https://pure.manchester.ac.uk/ws/files/69962372/Kawash_2018_ApJ_857_131.pdf",
+    "identity_basis": "Published Table 1 coordinates and Table 2 epochs match at printed precision for all seven selected models. Two remaining files require further association/model checks.",
+    "verification_report": "docs/validation/gbncc-ii-source-verification.json",
+    "verification_report_sha256": "d162957eee6f69e9822c4cfd62e24bbcbdbb65f697d98473f10eb012661c970d",
+    "compatibility_note": "Identity checks only. Several archived files declare CLK UNCORR despite the paper describing TT(BIPM); retain declarations and require compatibility review before calculations. No time conversion or fit adoption."
+  }
+}

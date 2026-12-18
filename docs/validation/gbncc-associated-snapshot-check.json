@@ -1,0 +1,33 @@
+{
+  "coverage_by_field_screen": {
+    "at_or_above_threshold": {
+      "roster_count": 2291,
+      "with_timing_data": 652,
+      "with_timing_files": 651
+    },
+    "below_threshold": {
+      "roster_count": 607,
+      "with_timing_data": 315,
+      "with_timing_files": 252
+    },
+    "unavailable": {
+      "roster_count": 1605,
+      "with_timing_data": 50,
+      "with_timing_files": 30
+    }
+  },
+  "files_sha256": {
+    "correlations.json": "726a97a76f8d86a82030f0e35ba540f91bb8c83a975ccad4bf27c60ad0795b4d",
+    "discovery-roster.json": "461bfabdc7ee1c9cd5b98d1d95741928687c9c2ae6fd6bedd038b03750c9b5c4",
+    "field-lineage.json": "08b86e5718aa261761b5ce6fc1ac293076edc68d02ac41e09d10649dfea000bb",
+    "timing.json": "74ccd1b54f224b665dbd8e18678d1429fb8f923f9aaf2a7df58d748490e3e8c3"
+  },
+  "indexed_pulsars": 1019,
+  "limitations": [
+    "Integrity verification does not establish scientific eligibility or primary-release approval."
+  ],
+  "publication_table_columns": 132,
+  "snapshot_manifest_sha256": "9eedbbd8043cdf986159d291945157b4643b29b677e1975c3c48569dde7e9d76",
+  "status": "snapshot_verified",
+  "timing_files": 2647
+}

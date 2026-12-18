@@ -1,0 +1,56 @@
+{% extends "catalog/base.html" %}
+{% block content %}
+  <section class="intro">
+    <h1>Pulsar timing records</h1>
+    <p>Find a pulsar, compare published fits, and download timing inputs with source citations.</p>
+    <form action="{{ url_for('catalog_index') }}" role="search" class="search">
+      <label for="q">Pulsar name or alias</label>
+      <div class="search-controls">
+        <input name="q" id="q" type="search" value="{{ query }}" placeholder="J1909-3744 or B1937+21">
+        <button type="submit">Search</button>
+      </div>
+      {% include "catalog/environment_filter.html" %}
+      <label>Records<select name="record_type">{% for key, label in [('all','All source types'),('files','Has timing file'),('tables','Has publication table')] %}<option value="{{ key }}"{% if record_type == key %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+      <label>Sort<select name="sort"><option value="name"{% if sort == 'name' %} selected{% endif %}>Pulsar name</option><option value="records"{% if sort == 'records' %} selected{% endif %}>Most timing records</option></select></label>
+      <label>Per page<select name="per_page">{% for size in [25,50,100] %}<option{% if per_page == size %} selected{% endif %}>{{ size }}</option>{% endfor %}</select></label>
+    </form>
+  </section>
+  <section aria-labelledby="results-heading">
+    <div class="section-heading">
+      <h2 id="results-heading">Pulsars</h2>
+      <p>{{ matching_count }} matching pulsars · Page {{ page }} of {{ pages }}</p>
+    </div>
+    {% if names %}
+    <div class="table-scroll">
+      <table>
+      <thead><tr><th scope="col">Pulsar</th><th scope="col">Indexed aliases</th>
+        {% if environment != 'field' %}<th scope="col">Cluster</th><th scope="col" class="numeric">Center offset (arcmin)</th>{% endif %}
+        <th scope="col" class="numeric">Timing records</th></tr></thead>
+        <tbody>
+        {% for name in names %}
+          <tr>
+            <th scope="row"><a class="identifier" href="{{ url_for('catalog_pulsar', name=name) }}">{{ name }}</a></th>
+            <td>{{ aliases[name]|join(', ') or '—' }}</td>
+            {% if environment != 'field' %}
+            {% set cluster = clusters.get(name) %}
+            <td>{{ cluster.label if cluster else '—' }}</td>
+            <td class="numeric">{{ '%.3f'|format(cluster.offset_arcmin) if cluster and cluster.offset_arcmin is defined else '—' }}</td>
+            {% endif %}
+            <td class="numeric">{{ groups[name]|length }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+      <p>No pulsars match this selection.</p>
+      <a href="{{ url_for('catalog_index', environment='full') }}">Show all pulsars</a>
+    {% endif %}
+  </section>
+  {% if pages > 1 %}<nav aria-label="Result pages">
+    {% if page > 1 %}<a href="{{ url_for('catalog_index', q=query, environment=environment, sort=sort, record_type=record_type, per_page=per_page, page=page-1) }}">Previous</a>{% endif %}
+    <span>Page {{ page }} of {{ pages }}</span>
+    {% if page < pages %}<a href="{{ url_for('catalog_index', q=query, environment=environment, sort=sort, record_type=record_type, per_page=per_page, page=page+1) }}">Next</a>{% endif %}
+  </nav>{% endif %}
+  <footer>Timing snapshot SHA-256 <code title="{{ snapshot_id }}">{{ snapshot_id[:16] }}</code></footer>
+{% endblock %}

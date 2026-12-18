@@ -1,0 +1,453 @@
+{
+  "artifacts": {
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0030%2B0451.par": {
+      "artifact_path": "ppta-dr3-models/J0030+0451.par",
+      "attempted_utc": "2026-11-30T21:21:26+00:00",
+      "expected_sha256": "1a221a75076737438d657b71087a5004f7ada119235277cf7f1eff593f10a815",
+      "filename": "J0030+0451.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0030%2B0451.par",
+      "sha256": "1a221a75076737438d657b71087a5004f7ada119235277cf7f1eff593f10a815",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0030%2B0451.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0125-2327.par": {
+      "artifact_path": "ppta-dr3-models/J0125-2327.par",
+      "attempted_utc": "2026-11-30T21:21:26+00:00",
+      "expected_sha256": "d4cbdc8a2346f212db9a1c640671a24b270645036366230946c571e745fc0ea6",
+      "filename": "J0125-2327.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0125-2327.par",
+      "sha256": "d4cbdc8a2346f212db9a1c640671a24b270645036366230946c571e745fc0ea6",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0125-2327.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0437-4715.par": {
+      "artifact_path": "ppta-dr3-models/J0437-4715.par",
+      "attempted_utc": "2026-11-30T21:21:26+00:00",
+      "expected_sha256": "00e90dbc147fe618c3ae124b7c27db4c695e20cd032e59b2ff1bf46e7ef25940",
+      "filename": "J0437-4715.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0437-4715.par",
+      "sha256": "00e90dbc147fe618c3ae124b7c27db4c695e20cd032e59b2ff1bf46e7ef25940",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0437-4715.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0613-0200.par": {
+      "artifact_path": "ppta-dr3-models/J0613-0200.par",
+      "attempted_utc": "2026-11-30T21:21:26+00:00",
+      "expected_sha256": "623c87af1a62cd949a65255edd0f75326cc318142d9c3383e76f07c5280375bd",
+      "filename": "J0613-0200.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0613-0200.par",
+      "sha256": "623c87af1a62cd949a65255edd0f75326cc318142d9c3383e76f07c5280375bd",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0613-0200.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0614-3329.par": {
+      "artifact_path": "ppta-dr3-models/J0614-3329.par",
+      "attempted_utc": "2026-11-30T21:21:27+00:00",
+      "expected_sha256": "398cf0b6adbf96635099401062a4c55bdadfc9fe2e090c2f00626866206e63ef",
+      "filename": "J0614-3329.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0614-3329.par",
+      "sha256": "398cf0b6adbf96635099401062a4c55bdadfc9fe2e090c2f00626866206e63ef",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0614-3329.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0711-6830.par": {
+      "artifact_path": "ppta-dr3-models/J0711-6830.par",
+      "attempted_utc": "2026-11-30T21:21:27+00:00",
+      "expected_sha256": "e2de1bf6c40b6bcbe0a4ebb086c042e8475d64c94a58c3df0525cb0191bbe0be",
+      "filename": "J0711-6830.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0711-6830.par",
+      "sha256": "e2de1bf6c40b6bcbe0a4ebb086c042e8475d64c94a58c3df0525cb0191bbe0be",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0711-6830.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0900-3144.par": {
+      "artifact_path": "ppta-dr3-models/J0900-3144.par",
+      "attempted_utc": "2026-11-30T21:21:27+00:00",
+      "expected_sha256": "d992d3b95e3af514d6550ff89055c431a849da81c6b9da15a829f9ca48055180",
+      "filename": "J0900-3144.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0900-3144.par",
+      "sha256": "d992d3b95e3af514d6550ff89055c431a849da81c6b9da15a829f9ca48055180",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J0900-3144.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1017-7156.par": {
+      "artifact_path": "ppta-dr3-models/J1017-7156.par",
+      "attempted_utc": "2026-11-30T21:21:27+00:00",
+      "expected_sha256": "13f5b988a23d570a8cc62040973d6e46c613cf0111e48ea11e89de0926c33fd2",
+      "filename": "J1017-7156.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1017-7156.par",
+      "sha256": "13f5b988a23d570a8cc62040973d6e46c613cf0111e48ea11e89de0926c33fd2",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1017-7156.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1022%2B1001.par": {
+      "artifact_path": "ppta-dr3-models/J1022+1001.par",
+      "attempted_utc": "2026-11-30T21:21:27+00:00",
+      "expected_sha256": "f4bc0f968668e4aa99250cf0f48a4b9012592ab48ac826507cbe942f212f7c3c",
+      "filename": "J1022+1001.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1022%2B1001.par",
+      "sha256": "f4bc0f968668e4aa99250cf0f48a4b9012592ab48ac826507cbe942f212f7c3c",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1022%2B1001.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1024-0719.par": {
+      "artifact_path": "ppta-dr3-models/J1024-0719.par",
+      "attempted_utc": "2026-11-30T21:21:28+00:00",
+      "expected_sha256": "f963c993a166e7ccff7c0134f4d6b03f91e9a062ee4ef2ec30214d8e76ba7f90",
+      "filename": "J1024-0719.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1024-0719.par",
+      "sha256": "f963c993a166e7ccff7c0134f4d6b03f91e9a062ee4ef2ec30214d8e76ba7f90",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1024-0719.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1045-4509.par": {
+      "artifact_path": "ppta-dr3-models/J1045-4509.par",
+      "attempted_utc": "2026-11-30T21:21:28+00:00",
+      "expected_sha256": "fb95a352a753f653d4e2f93242bf26a2fb4dd9650e6ac9f163f4b6c7202e2dd6",
+      "filename": "J1045-4509.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1045-4509.par",
+      "sha256": "fb95a352a753f653d4e2f93242bf26a2fb4dd9650e6ac9f163f4b6c7202e2dd6",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1045-4509.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1125-6014.par": {
+      "artifact_path": "ppta-dr3-models/J1125-6014.par",
+      "attempted_utc": "2026-11-30T21:21:28+00:00",
+      "expected_sha256": "deefbd881658d3ed19197eaccb20ac14f0a05d026412acd94eb430788deda7a5",
+      "filename": "J1125-6014.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1125-6014.par",
+      "sha256": "deefbd881658d3ed19197eaccb20ac14f0a05d026412acd94eb430788deda7a5",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1125-6014.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1446-4701.par": {
+      "artifact_path": "ppta-dr3-models/J1446-4701.par",
+      "attempted_utc": "2026-11-30T21:21:28+00:00",
+      "expected_sha256": "4580f8b8818519d8cd6b32aafe3b76e88ed7590812c6c1049edf1a4fb07ac2e9",
+      "filename": "J1446-4701.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1446-4701.par",
+      "sha256": "4580f8b8818519d8cd6b32aafe3b76e88ed7590812c6c1049edf1a4fb07ac2e9",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1446-4701.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1545-4550.par": {
+      "artifact_path": "ppta-dr3-models/J1545-4550.par",
+      "attempted_utc": "2026-11-30T21:21:28+00:00",
+      "expected_sha256": "019e565104ce20bfd4612310f7ced6831ee8df2e9976c3c0a12343d1e30ea1e2",
+      "filename": "J1545-4550.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1545-4550.par",
+      "sha256": "019e565104ce20bfd4612310f7ced6831ee8df2e9976c3c0a12343d1e30ea1e2",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1545-4550.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1600-3053.par": {
+      "artifact_path": "ppta-dr3-models/J1600-3053.par",
+      "attempted_utc": "2026-11-30T21:21:28+00:00",
+      "expected_sha256": "bf908e9f2abf9837e45d95970949714c6a9b48551bd228cc4714e5d0e69b4f77",
+      "filename": "J1600-3053.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1600-3053.par",
+      "sha256": "bf908e9f2abf9837e45d95970949714c6a9b48551bd228cc4714e5d0e69b4f77",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1600-3053.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1603-7202.par": {
+      "artifact_path": "ppta-dr3-models/J1603-7202.par",
+      "attempted_utc": "2026-11-30T21:21:29+00:00",
+      "expected_sha256": "9c0e572464aea05f36b345e53a93c2aa2d172954a3fda9a643f1f208b45ef5cc",
+      "filename": "J1603-7202.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1603-7202.par",
+      "sha256": "9c0e572464aea05f36b345e53a93c2aa2d172954a3fda9a643f1f208b45ef5cc",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1603-7202.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1643-1224.par": {
+      "artifact_path": "ppta-dr3-models/J1643-1224.par",
+      "attempted_utc": "2026-11-30T21:21:29+00:00",
+      "expected_sha256": "5fd79cb7c2613dd3a1f7abc41a303a144b6ac791886464b9271aa40bf60b2161",
+      "filename": "J1643-1224.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1643-1224.par",
+      "sha256": "5fd79cb7c2613dd3a1f7abc41a303a144b6ac791886464b9271aa40bf60b2161",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1643-1224.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1713%2B0747.par": {
+      "artifact_path": "ppta-dr3-models/J1713+0747.par",
+      "attempted_utc": "2026-11-30T21:21:29+00:00",
+      "expected_sha256": "3ca1a1d3df9b1a33edd3706e2ec6f6697b952312974af7e12519a50c71082834",
+      "filename": "J1713+0747.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1713%2B0747.par",
+      "sha256": "3ca1a1d3df9b1a33edd3706e2ec6f6697b952312974af7e12519a50c71082834",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1713%2B0747.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1730-2304.par": {
+      "artifact_path": "ppta-dr3-models/J1730-2304.par",
+      "attempted_utc": "2026-11-30T21:21:29+00:00",
+      "expected_sha256": "4de9a70287b4a858584161222aa58d826f7ddcc811ba19c64847db14e21a3d3e",
+      "filename": "J1730-2304.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1730-2304.par",
+      "sha256": "4de9a70287b4a858584161222aa58d826f7ddcc811ba19c64847db14e21a3d3e",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1730-2304.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1741%2B1351.par": {
+      "artifact_path": "ppta-dr3-models/J1741+1351.par",
+      "attempted_utc": "2026-11-30T21:21:29+00:00",
+      "expected_sha256": "00f8bfeba89471606552518ab986ca2a5f7b9f571e151c9a7bffa7fc7bd39b9a",
+      "filename": "J1741+1351.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1741%2B1351.par",
+      "sha256": "00f8bfeba89471606552518ab986ca2a5f7b9f571e151c9a7bffa7fc7bd39b9a",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1741%2B1351.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1744-1134.par": {
+      "artifact_path": "ppta-dr3-models/J1744-1134.par",
+      "attempted_utc": "2026-11-30T21:21:30+00:00",
+      "expected_sha256": "082bf1ff49f1d42751093c9434e57ee8bef080e164e395963172b602d3d771b9",
+      "filename": "J1744-1134.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1744-1134.par",
+      "sha256": "082bf1ff49f1d42751093c9434e57ee8bef080e164e395963172b602d3d771b9",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1744-1134.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1824-2452A.par": {
+      "artifact_path": "ppta-dr3-models/J1824-2452A.par",
+      "attempted_utc": "2026-11-30T21:21:30+00:00",
+      "expected_sha256": "207f3670de52962ae8d21c4f6f56c7a70fdc47ef62a870d895f62fdd55b39cb9",
+      "filename": "J1824-2452A.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1824-2452A.par",
+      "sha256": "207f3670de52962ae8d21c4f6f56c7a70fdc47ef62a870d895f62fdd55b39cb9",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1824-2452A.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1832-0836.par": {
+      "artifact_path": "ppta-dr3-models/J1832-0836.par",
+      "attempted_utc": "2026-11-30T21:21:30+00:00",
+      "expected_sha256": "7521ff314e8157f5e45f03a1a97829ea2e53c45def620abcb6ba10a7e1e0375c",
+      "filename": "J1832-0836.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1832-0836.par",
+      "sha256": "7521ff314e8157f5e45f03a1a97829ea2e53c45def620abcb6ba10a7e1e0375c",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1832-0836.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1857%2B0943.par": {
+      "artifact_path": "ppta-dr3-models/J1857+0943.par",
+      "attempted_utc": "2026-11-30T21:21:30+00:00",
+      "expected_sha256": "c561602a4dd2c5b94966a3805cc0427c0f930cf4f7a593a7dd0fcebf2d224f5a",
+      "filename": "J1857+0943.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1857%2B0943.par",
+      "sha256": "c561602a4dd2c5b94966a3805cc0427c0f930cf4f7a593a7dd0fcebf2d224f5a",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1857%2B0943.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1902-5105.par": {
+      "artifact_path": "ppta-dr3-models/J1902-5105.par",
+      "attempted_utc": "2026-11-30T21:21:30+00:00",
+      "expected_sha256": "b0e15556d4075d703aa785c75116729e4846c867983927b8d3ff90475ddf7857",
+      "filename": "J1902-5105.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1902-5105.par",
+      "sha256": "b0e15556d4075d703aa785c75116729e4846c867983927b8d3ff90475ddf7857",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1902-5105.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1909-3744.par": {
+      "artifact_path": "ppta-dr3-models/J1909-3744.par",
+      "attempted_utc": "2026-11-30T21:21:30+00:00",
+      "expected_sha256": "00eabe71929ff387bd08ee1395e7c6459f41f0c161d6bf62222b36d2df8df4bd",
+      "filename": "J1909-3744.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1909-3744.par",
+      "sha256": "00eabe71929ff387bd08ee1395e7c6459f41f0c161d6bf62222b36d2df8df4bd",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1909-3744.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1933-6211.par": {
+      "artifact_path": "ppta-dr3-models/J1933-6211.par",
+      "attempted_utc": "2026-11-30T21:21:31+00:00",
+      "expected_sha256": "4de7f82f77206e191204c4b300365d2d301d7789e09054496aa90ef6029225ca",
+      "filename": "J1933-6211.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1933-6211.par",
+      "sha256": "4de7f82f77206e191204c4b300365d2d301d7789e09054496aa90ef6029225ca",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1933-6211.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1939%2B2134.par": {
+      "artifact_path": "ppta-dr3-models/J1939+2134.par",
+      "attempted_utc": "2026-11-30T21:21:31+00:00",
+      "expected_sha256": "21e6817b35646ece97ab82f1ca99588bbd0d4901f43c5b84791e88f80d640ed5",
+      "filename": "J1939+2134.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1939%2B2134.par",
+      "sha256": "21e6817b35646ece97ab82f1ca99588bbd0d4901f43c5b84791e88f80d640ed5",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J1939%2B2134.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2124-3358.par": {
+      "artifact_path": "ppta-dr3-models/J2124-3358.par",
+      "attempted_utc": "2026-11-30T21:21:31+00:00",
+      "expected_sha256": "aaddad0847ac22811249cdb114f36aeacc1ac11fe82987d309aadbf72197d7d5",
+      "filename": "J2124-3358.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2124-3358.par",
+      "sha256": "aaddad0847ac22811249cdb114f36aeacc1ac11fe82987d309aadbf72197d7d5",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2124-3358.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2129-5721.par": {
+      "artifact_path": "ppta-dr3-models/J2129-5721.par",
+      "attempted_utc": "2026-11-30T21:21:31+00:00",
+      "expected_sha256": "861b440ebea09e0154acf1de77a389f19870fb57d50db74f2d3e2f87ca484ba9",
+      "filename": "J2129-5721.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2129-5721.par",
+      "sha256": "861b440ebea09e0154acf1de77a389f19870fb57d50db74f2d3e2f87ca484ba9",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2129-5721.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2145-0750.par": {
+      "artifact_path": "ppta-dr3-models/J2145-0750.par",
+      "attempted_utc": "2026-11-30T21:21:31+00:00",
+      "expected_sha256": "133c78f73365d4334134e2da6caa384f16e42890d459baa898c9b49cc740c5a3",
+      "filename": "J2145-0750.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2145-0750.par",
+      "sha256": "133c78f73365d4334134e2da6caa384f16e42890d459baa898c9b49cc740c5a3",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2145-0750.par"
+    },
+    "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2241-5236.par": {
+      "artifact_path": "ppta-dr3-models/J2241-5236.par",
+      "attempted_utc": "2026-11-30T21:21:32+00:00",
+      "expected_sha256": "ca2204eb17b3d81b7ec81113a48c455c74e147fac53ee457a69922f30d4e9ff2",
+      "filename": "J2241-5236.par",
+      "publication": "https://doi.org/10.1017/pasa.2023.36",
+      "publications": [
+        "https://doi.org/10.1017/pasa.2023.36"
+      ],
+      "resolved_url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2241-5236.par",
+      "sha256": "ca2204eb17b3d81b7ec81113a48c455c74e147fac53ee457a69922f30d4e9ff2",
+      "status": "available",
+      "url": "https://raw.githubusercontent.com/danielreardon/PPTA-DR3/fdbe6eb1c86d4c6cf2f1f518711e44ad1a9fd3fa/analysis_codes/data/all/J2241-5236.par"
+    }
+  },
+  "manifest_sha256": "fc71b9c557ea811abab1f87dfa76881577652b98389b090892160bf3d8da95d2"
+}

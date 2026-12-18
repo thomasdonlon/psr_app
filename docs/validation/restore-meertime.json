@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "https://zenodo.org/records/8430591/files/tpa_data.zip": {
+      "artifact_path": "tpa_data.zip",
+      "attempted_utc": "2026-11-30T21:22:53+00:00",
+      "expected_sha256": "3c4d3993983299337d9653b728eec13c2354b056aae6deda8434b24e8d7092ef",
+      "filename": "tpa_data.zip",
+      "publication": "https://doi.org/10.1093/mnras/stae937",
+      "publications": [
+        "https://doi.org/10.1093/mnras/stae937"
+      ],
+      "resolved_url": "https://zenodo.org/records/8430591/files/tpa_data.zip",
+      "sha256": "3c4d3993983299337d9653b728eec13c2354b056aae6deda8434b24e8d7092ef",
+      "status": "available",
+      "url": "https://zenodo.org/records/8430591/files/tpa_data.zip"
+    }
+  },
+  "manifest_sha256": "fc18cf28ef14456733612794178a21bf1fa49a3372de3952d0c30ea247459d2d"
+}

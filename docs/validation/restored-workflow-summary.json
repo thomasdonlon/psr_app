@@ -1,0 +1,43 @@
+{
+  "cluster_diagnostics": {
+    "clusters": {
+      "M62": {
+        "component_masses_or_gr_screen_require_review": 1,
+        "orbital_shape_or_gr_inputs_require_review": 1,
+        "provisional_gr_omission_passes": 3
+      },
+      "Terzan5": {
+        "provisional_gr_omission_passes": 6
+      }
+    },
+    "primary_review_sha256": "0ab1cf7330e50af89d2cbe7e92b3602d72b82b4a5c4436c96db97f368c82eaaf",
+    "report_sha256": "f656b69d313cf460dcf09a10f3a836e265692ad2f5ae37b5b280d362f0e418bb"
+  },
+  "code_sha256": {
+    "catalog/cluster_orbital.py": "c65a50301d9a859da7e2dc8a06ea5efe2251682dda6ea99346049e32dd510bee",
+    "catalog/collect.py": "6c099488fc4515a99ed022608df45c30c92e6b354945604d14a0190ca7d27fbf",
+    "catalog/orbital_fit_audit.py": "5319d93593fc3b527dc7027b932e5e4f4bf86581abdf729b10c4d796cacc2b19",
+    "catalog/snapshot_check.py": "645ef37dfb3503118689d7ec947f8ab7598a6d055848c8f32159b43b9ea71b21"
+  },
+  "discovery": {
+    "atnf_derivative_reference_groups": 142,
+    "collection_report_sha256": "115332b4e6dc72e63066f40eb95932ced05b050a2ae7274e1f1f82ce73ca8d7e",
+    "completed_queries": 2,
+    "metadata_publication_leads": 0,
+    "scope_count": 322,
+    "source_audit_sha256": "ea5b44688b5fd0717f6b2d4eeeb9ef2c071f8049e478d815513b4f5275bd0045",
+    "status_counts": {
+      "leads_pending_verification": 322,
+      "search_incomplete": 321,
+      "search_results_truncated": 1
+    }
+  },
+  "orbital_diagnostics": {
+    "fits": 45,
+    "primary_review_sha256": "0ab1cf7330e50af89d2cbe7e92b3602d72b82b4a5c4436c96db97f368c82eaaf",
+    "report_sha256": "cac23db3437f77bd3419e08964d65062c50022ced990a2ec71ebce5ab832448d",
+    "systems": 11
+  },
+  "scope": "available_registered_sources_only; no primary fit adoption or calibration refit",
+  "source_audit_sha256": "ea5b44688b5fd0717f6b2d4eeeb9ef2c071f8049e478d815513b4f5275bd0045"
+}

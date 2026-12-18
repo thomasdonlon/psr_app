@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "https://ipta4gw.org/files/data/ipta_dr2_A.tar.gz": {
+      "artifact_path": "ipta-dr2-A.tar.gz",
+      "attempted_utc": "2026-11-30T21:22:53+00:00",
+      "expected_sha256": "290e569baf4fa1fe9692cf5f9b42a3912d25d64f5403da63e5860f4a6bc2f2de",
+      "filename": "ipta-dr2-A.tar.gz",
+      "publication": "https://doi.org/10.1093/mnras/stz2857",
+      "publications": [
+        "https://doi.org/10.1093/mnras/stz2857"
+      ],
+      "resolved_url": "https://ipta4gw.org/files/data/ipta_dr2_A.tar.gz",
+      "sha256": "290e569baf4fa1fe9692cf5f9b42a3912d25d64f5403da63e5860f4a6bc2f2de",
+      "status": "available",
+      "url": "https://ipta4gw.org/files/data/ipta_dr2_A.tar.gz"
+    },
+    "https://ipta4gw.org/files/data/ipta_dr2_B.tar.gz": {
+      "artifact_path": "ipta-dr2-B.tar.gz",
+      "attempted_utc": "2026-11-30T21:22:54+00:00",
+      "expected_sha256": "d36f96a5a90253aa5e4dbc4cd17bf0f76c22306031732822db5332c91ab1ddd3",
+      "filename": "ipta-dr2-B.tar.gz",
+      "publication": "https://doi.org/10.1093/mnras/stz2857",
+      "publications": [
+        "https://doi.org/10.1093/mnras/stz2857"
+      ],
+      "resolved_url": "https://ipta4gw.org/files/data/ipta_dr2_B.tar.gz",
+      "sha256": "d36f96a5a90253aa5e4dbc4cd17bf0f76c22306031732822db5332c91ab1ddd3",
+      "status": "available",
+      "url": "https://ipta4gw.org/files/data/ipta_dr2_B.tar.gz"
+    }
+  },
+  "manifest_sha256": "8ed9a4acad8b087b81feb20f0d297c15f922cc64073e14c403a2baccc66c6bb0"
+}

@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "catalog_pages": 8,
+    "comparison_pages": 1022,
+    "correlation_evidence_exports": 151,
+    "correlation_pages": 151,
+    "exact_embedded_model_downloads": 151,
+    "exact_par_downloads": 2648,
+    "solution_pages": 2783,
+    "timing_csvs": 1022
+  },
+  "failures": [],
+  "flask_version": "3.1.3",
+  "generator_sha256": "2b8949178876780eadd91b122896795f5b835876ddd845e3932d59d5b3e53360",
+  "python_version": "3.14.5",
+  "scope": "Local source rendering and exact downloads; not acceleration validation or scientific adoption.",
+  "status": "passed",
+  "supporting_inputs_sha256": {
+    "correlations.json": "726a97a76f8d86a82030f0e35ba540f91bb8c83a975ccad4bf27c60ad0795b4d",
+    "field-lineage.json": "08b86e5718aa261761b5ce6fc1ac293076edc68d02ac41e09d10649dfea000bb"
+  },
+  "timing_sha256": "8f7779c2d1f3334cf07ee510f881758a5237eeb441190a40a54a21543282a9f9"
+}

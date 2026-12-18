@@ -1,0 +1,42 @@
+{
+  "cluster_environment": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Report cluster pulsar accelerations after existing method corrections, with no cluster-potential subtraction. Prefer verified individual astrometry and use verified host-cluster distance or systemic proper motion for missing inputs. Carry shared cluster astrometric uncertainty across member pulsars.",
+    "rule_sha256": "36c6d750008023dd1ce01b007c53d957a8e5bef3a8a5d506333ff8dcb342d722"
+  },
+  "covariance": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Use verified covariance with the embedded model where possible. Use diagonal-only propagation as a valid catalog fallback when needed, with no individual review required solely for using that method. Record the method in the catalog.",
+    "rule_sha256": "519843039715e353d37c7e81ddac4eedec07051efc582ac2f0289b68a9c2100a"
+  },
+  "external_astrometry": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview for VLBI pulsar and Gaia companion astrometry. Verify source association, measurement quality, frame and epoch compatibility, covariance, and independence from the period derivative being corrected. Preserve original timing astrometry and the external measurement, including its signed parallax. Use only positive parallaxes for reciprocal distance calculations.",
+    "rule_sha256": "f2f9d1eddb8e005e97c75bba6e7a9b03d262a66f2a7bf351694a2d0d2d00064d"
+  },
+  "external_mass": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Use a compatible joint external mass and inclination result for the same binary, preserve dependencies, and exclude inference that reuses the orbital derivative being corrected. Shared or unclear dependencies require individual review.",
+    "rule_sha256": "9a5f77fd01684621590ccf48afe37ea939b1b4dd333931507e64862ad9c79d35"
+  },
+  "intact_fit": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Apply method-specific automatic selection when comparable precision and source evidence support a clear choice. Route consequential disagreement or incomparable uncertainties to individual review.",
+    "rule_sha256": "2afe0dad5b2a878916ed6fc837197d5af162215299fefe5fc0031125051c2d4d"
+  },
+  "missing_mass_gr": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Divide the magnitude of the trial GR correction by the magnitude of the trial GR-corrected acceleration. Strictly below 5%, omit the correction from the central value and report its magnitude as a separate systematic uncertainty component. Review individually if the corrected acceleration is consistent with zero or the correction reaches 5%.",
+    "rule_sha256": "9accab846bd1ad1f6e51bc6d8e794c2e0593f6f54741da1154066353cb8cea87"
+  },
+  "spider_orbit": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Require a defensible bound on intrinsic orbital variability below the statistical acceleration uncertainty. Review unresolved or incompatible evidence individually.",
+    "rule_sha256": "b47af97a3a88f41b66793189d08cf0cbd784d311aefc312ce6a99a56a612c8e8"
+  },
+  "spin_calibration": {
+    "decision": "approve",
+    "rationale": "Approved in the PAD interview. Fall back to the published equations in discrepant cases. Continue preparing spin candidates in the published calibration domain, preserve benchmark discrepancies, and validate the calibration before releasing primary spin values. Calibration training requires verified proper motion and distance sufficient to compute the Shklovskii term. Approved the Appendix B predictive uncertainty approach, including timing and astrometry, joint slope and intercept uncertainty, intrinsic scatter, and held-out binary validation.",
+    "rule_sha256": "e40803341ee1ea92af4c1dacd497abaf6e839cc026583170650aafa3a0ff4697"
+  }
+}

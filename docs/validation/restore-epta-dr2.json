@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "https://zenodo.org/records/8300645/files/EPTA-DR2.zip": {
+      "artifact_path": "epta-dr2.zip",
+      "attempted_utc": "2026-11-30T21:21:25+00:00",
+      "expected_sha256": "2ae546940419ce12a508d0f24b54db91163b0a0d204b85f8bca626eed847b43c",
+      "filename": "epta-dr2.zip",
+      "publication": "https://www.aanda.org/articles/aa/full_html/2023/10/aa46841-23/aa46841-23.html",
+      "publications": [
+        "https://www.aanda.org/articles/aa/full_html/2023/10/aa46841-23/aa46841-23.html"
+      ],
+      "resolved_url": "https://zenodo.org/records/8300645/files/EPTA-DR2.zip",
+      "sha256": "2ae546940419ce12a508d0f24b54db91163b0a0d204b85f8bca626eed847b43c",
+      "status": "available",
+      "url": "https://zenodo.org/records/8300645/files/EPTA-DR2.zip"
+    }
+  },
+  "manifest_sha256": "a2daeffb2a92911db7697c5cf062d0f66ae71e857ca1302791cf758f95aecbf9"
+}

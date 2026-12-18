@@ -1,0 +1,322 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0657-4657",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=6",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Joint radio and gamma-ray timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Joint radio and gamma-ray timing described in Section 3.5.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "06:57:22.0545(3)"],
+        ["DECJ", "d:m:s (J2000)", "-46:57:52.611(5)"],
+        ["PMRA", "mas/yr", "4.1±3.1"],
+        ["PMDEC", "mas/yr", "2.4±3.2"],
+        ["DM", "pc cm^-3", "126.059(8)"],
+        ["F0", "Hz", "253.4542797024(2)"],
+        ["F1", "Hz/s", "-4.609(9)e-16"],
+        ["PB", "day", "84.0524734(6)"],
+        ["A1", "light-second", "36.002523(8)"],
+        ["TASC", "MJD", "59825.373197(4)"],
+        ["EPS1", null, "8.55(6)e-5"],
+        ["EPS2", null, "-2.38(4)e-5"],
+        ["P0", "ms", {"reported": "3.945484768196(3)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "7.17(1)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "7.31e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "4.7e33", "role": "derived"}],
+        ["BSURF", "G", {"reported": "1.7e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "2.6e4", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.27", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["ECC", null, {"reported": "8.88(+0.03,-0.08)e-5", "role": "derived"}],
+        ["PMTOT", "mas/yr", {"reported": "<11", "role": "upper_limit", "note": "95% limit as reported."}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "0.5", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": ">50.0", "role": "lower_limit"}],
+        ["SYSTEM_CLASS", null, {"reported": "pulsar–white dwarf", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J1259-8148",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=6",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Joint radio and gamma-ray timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Joint radio and gamma-ray timing described in Section 3.5.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "12:59:31.5832(4)"],
+        ["DECJ", "d:m:s (J2000)", "-81:48:51.3752(4)"],
+        ["PMRA", "mas/yr", "-5.9±0.5"],
+        ["PMDEC", "mas/yr", "6.3±0.3"],
+        ["DM", "pc cm^-3", "44.314(7)"],
+        ["F0", "Hz", "479.4813415355(4)"],
+        ["F1", "Hz/s", "-7.67(2)e-16"],
+        ["PB", "day", "0.185680580(2)"],
+        ["A1", "light-second", "0.084884(5)"],
+        ["TASC", "MJD", "59635.516072(2)"],
+        ["P0", "ms", {"reported": "2.0855868901959(2)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "3.3360(8)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "3.08e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "1.3e34", "role": "derived"}],
+        ["BSURF", "G", {"reported": "8.1e7", "role": "derived"}],
+        ["BLC", "G", {"reported": "8.2e4", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.03", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["PMTOT", "mas/yr", {"reported": "8.6±0.4", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.4", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "1.5", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "black widow", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J1346-2610",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=6",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Radio-only timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Section 3.5 specifies radio-only timing for this pulsar.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "13:46:03.0270(6)"],
+        ["DECJ", "d:m:s (J2000)", "-26:10:18.73(2)"],
+        ["DM", "pc cm^-3", "20.145(4)"],
+        ["F0", "Hz", "361.2127648726(5)"],
+        ["F1", "Hz/s", "-7.0(2)e-16"],
+        ["PB", "day", "0.1577240538(2)"],
+        ["A1", "light-second", "0.323356(6)"],
+        ["TASC", "MJD", "60084.9496878(4)"],
+        ["P0", "ms", {"reported": "2.768451442608(4)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "5.4(1)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "5.76e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "1.1e34", "role": "derived"}],
+        ["BSURF", "G", {"reported": "1.3e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "5.6e4", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.15", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.2", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "0.9", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "redback", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J1356+0230",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=6",
+      "table": "Table 2",
+      "columns": [
+        {
+          "label": "Joint radio and gamma-ray timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Joint radio and gamma-ray timing described in Section 3.5.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "13:56:37.1262(2)"],
+        ["DECJ", "d:m:s (J2000)", "+02:30:30.441(7)"],
+        ["PMRA", "mas/yr", "-17.3±2.1"],
+        ["PMDEC", "mas/yr", "-9.2±5.2"],
+        ["DM", "pc cm^-3", "17.787(1)"],
+        ["F0", "Hz", "353.7362124742(2)"],
+        ["F1", "Hz/s", "-9.781(7)e-16"],
+        ["PB", "day", "0.141879279(2)"],
+        ["A1", "light-second", "0.022654(3)"],
+        ["TASC", "MJD", "59674.080619(2)"],
+        ["P0", "ms", {"reported": "2.826965305603(1)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "7.817(5)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "3.77e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "6.6e33", "role": "derived"}],
+        ["BSURF", "G", {"reported": "1.0e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "4.3e4", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.01", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["PMTOT", "mas/yr", {"reported": "19.6±3.1", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.8", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "1.2", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "black widow", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J1712-1920",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=7",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Radio-only timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Section 3.5 specifies radio-only timing for this pulsar.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "17:12:01.4376(1)"],
+        ["DECJ", "d:m:s (J2000)", "-19:20:24.52(2)"],
+        ["DM", "pc cm^-3", "49.4049(2)"],
+        ["F0", "Hz", "552.2592655671(2)"],
+        ["F1", "Hz/s", "-3.03(1)e-15"],
+        ["PB", "day", "0.183439029(3)"],
+        ["A1", "light-second", "0.497066(7)"],
+        ["TASC", "MJD", "60084.88545055(8)"],
+        ["EPS1", null, "(-3.8±17)e-6"],
+        ["EPS2", null, "1.9(9)e-5"],
+        ["P0", "ms", {"reported": "1.8107437255454(5)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "9.92(3)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "9.87e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "6.6e34", "role": "derived"}],
+        ["BSURF", "G", {"reported": "1.4e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "2.1e5", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.22", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["ECC", null, {"reported": "<3.8e-5", "role": "upper_limit", "note": "95% limit as reported."}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.6", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "1.4", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "redback", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J1823+1208",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=7",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Joint radio and gamma-ray timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Joint radio and gamma-ray timing described in Section 3.5.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "18:23:18.3158(3)"],
+        ["DECJ", "d:m:s (J2000)", "+12:08:38.715(9)"],
+        ["PMRA", "mas/yr", "9.4±4.1"],
+        ["PMDEC", "mas/yr", "-5.7±7.9"],
+        ["DM", "pc cm^-3", "40.687(2)"],
+        ["F0", "Hz", "192.08456416966(9)"],
+        ["F1", "Hz/s", "-3.287(6)e-16"],
+        ["PB", "day", "7.79893996(4)"],
+        ["A1", "light-second", "6.169776(4)"],
+        ["TASC", "MJD", "59676.197511(1)"],
+        ["EPS1", null, "9(2)e-6"],
+        ["EPS2", null, "2(1)e-6"],
+        ["P0", "ms", {"reported": "5.206040393317(2)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "8.91(1)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "6.57e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "1.8e33", "role": "derived"}],
+        ["BSURF", "G", {"reported": "1.9e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "1.2e4", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.22", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["ECC", null, {"reported": "<1.3e-5", "role": "upper_limit", "note": "95% limit as reported."}],
+        ["PMTOT", "mas/yr", {"reported": "<21", "role": "upper_limit", "note": "95% limit as reported."}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.7", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "1.9", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "pulsar–white dwarf", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J1831-6503",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=7",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Joint radio and gamma-ray timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Joint radio and gamma-ray timing described in Section 3.5.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax.",
+        "orbital_variability": "Section 3.5 models orbital-period variability as a Gaussian process. OPV entries are the reported model parameters."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "18:31:04.3241(3)"],
+        ["DECJ", "d:m:s (J2000)", "-65:03:13.984(4)"],
+        ["PMRA", "mas/yr", "-5.5±0.3"],
+        ["PMDEC", "mas/yr", "-2.7±0.6"],
+        ["DM", "pc cm^-3", "25.715(9)"],
+        ["F0", "Hz", "539.62314331721(4)"],
+        ["F1", "Hz/s", "-5.749(2)e-16"],
+        ["PB", "day", "0.157913023(2)"],
+        ["A1", "light-second", "0.063017(3)"],
+        ["TASC", "MJD", "60084.926947(3)"],
+        ["EPS1", null, "3(1)e-4"],
+        ["EPS2", null, "-1.5(9)e-4"],
+        ["OPV_AMPLITUDE", null, "-6.7(2)"],
+        ["OPV_CUTOFF", "yr^-1 (table label)", "-1.4(6)"],
+        ["OPV_INDEX", null, "2(1)"],
+        ["P0", "ms", {"reported": "1.8531451298637(1)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "1.9742(6)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "1.89e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "1.2e34", "role": "derived"}],
+        ["BSURF", "G", {"reported": "5.9e7", "role": "derived"}],
+        ["BLC", "G", {"reported": "8.7e4", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.03", "role": "derived", "note": "Assumes a neutron-star mass of 1.4 solar masses and an inclination of 90 degrees."}],
+        ["ECC", null, {"reported": "<5.3e-4", "role": "upper_limit", "note": "95% limit as reported."}],
+        ["PMTOT", "mas/yr", {"reported": "6.1±0.4", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.0", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "0.9", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "black widow", "role": "reported_classification"}]
+      ]
+    },
+    {
+      "pulsar": "J2029-4239",
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://pure.mpg.de/rest/items/item_3695468_3/component/file_3702533/content#page=7",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Joint radio and gamma-ray timing"
+        }
+      ],
+      "context": {
+        "provenance": "Published table transcription. Original timing files are listed in the journal supplement.",
+        "fit_scope": "Joint radio and gamma-ray timing described in Section 3.5.",
+        "distance": "YMW16 and NE2001 distances are DM-model estimates. The table does not report a parallax."
+      },
+      "rows": [
+        ["RAJ", "h:m:s (J2000)", "20:29:35.2006(9)"],
+        ["DECJ", "d:m:s (J2000)", "-42:39:35.99(2)"],
+        ["PMRA", "mas/yr", "5.6±2.8"],
+        ["PMDEC", "mas/yr", "2.8±6.0"],
+        ["DM", "pc cm^-3", "10.170(2)"],
+        ["F0", "Hz", "188.1764568362(1)"],
+        ["F1", "Hz/s", "-3.339(5)e-16"],
+        ["P0", "ms", {"reported": "5.314161063573(3)", "role": "derived"}],
+        ["P1", "s/s", {"reported": "9.43(1)e-21", "role": "derived"}],
+        ["P1_INTRINSIC", "s/s", {"reported": "6.95e-21", "role": "derived", "note": "Derived using the paper's Galactic acceleration correction and, where proper motion was measured, a Shklovskii correction based on YMW16."}],
+        ["EDOT", "erg/s", {"reported": "1.8e33", "role": "derived"}],
+        ["BSURF", "G", {"reported": "1.9e8", "role": "derived"}],
+        ["BLC", "G", {"reported": "1.2e4", "role": "derived"}],
+        ["PMTOT", "mas/yr", {"reported": "18.5±5.8", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "0.6", "role": "derived"}],
+        ["DIST_DM_NE2001", "kpc", {"reported": "0.5", "role": "derived"}],
+        ["SYSTEM_CLASS", null, {"reported": "isolated pulsar", "role": "reported_classification"}]
+      ]
+    }
+  ]
+}

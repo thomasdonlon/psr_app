@@ -1,0 +1,82 @@
+{
+  "cluster_environment": {
+    "checks": [
+      "cluster association and location source verified",
+      "standard method corrections documented",
+      "cluster environment recorded"
+    ],
+    "proposed_rule": "Report the line-of-sight acceleration after the standard method corrections. Preserve any acceleration due to the cluster potential. Record cluster association and projected offset where available.",
+    "question": "How should cluster accelerations be described and used?"
+  },
+  "covariance": {
+    "checks": [
+      "parameter identities, units and marginal errors verified",
+      "when using covariance, embedded fit association, matrix coverage and numerical checks verified",
+      "uncertainty method and input source recorded"
+    ],
+    "proposed_rule": "Use verified covariance with its embedded timing model and matching error scale where possible. Fall back to diagonal-only propagation of verified marginal errors when a usable covariance product is unavailable. Both methods are valid catalog products. Record the method and source for each estimate.",
+    "question": "When may a timing covariance or marginal errors support a reported uncertainty?"
+  },
+  "external_astrometry": {
+    "checks": [
+      "source association and quality verified",
+      "frame, epoch and conventions compatible",
+      "astrometric dependencies and covariance documented",
+      "distance independent of target derivative"
+    ],
+    "proposed_rule": "Use compatible independent astrometry with documented provenance. Preserve signed parallaxes and the fitted astrometry, and exclude nonpositive parallaxes from reciprocal distance calculations.",
+    "question": "When may independent astrometry supply the kinematic correction?"
+  },
+  "external_mass": {
+    "checks": [
+      "pulsar and companion identity verified",
+      "mass and inclination definitions and units compatible",
+      "joint product and priors identified",
+      "shared data and dependence on target orbital derivative assessed"
+    ],
+    "proposed_rule": "Accept a compatible joint mass and inclination product when its inference does not reuse the orbital derivative being corrected. Keep the timing fit intact and record the external product and its dependencies.",
+    "question": "When may a mass or inclination product from another paper supply a GR correction?"
+  },
+  "intact_fit": {
+    "checks": [
+      "fit role and model verified for the calculation method",
+      "derivative represents the required observable",
+      "precision supported by like-for-like uncertainties",
+      "source astrometry and required inputs established",
+      "scientifically consequential disagreement or incomparable uncertainties routed to individual review"
+    ],
+    "proposed_rule": "Select the highest-precision compatible intact fit separately for spin and orbital acceleration when the evidence supports a clear choice for that method. Preserve the exact fit and jointly fitted parameters for each estimate.",
+    "question": "When can PAD use an intact fit without individual fit selection?"
+  },
+  "missing_mass_gr": {
+    "checks": [
+      "mass type evidence recorded",
+      "denominator and near-zero convention approved",
+      "treatment of omitted GR correction in the uncertainty approved"
+    ],
+    "proposed_rule": "Use the documented type-dependent trial masses and 5% threshold. Use the magnitude of the GR-included acceleration as the denominator and send near-zero cases to individual review.",
+    "question": "How should PAD screen systems missing masses?"
+  },
+  "spider_orbit": {
+    "checks": [
+      "published limit or comparable fits or subspans support the bound",
+      "overlapping data, higher derivatives, eclipse and dispersion-measure effects assessed where applicable",
+      "bound is below the statistical acceleration uncertainty"
+    ],
+    "proposed_rule": "Use a spider orbital acceleration when the timing evidence bounds the intrinsic orbital-variability contribution below the statistical uncertainty of the acceleration. Preserve source-linked classification.",
+    "question": "When is a spider orbit suitable for an acceleration estimate?"
+  },
+  "spin_calibration": {
+    "checks": [
+      "published equations and calibration domain verified",
+      "legacy discrepancy and source inputs recorded where applicable",
+      "training sample uses pulsars with verified proper motion and distance sufficient to compute the Shklovskii term",
+      "propagate timing and astrometry jointly through the Shklovskii correction and field proxy",
+      "report coefficient uncertainty and predictive scatter as distinct components",
+      "publish joint slope and intercept uncertainty with the calibration version",
+      "validate updated calibration with binary-system holdouts and account for shared inputs in comparisons"
+    ],
+    "proposed_rule": "Use the published spin calibration equations within their verified domain, including when the published equations and a legacy catalog value disagree. Preserve benchmark discrepancies and their input provenance. Approve primary spin release values after the calibration uncertainty treatment is settled.",
+    "question": "When may the spin calibration supply a release estimate?"
+  }
+}

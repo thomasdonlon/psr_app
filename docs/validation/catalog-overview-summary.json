@@ -1,0 +1,44 @@
+{
+  "code_sha256": {
+    "catalog/release_browser.py": "9e1d9da880518cfd9a447233ebe731d71849ee90b44a9f6979129adaae97ca2e",
+    "catalog/web.py": "ac3fed3693bb2242c7834224c563f7d2e656be75c65ce37742c5ec20963d9d52",
+    "catalog/web_check.py": "983bf02d92058ced079ebfc7bbb855490a6ab81045869d0dcd74ffe7caa38da3",
+    "templates/catalog/about.html": "382c056c7dbddd24be5c5d216f86c25b9daa07d94b75603b145e10e001d91962",
+    "templates/catalog/base.html": "18984f2b795544a69d014b22b8d513253053cf23a3d2af89fcc3a075dea293cd",
+    "templates/catalog/dictionary.html": "6625bb0a45790ed06f3ddfaaf4f47625176f6a70a82ea5fbe87a7561f865a4e3",
+    "templates/catalog/index.html": "2ac0241df5c7349ea5d89bdb3a80a54dcd1278cc501ed9318ded31521b885c67",
+    "templates/catalog/release.html": "e835f710bb13478e522db24f7e7de4873c3b66d8d05f31dd5daf7dbac956fbd3",
+    "tests/test_catalog_web.py": "d29c9556b91bea03c94e846aba2136e7888700545e28cbb74f8bd4c9c5e3afd1",
+    "tests/test_release_structure.py": "dd7fb4018b31176bfd5a30170bdc9529564c8bb0f660f701efcbf6db2066a5b5"
+  },
+  "implemented": [
+    "Human-readable dataset overview and versioned metadata JSON",
+    "Inventory counts and source fingerprints with explicit reference-versus-compiled-release description",
+    "Readable release data dictionaries with unchanged original JSON downloads",
+    "Dictionary release/version and exact column-set validation before serving",
+    "Timing heading includes both journal and preprint source records"
+  ],
+  "real_dataset_overview_sha256": "95083fe853e79783611b7729d30cfd0f53cb04e39bd2224c233e1eee1fd97171",
+  "scope": "Compiled-data context and schema presentation only; no source collection, scientific calculations, adoption or deployment.",
+  "snapshot": "build/november-sources-snapshot-2026-11-30",
+  "snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "status": "public_dataset_context_and_dictionary_verified",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 67
+  },
+  "web_check": {
+    "counts": {
+      "catalog_pages": 13,
+      "comparison_pages": 1022,
+      "correlation_evidence_exports": 151,
+      "correlation_pages": 151,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "sha256": "4a8191858ccd086aba20df75c9448f50e349d7a2e02f080099c668608f341953",
+    "status": "passed"
+  }
+}

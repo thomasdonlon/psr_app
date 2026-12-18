@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "catalog_pages": 6,
+    "exact_embedded_model_downloads": 151,
+    "exact_par_downloads": 2545,
+    "solution_pages": 2677,
+    "timing_csvs": 981
+  },
+  "failures": [],
+  "flask_version": "3.1.3",
+  "generator_sha256": "a0576d1553de38c9f3c8411032678ad5fd147d365092fcc5ce286786d9943b02",
+  "python_version": "3.14.5",
+  "scope": "Local source rendering and exact downloads; not acceleration validation or scientific adoption.",
+  "status": "passed",
+  "supporting_inputs_sha256": {
+    "correlations.json": "726a97a76f8d86a82030f0e35ba540f91bb8c83a975ccad4bf27c60ad0795b4d",
+    "field-lineage.json": "08b86e5718aa261761b5ce6fc1ac293076edc68d02ac41e09d10649dfea000bb"
+  },
+  "timing_sha256": "aa79031f4956839f781457a2bb6bc7fb75ceee6767e6075f48332576636f050c"
+}

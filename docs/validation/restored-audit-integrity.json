@@ -1,0 +1,14 @@
+{
+  "coverage_scope": "available_registered_sources_only",
+  "files_sha256": {
+    "discovery-roster.json": "2260bf4ad919be63b621abd0a37bf69999fa5f6d33efd390e8740c51cb699e7f",
+    "fit-proposals.json": "9099975965c5c7980fd7a770a3f36127fc456147236f0b64c395b0be1f3b3c89",
+    "grouped-review.json": "50543f3f0e030cdc5d35b57904c5f3dc9f67b4d63232437d0853487d7ed47143",
+    "preflight.json": "5378f7b4d7428b5903d355f0ec298aed09f4a9c6fa6def04aefca38d90a01d52",
+    "primary-review.json": "0ab1cf7330e50af89d2cbe7e92b3602d72b82b4a5c4436c96db97f368c82eaaf",
+    "sample-review.json": "831f942029ff1315b07bc86089b8ec2b44e402896d4bd789cd036b7d3aa7a09f",
+    "timing.json": "f5d6f6bd20ba9bd5f1612fe08bc4b2d34d5fc19c0ee2724b7f1f28f65f51b537"
+  },
+  "source_audit_sha256": "991ad0eda3aa758b441f2c74bfd7ce29a7487d57609a18a7e6418faf0e0b146f",
+  "status": "source_audit_verified"
+}

@@ -1,0 +1,69 @@
+{
+  "csv_rows": 4,
+  "estimates_checked": [
+    {
+      "fit_number": 21,
+      "joint_status": "available",
+      "method": "binary",
+      "pulsar": "J0437-4715",
+      "status": "approved_reference_fit"
+    },
+    {
+      "fit_number": 3,
+      "joint_status": "available",
+      "method": "binary",
+      "pulsar": "J1231-1411",
+      "status": "approved_reference_fit"
+    },
+    {
+      "fit_number": 6,
+      "joint_status": "available",
+      "method": "binary",
+      "pulsar": "J1909-3744",
+      "status": "approved_reference_fit"
+    },
+    {
+      "fit_number": 16,
+      "joint_status": "diagnostic",
+      "method": "spin",
+      "pulsar": "J1909-3744",
+      "status": "central_value_candidate_pending_review"
+    },
+    {
+      "fit_number": 8,
+      "joint_status": "diagnostic",
+      "method": "binary",
+      "pulsar": "J2043+1711",
+      "status": "diagnostic_apparent_acceleration"
+    }
+  ],
+  "health": {
+    "acceleration_dataset": "compiled_release",
+    "acceleration_dataset_sha256": "5840dd754193fcf24645f7e0ac7f6c897d14ec19ad7488ad2b7677c0e71e79e0",
+    "active_acceleration_version": "0.1.0-rc.20",
+    "compiled_maps": 0,
+    "correlation_products": 151,
+    "indexed_pulsars": 1022,
+    "lineage_field_links": 18,
+    "mode": "compiled_catalog",
+    "retained_releases": 1,
+    "status": "ready",
+    "supporting_indexes_sha256": {
+      "correlations.json": "726a97a76f8d86a82030f0e35ba540f91bb8c83a975ccad4bf27c60ad0795b4d",
+      "discovery-roster.json": "6b1d67a2f34a94faf28c62a878edea0cb4f5cdd45c54de3311f950fcb87a2aa9",
+      "field-lineage.json": "08b86e5718aa261761b5ce6fc1ac293076edc68d02ac41e09d10649dfea000bb"
+    },
+    "timing_inventory_sha256": "8f7779c2d1f3334cf07ee510f881758a5237eeb441190a40a54a21543282a9f9",
+    "timing_records": 2783
+  },
+  "scope": "Existing approved rc.20 preview reproduced under recorded decisions. Not a primary scientific release or deployment.",
+  "source_files_sha256": {
+    "data-dictionary.json": "1fd220d9d84e5b36934ddbf6f8b51727b5563877501bdb16dc1b2daeae9e0bd4",
+    "dm-distances.csv": "36fa884b6bc6eab3a86088da7d48f3427c0b973463bcd6bed952788293183e8c",
+    "joint-draws.csv": "e84680a5223a0eaf1371ac4d20a243fcef6d8f2f1d46c658fd73e7cc4c7273b2",
+    "joint-uncertainty.json": "5ec9d00fca866c140b67b82afca1ef322860d9cef5fb6c53e6aeee850e81ac70",
+    "release.json": "a5668f122c8e92b5f951814c20b4c8c39dd5d1bf2bfef21d418e971f1facbdff",
+    "science.csv": "5840dd754193fcf24645f7e0ac7f6c897d14ec19ad7488ad2b7677c0e71e79e0"
+  },
+  "status": "passed"
+}

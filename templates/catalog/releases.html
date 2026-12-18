@@ -1,0 +1,9 @@
+{% extends 'catalog/base.html' %}
+{% block title %}Releases · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>Compiled releases</h1>
+<p>Retained releases preserve their own timing-snapshot fingerprints and review status. The active release is selected by the host configuration.</p></section>
+{% if releases %}<p><a href="{{ url_for('catalog_release_compare') }}">Compare compiled releases</a></p>{% endif %}
+{% if releases %}<ul>{% for version, entry in releases.items() %}<li><a href="{{ url_for('catalog_release_detail', version=version) }}">{{ version }}</a>{% if entry.active %} · Active{% endif %}</li>{% endfor %}</ul>
+{% else %}<p>No compiled acceleration releases are configured. The Accelerations view currently displays published reference values.</p>{% endif %}
+{% endblock %}

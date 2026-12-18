@@ -1,0 +1,41 @@
+{
+  "releases": [
+    {
+      "root": "data-1af36acecb2e609e064d3d7bf870c9920241f574",
+      "archive": "gbncc-published-timing.tar.gz",
+      "archive_sha256": "f629b06a41113ecf334a176038622b4987231a7d41d08430b8c99bedc9ec0243",
+      "patterns": [
+        "J0032+6946_fiore+23.par",
+        "J0141+6303_fiore+23.par",
+        "J0214+5222_fiore+23.par",
+        "J0415+6111_fiore+23.par",
+        "J0636+5128_fiore+23.par",
+        "J0957-0619_fiore+23.par",
+        "J1239+3239_fiore+23.par",
+        "J1327+3423_fiore+23.par",
+        "J1434+7257_fiore+23.par",
+        "J1505-2524_fiore+23.par",
+        "J1530-2114_fiore+23.par",
+        "J1816+4510_fiore+23.par",
+        "J1913+3732_fiore+23.par",
+        "J1929+6630_fiore+23.par",
+        "J1930+6205_fiore+23.par",
+        "J2104+2830_fiore+23.par",
+        "J2115+6702_fiore+23.par",
+        "J2145+2158_fiore+23.par",
+        "J2210+5712_fiore+23.par",
+        "J2326+6243_fiore+23.par",
+        "J2354-2250_fiore+23.par"
+      ],
+      "publication": "https://doi.org/10.3847/1538-4357/aceef7",
+      "artifact_url": "https://codeload.github.com/GBNCC/data/tar.gz/1af36acecb2e609e064d3d7bf870c9920241f574",
+      "version": "1af36acecb2e609e064d3d7bf870c9920241f574, Fiore et al. 2023 published timing models",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "source_evidence": {
+    "survey_page": "https://astro.phys.wvu.edu/GBNCC/",
+    "repository": "https://github.com/GBNCC/data/tree/1af36acecb2e609e064d3d7bf870c9920241f574",
+    "scope": "21 readable, uniquely identified original timing files labeled fiore+23.par."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "app_check_sha256": "9252492d4a2e0e49daaad700a8add72992eba8c5d9dd6d7cbe3c9f510628185d",
+  "code_sha256": {
+    "catalog/csv_support.py": "aed1833e14eec574647cecc9f4994b3bb56d782dafe710d414e38f8e69f38764",
+    "catalog/joint_uncertainty.py": "772cd2025e61dae449d66a16d1b57115a07f4c789e89452214ba1a2746e1952f",
+    "catalog/release_browser.py": "87933d0aa196a51f2c2d420d705fa2770369667285ebae805c4b8a168d045dfb",
+    "catalog/release_candidate.py": "863b5b4a9257b4fa5420659d6c36236db4af4d561baac1a4f853875df1e583b5",
+    "catalog/release_review.py": "bdd1db9906ff3fbc362d38863e348a2c6e0e2c2d13f64e17166a0ddd6daaf87d",
+    "catalog/web.py": "54f38114a5362ec17c18509b6607fe6302e41f27913e11dbdebc2c3e0ca71eb0",
+    "catalog/web_check.py": "75e731fe66d2ce57b841f6e16515bbef13d1f798e396fec100b5d3d6a2e8fe5c",
+    "tests/test_catalog_web.py": "305fd7004f77fffdfeb7a447e722bb30c42f4b2d2cb0e4b2c796fb719dcb7b5f",
+    "tests/test_release_structure.py": "11153f6d2e8a054acc150622833831e2f6f64bf159e6998e8d56bd600540d76d"
+  },
+  "files_sha256": {
+    "data-dictionary.json": "1fd220d9d84e5b36934ddbf6f8b51727b5563877501bdb16dc1b2daeae9e0bd4",
+    "dm-distances.csv": "36fa884b6bc6eab3a86088da7d48f3427c0b973463bcd6bed952788293183e8c",
+    "joint-draws.csv": "e84680a5223a0eaf1371ac4d20a243fcef6d8f2f1d46c658fd73e7cc4c7273b2",
+    "joint-uncertainty.json": "5ec9d00fca866c140b67b82afca1ef322860d9cef5fb6c53e6aeee850e81ac70",
+    "release.json": "a5668f122c8e92b5f951814c20b4c8c39dd5d1bf2bfef21d418e971f1facbdff",
+    "science.csv": "5840dd754193fcf24645f7e0ac7f6c897d14ec19ad7488ad2b7677c0e71e79e0"
+  },
+  "full_web_check": {
+    "counts": {
+      "acceleration_provenance_exports": 5,
+      "catalog_pages": 13,
+      "comparison_pages": 1022,
+      "correlation_evidence_exports": 151,
+      "correlation_pages": 151,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "release_downloads": 6,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "sha256": "446af923da1317ba45c69ed1e1663ded81d421990b60148710cb39782dac8b29",
+    "status": "passed"
+  },
+  "joint_draws": 50000,
+  "largest_csv_field_characters": 143046,
+  "method_estimates": [
+    {
+      "fit_number": 21,
+      "joint_status": "available",
+      "method": "binary",
+      "pulsar": "J0437-4715",
+      "status": "approved_reference_fit"
+    },
+    {
+      "fit_number": 3,
+      "joint_status": "available",
+      "method": "binary",
+      "pulsar": "J1231-1411",
+      "status": "approved_reference_fit"
+    },
+    {
+      "fit_number": 6,
+      "joint_status": "available",
+      "method": "binary",
+      "pulsar": "J1909-3744",
+      "status": "approved_reference_fit"
+    },
+    {
+      "fit_number": 16,
+      "joint_status": "diagnostic",
+      "method": "spin",
+      "pulsar": "J1909-3744",
+      "status": "central_value_candidate_pending_review"
+    },
+    {
+      "fit_number": 8,
+      "joint_status": "diagnostic",
+      "method": "binary",
+      "pulsar": "J2043+1711",
+      "status": "diagnostic_apparent_acceleration"
+    }
+  ],
+  "primary_review_sha256": "5dd22727258e0a161c9286532eafdbcc7a68462a3e87fe9439e8d4533ac21afb",
+  "provenance_review_sha256": "4a804853281cc22e137f094a0c03d31b4188d7e063fd9b08124aef933c21fccf",
+  "pulsars": 4,
+  "recorded_fit_decisions_sha256": "9e43ce4d4e33a6e700d9d786e8a9dc10bf01986ace4250fb4d9b53b8f7f7ce4b",
+  "reference_csv_sha256": "35a03b5db490fc90ec0360d06b6bc8046e4df4eb8b436dabc0001a1a5ca59e02",
+  "release_directory": "build/releases/0.1.0-rc.20",
+  "release_status": "release_candidate",
+  "remaining": [
+    "Compatible compiled scientific map bundle",
+    "Future public host configuration and explicit deployment",
+    "Existing scientific gates before any primary release remain unchanged"
+  ],
+  "scope": "Reproduction of the already defined preview using existing fit decisions, published calibration, fixed seed/draw count and uncertainty rules. CSV parsing fix only; no new fit choice, scientific assumption, primary release or public deployment.",
+  "status": "existing_rc20_preview_reproduced_and_app_verified",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 68
+  },
+  "timing_snapshot": "build/november-sources-snapshot-2026-11-30",
+  "version": "0.1.0-rc.20"
+}

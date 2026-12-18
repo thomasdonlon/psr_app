@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "https://zenodo.org/records/8104459/files/NANOGrav15yr_PulsarTiming_v1.0.1.tar.gz": {
+      "artifact_path": "nanograv-15yr-v1.0.1.tar.gz",
+      "attempted_utc": "2026-11-30T21:31:53+00:00",
+      "expected_sha256": "15c029824cea837ae1da19fb5b553274cf9e745e90a9af166b2f44c22cd5f77a",
+      "filename": "nanograv-15yr-v1.0.1.tar.gz",
+      "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+      "publications": [
+        "https://doi.org/10.3847/2041-8213/acda9a"
+      ],
+      "resolved_url": "https://zenodo.org/records/8104459/files/NANOGrav15yr_PulsarTiming_v1.0.1.tar.gz",
+      "sha256": "15c029824cea837ae1da19fb5b553274cf9e745e90a9af166b2f44c22cd5f77a",
+      "status": "available",
+      "url": "https://zenodo.org/records/8104459/files/NANOGrav15yr_PulsarTiming_v1.0.1.tar.gz"
+    }
+  },
+  "manifest_sha256": "6ace4631a4a793872c85e49c0c3e7c8b3532777e88687d1e5cac9ac790400c25"
+}

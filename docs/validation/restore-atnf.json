@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz": {
+      "artifact_path": "psr-atnf.tar.gz",
+      "attempted_utc": "2026-11-30T21:22:54+00:00",
+      "expected_sha256": "55daa29f71f344c8de4064969b5812d6cb3a9b851efae0bef004ac9d5f6740c0",
+      "filename": "psr-atnf.tar.gz",
+      "publication": "https://data.csiro.au/collection/csiro%3A62107",
+      "publications": [
+        "https://data.csiro.au/collection/csiro%3A62107"
+      ],
+      "resolved_url": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz",
+      "sha256": "55daa29f71f344c8de4064969b5812d6cb3a9b851efae0bef004ac9d5f6740c0",
+      "status": "available",
+      "url": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz"
+    }
+  },
+  "manifest_sha256": "895e3d6a3e0c42088da75e1fe1352c3a86a5afe2cd1227efa564228cfb63fa2a"
+}

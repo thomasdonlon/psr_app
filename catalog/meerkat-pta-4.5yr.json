@@ -1,0 +1,14 @@
+{
+  "releases": [
+    {
+      "root": "partim",
+      "patterns": ["*.par"],
+      "archive": "mpta-4.5yr-partim.tar.gz",
+      "archive_sha256": "172eb9472f4788f22bfe3b24faad2dc0169fca680b80340e4c829201fdafc393",
+      "publication": "https://doi.org/10.1093/mnras/stae2572",
+      "artifact_url": "https://docs.datacentral.org.au/documents/52/partim.tar.gz",
+      "version": "MeerKAT PTA 4.5-year data release",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

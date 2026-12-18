@@ -1,0 +1,44 @@
+{
+  "tables": [
+    {
+      "pulsar": "J1231-1411",
+      "publication": "https://doi.org/10.3847/1538-4357/ae3d95",
+      "artifact_url": "https://arxiv.org/pdf/2511.10529v2#page=6",
+      "table": "Table 1",
+      "columns": [{"label": "GBT and Nançay radio linear regression"}],
+      "context": {
+        "mass_review": "Table 1 footnote recommends the Section 4.3 mass and inclination results. Those estimates use separate inference runs with documented priors.",
+        "noise": "See Table 2 for backend noise parameters and JUMPs. The paper provides posterior products for selected parameters separately."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "55015–60408"],
+        ["DATA_SPAN_YR", "yr", "14.77"],
+        ["PX", "mas", "1.7(3)"],
+        ["RAJ", "hours (J2000)", "12.519801168(4)"],
+        ["DECJ", "deg (J2000)", "-14.1954434(1)"],
+        ["PMRA", "mas/yr", "-61.63(4)"],
+        ["PMDEC", "mas/yr", "6.90(9)"],
+        ["F0", "Hz", "271.453019265084(2)"],
+        ["F1", "Hz/s", "-1.66710(3)e-15"],
+        ["DM", "pc cm^-3", "8.0845(4)"],
+        ["DM1", "pc cm^-3/yr", "0.0005(1)"],
+        ["DM2", "pc cm^-3/yr^2", "-0.00011(5)"],
+        ["PB", "day", "1.8601438836(1)"],
+        ["PBDOT", "s/s", "7.6(5)e-13"],
+        ["A1", "light-second", "2.0426225(8)"],
+        ["M2", "solar mass", {"reported": "0.20(6)", "role": "linear-regression fit; see Table 1 footnote"}],
+        ["SINI", null, {"reported": "0.989(9)", "role": "linear-regression fit; see Table 1 footnote"}],
+        ["TASC", "MJD", "55015.15346563(9)"],
+        ["EPS1", null, "-2.8(3)e-6"],
+        ["EPS2", null, "9(2)e-7"],
+        ["PEPOCH", "MJD", "57494.619010"],
+        ["POSEPOCH", "MJD", "57494.619010"],
+        ["DMEPOCH", "MJD", "57494.619010"],
+        ["ECC", null, {"reported": "0.000003", "role": "derived"}],
+        ["OM", "deg", {"reported": "287.358425", "role": "derived"}],
+        ["EPHEM", null, "DE440"],
+        ["UNITS", null, "TDB"]
+      ]
+    }
+  ]
+}

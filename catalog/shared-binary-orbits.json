@@ -1,0 +1,21 @@
+{
+  "systems": [
+    {
+      "system": "J0737-3039A/B",
+      "members": ["J0737-3039A", "J0737-3039B"],
+      "orbital_timing_pulsar": "J0737-3039A",
+      "sources": [
+        {
+          "publication": "https://doi.org/10.1126/science.1132305",
+          "locator": "Table 1 and notes",
+          "evidence": "The orbital period is derived from A and assumed for timing B. The orbital period derivative is reported under A."
+        },
+        {
+          "publication": "https://doi.org/10.1103/PhysRevX.11.041050",
+          "locator": "Table IV",
+          "evidence": "The orbital period and orbital period derivative are reported for the double pulsar system."
+        }
+      ]
+    }
+  ]
+}

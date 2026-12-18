@@ -1,0 +1,41 @@
+{
+  "pulsar": "J2043+1711",
+  "base": {
+    "id": "nanograv-15yr-v2.1.0-narrowband",
+    "publication": "https://doi.org/10.3847/2041-8213/acda9a",
+    "member": "NANOGrav15yr_PulsarTiming_v2.1.0/narrowband/par/J2043+1711_PINT_20220302.nb.par",
+    "sha256": "f329edd250609eb7c7655e63709b5570d8c73a266e718adb19d0aeda66738c38"
+  },
+  "benchmark": {
+    "publication": "https://doi.org/10.3847/1538-4357/adbf90",
+    "locator": "Table 1, PSR J2043+1711, and Section 2",
+    "fields": {
+      "pb_days": {"value": "1.482290786388", "reported": "1.482290786388(6)"},
+      "pbdot": {"value": "1.02e-13", "reported": "1.02(12)e-13"},
+      "pmra_mas_yr": {"value": "-5.703", "reported": "-5.703(11)"},
+      "pmdec_mas_yr": {"value": "-10.841", "reported": "-10.841(17)"},
+      "parallax_distance_kpc": {"value": "1.56", "reported": "1.56(10)"},
+      "eccentricity": {"value": "5.01e-6", "reported": "5.01(8)e-6"},
+      "pulsar_mass_solar": {"value": "1.62", "reported": "1.62(10)"},
+      "companion_mass_solar": {"value": "0.190", "reported": "0.190(7)"}
+    },
+    "printed_derivative_central_values": {
+      "observed": "1.02e-13",
+      "shklovskii": "7.3e-14",
+      "gr": "-2.86e-15"
+    },
+    "discrepancy_review": {
+      "priority": "low",
+      "status": "recorded",
+      "note": "The central-value difference is small relative to the reported uncertainty. It does not block an independently traceable PAD estimate."
+    },
+    "reported_comparison": {
+      "parallax_mas": "0.64(4)",
+      "shklovskii_pbdot_s_s": "7.3(5)e-14",
+      "gr_pbdot_s_s": "-2.86(16)e-15",
+      "line_of_sight_central_value_mm_s_yr": 2.2,
+      "line_of_sight_mm_s_yr": "2.2(8)"
+    }
+  },
+  "candidates": []
+}

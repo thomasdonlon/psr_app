@@ -1,0 +1,564 @@
+{
+  "tables": [
+    {
+      "pulsar": "J1342+2822A",
+      "publication": "https://doi.org/10.3847/1538-4357/ad5a82",
+      "artifact_url": "https://arxiv.org/html/2406.18169#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "M3A phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "M3",
+        "clock_correction": "The study did not apply a clock correction file."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "13:42:13.79168(8)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "28:23:01.966(1)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "392.96772541864(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "1.5704(8)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "59194.14"
+        ],
+        [
+          "START",
+          "MJD",
+          "58830.98"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59767.57"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "26.4278(8)"
+        ],
+        [
+          "NTOA",
+          null,
+          "388"
+        ],
+        [
+          "TRES",
+          "us",
+          "20.33"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "A1",
+          "light-second",
+          "0.0256212(7)"
+        ],
+        [
+          "EPS1",
+          null,
+          "3(5)e-5"
+        ],
+        [
+          "EPS2",
+          null,
+          "-6(5)e-5"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "58831.220370(2)"
+        ],
+        [
+          "PB",
+          "day",
+          "0.1358561044(3)"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          "0.6204"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1342+2822B",
+      "publication": "https://doi.org/10.3847/1538-4357/ad5a82",
+      "artifact_url": "https://arxiv.org/html/2406.18169#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "M3B phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "M3",
+        "clock_correction": "The study did not apply a clock correction file."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "13:42:11.08686(2)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "28:22:40.0844(2)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "418.5114725920(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-3.2743(3)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "52770.00"
+        ],
+        [
+          "START",
+          "MJD",
+          "58830.98"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59767.58"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "26.1510(4)"
+        ],
+        [
+          "NTOA",
+          null,
+          "585"
+        ],
+        [
+          "TRES",
+          "us",
+          "7.11"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "A1",
+          "light-second",
+          "1.8756549(3)"
+        ],
+        [
+          "EPS1",
+          null,
+          "4.0(3)e-6"
+        ],
+        [
+          "EPS2",
+          null,
+          "6(4)e-7"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "52485.967961(2)"
+        ],
+        [
+          "PB",
+          "day",
+          "1.4173522991(3)"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          "0.1214"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1342+2822D",
+      "publication": "https://doi.org/10.3847/1538-4357/ad5a82",
+      "artifact_url": "https://arxiv.org/html/2406.18169#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "M3D phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "M3",
+        "clock_correction": "The study did not apply a clock correction file."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "13:42:11.35220(9)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "28:22:30.160(1)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "183.7230520500(1)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-9.47(2)e-16"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "52770.00"
+        ],
+        [
+          "START",
+          "MJD",
+          "59149.08"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59767.52"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "26.3677(3)"
+        ],
+        [
+          "NTOA",
+          null,
+          "239"
+        ],
+        [
+          "TRES",
+          "us",
+          "12.05"
+        ],
+        [
+          "BINARY",
+          null,
+          "BT"
+        ],
+        [
+          "A1",
+          "light-second",
+          "38.521421(2)"
+        ],
+        [
+          "ECC",
+          null,
+          "7.47556(1)e-2"
+        ],
+        [
+          "OM",
+          "deg",
+          "206.18223(2)"
+        ],
+        [
+          "T0",
+          "MJD",
+          "52655.44931(5)"
+        ],
+        [
+          "PB",
+          "day",
+          "128.7454866(5)"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          "0.1464"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1342+2822E",
+      "publication": "https://doi.org/10.3847/1538-4357/ad5a82",
+      "artifact_url": "https://arxiv.org/html/2406.18169#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "M3E phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "M3",
+        "clock_correction": "The study did not apply a clock correction file."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "13:42:12.3908(4)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "28:23:16.131(6)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "182.7196423300(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "3.5(7)e-17"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "59203.93"
+        ],
+        [
+          "START",
+          "MJD",
+          "58831.00"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59767.57"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "26.521(7)"
+        ],
+        [
+          "NTOA",
+          null,
+          "71"
+        ],
+        [
+          "TRES",
+          "us",
+          "36.27"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "A1",
+          "light-second",
+          "5.33923(1)"
+        ],
+        [
+          "EPS1",
+          null,
+          "3.04(5)e-4"
+        ],
+        [
+          "EPS2",
+          null,
+          "-5.5(4)e-5"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "59195.297476(4)"
+        ],
+        [
+          "PB",
+          "day",
+          "7.0968527(1)"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          "0.6545"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ]
+      ]
+    },
+    {
+      "pulsar": "J1342+2822F",
+      "publication": "https://doi.org/10.3847/1538-4357/ad5a82",
+      "artifact_url": "https://arxiv.org/html/2406.18169#S2.T1",
+      "table": "Table 1",
+      "columns": [
+        {
+          "label": "M3F phase-connected timing"
+        }
+      ],
+      "context": {
+        "cluster": "M3",
+        "clock_correction": "The study did not apply a clock correction file."
+      },
+      "rows": [
+        [
+          "RAJ",
+          "h:m:s (J2000)",
+          "13:42:12.37908(6)"
+        ],
+        [
+          "DECJ",
+          "d:m:s (J2000)",
+          "28:22:37.270(1)"
+        ],
+        [
+          "F0",
+          "Hz",
+          "227.07633075643(2)"
+        ],
+        [
+          "F1",
+          "Hz/s",
+          "-1.610(1)e-15"
+        ],
+        [
+          "PEPOCH",
+          "MJD",
+          "59291.67"
+        ],
+        [
+          "START",
+          "MJD",
+          "58830.99"
+        ],
+        [
+          "FINISH",
+          "MJD",
+          "59767.58"
+        ],
+        [
+          "DM",
+          "pc cm^-3",
+          "26.436(2)"
+        ],
+        [
+          "NTOA",
+          null,
+          "254"
+        ],
+        [
+          "TRES",
+          "us",
+          "19.66"
+        ],
+        [
+          "BINARY",
+          null,
+          "ELL1"
+        ],
+        [
+          "A1",
+          "light-second",
+          "2.225893(4)"
+        ],
+        [
+          "EPS1",
+          null,
+          "3(4)e-6"
+        ],
+        [
+          "EPS2",
+          null,
+          "4(5)e-6"
+        ],
+        [
+          "TASC",
+          "MJD",
+          "59231.715533(1)"
+        ],
+        [
+          "PB",
+          "day",
+          "2.991987692(4)"
+        ],
+        [
+          "CLUSTER_OFFSET",
+          "arcmin",
+          "0.1677"
+        ],
+        [
+          "EPHEM",
+          null,
+          "DE438"
+        ],
+        [
+          "UNITS",
+          null,
+          "TDB"
+        ]
+      ]
+    }
+  ]
+}

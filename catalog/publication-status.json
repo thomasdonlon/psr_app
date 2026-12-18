@@ -1,0 +1,30 @@
+{
+  "https://arxiv.org/abs/2512.20455": {
+    "checked": "2026-11-24",
+    "evidence_url": "https://inpta.iitr.ac.in/publications.html",
+    "journal_url": "https://doi.org/10.1016/j.jheap.2026.100594",
+    "status": "published"
+  },
+  "https://arxiv.org/abs/2611.06640v2": {
+    "checked": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2611.06640v2",
+    "status": "preprint"
+  },
+  "https://arxiv.org/abs/2611.07363v3": {
+    "checked": "2026-11-24",
+    "evidence_url": "https://doi.org/10.1051/0004-6361/202662612",
+    "journal_url": "https://doi.org/10.1051/0004-6361/202662612",
+    "status": "accepted_in_press"
+  },
+  "https://arxiv.org/abs/2611.07668v1": {
+    "checked": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2611.07668v1",
+    "note": "Versioned arXiv source used for transcription; metadata lists journal DOI 10.1093/mnras/stag2123, but the journal timing values were not verified.",
+    "status": "preprint"
+  },
+  "https://arxiv.org/abs/2611.29523v1": {
+    "checked": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2611.29523v1",
+    "status": "preprint"
+  }
+}

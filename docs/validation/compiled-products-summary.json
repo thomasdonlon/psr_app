@@ -1,0 +1,54 @@
+{
+  "code_sha256": {
+    "catalog/display.py": "9d56616efaaffb3a698c6e0791ea0c4cf5af35430b9050f0804c6c7d52e6820b",
+    "catalog/map_products.py": "c1c02e57c6880a3b0170d0e79b2fa700dba009bbdd7448ce1ad9306f6bb60f97",
+    "catalog/web.py": "e01192f1b152c74a982608ffda905b8aabf8ce8f3eff881e4ea676c8e5a11a7c",
+    "catalog/web_check.py": "dbdfb801928d44373eaaee600942e6ed3302287549c4eaa7628497b8740e5ba4",
+    "config.py": "1867a6632a11c9e6c081b8cfef127955b2bbfa271adfc912e261fabb80fda1df",
+    "static/css/catalog.css": "1dac24f62c6b80560a045eb21295e0384f4e1ff6fb163b8c5766d22e9f05f62b",
+    "templates/catalog/acceleration_details.html": "050a5968f2bcd0f625c96b3e6310b6d7323bfc1bdca8a5f044aa7981a9b9631f",
+    "templates/catalog/base.html": "42e4ca11aca35fd46d8230f40eb0d2d4ccb5f4aae895ab86ca79dffde1836be2",
+    "templates/catalog/map.html": "4d13351dd06eb6e9cf11fb1a7153bc0e1071a3fe1ad4373ea9c2ac657a90cc42",
+    "templates/catalog/maps.html": "735aac43cbc7c48cc554c789f9cd3decb24d3167502af06ccde7784c3bc215aa",
+    "tests/test_catalog_web.py": "b7c6c23721a4547720e0108534148e35514adcd47b3590e819caed9acb041a18"
+  },
+  "current_configured_products": {
+    "compiled_acceleration_release": null,
+    "maps": 0
+  },
+  "implemented": [
+    "Read-only compiled map gallery, exact original downloads and provenance JSON",
+    "PNG/JPEG/PDF signatures, file hashes, safe paths and timing/acceleration input binding checks",
+    "Stored joint-uncertainty quantile tables with their recorded model, labels and status",
+    "Intervals attached only to complete exact matching fit identities; no resampling or statistical conversion",
+    "Readiness includes acceleration dataset fingerprint and configured plot count"
+  ],
+  "limitations": [
+    "Actual plot and interval displays are validated with fixtures because no compatible compiled bundle is present.",
+    "The two legacy galaxy background images are not promoted to scientific field maps.",
+    "No new map, uncertainty sample, acceleration or scientific fit was generated; no public deployment occurred."
+  ],
+  "readiness_sha256": "661c44354421240d96e9a244378413374e096840e3aa7228bc4472c8724d1efb",
+  "scope": "Existing-product display and integrity only; candidate collection remains deferred.",
+  "status": "compiled_plot_and_interval_display_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 55
+  },
+  "timing_snapshot": "build/november-sources-snapshot-2026-11-30",
+  "timing_snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "web_check": {
+    "counts": {
+      "catalog_pages": 9,
+      "comparison_pages": 1022,
+      "correlation_evidence_exports": 151,
+      "correlation_pages": 151,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "sha256": "9be0e14ba8cb5d52e899df787dd0047a5d193b939bfe67148e8d77b2d12efb17",
+    "status": "passed"
+  }
+}

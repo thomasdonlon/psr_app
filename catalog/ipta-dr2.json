@@ -1,0 +1,24 @@
+{
+  "releases": [
+    {
+      "root": "VersionA",
+      "patterns": ["*/*.IPTADR2.par", "*/*.IPTADR2.TDB.par"],
+      "archive": "ipta-dr2-A.tar.gz",
+      "archive_sha256": "290e569baf4fa1fe9692cf5f9b42a3912d25d64f5403da63e5860f4a6bc2f2de",
+      "publication": "https://doi.org/10.1093/mnras/stz2857",
+      "artifact_url": "https://ipta4gw.org/files/data/ipta_dr2_A.tar.gz",
+      "version": "Combination A",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": "VersionB",
+      "patterns": ["*/*.IPTADR2.par", "*/*.IPTADR2.TDB.par"],
+      "archive": "ipta-dr2-B.tar.gz",
+      "archive_sha256": "d36f96a5a90253aa5e4dbc4cd17bf0f76c22306031732822db5332c91ab1ddd3",
+      "publication": "https://doi.org/10.1093/mnras/stz2857",
+      "artifact_url": "https://ipta4gw.org/files/data/ipta_dr2_B.tar.gz",
+      "version": "Combination B",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

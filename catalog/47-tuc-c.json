@@ -1,0 +1,25 @@
+{
+  "aliases": {
+    "J0024-7204C": ["B0021-72C", "J0023-7204C", "0023-7204C"]
+  },
+  "releases": [
+    {
+      "root": ".",
+      "patterns": ["C_51600.par"],
+      "files_sha256": {"C_51600.par": "9626422ab591a6fcb6a3b0bfc869c31e499c1a9a2078f36b7cf5a2ff74f61727"},
+      "publication": "https://doi.org/10.1046/j.1365-8711.2003.06392.x",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/C_51600.par",
+      "version": "Freire et al. 2003 author-hosted parameter file",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "root": ".",
+      "patterns": ["47TucC_final3.par"],
+      "files_sha256": {"47TucC_final3.par": "bc82c1d6744444701dd8b8c3774606b76e0c35e7828f0654d4168a9b3756a12a"},
+      "publication": "https://doi.org/10.1093/mnras/stx1533",
+      "artifact_url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/47Tuc/47TucC_final3.par",
+      "version": "Freire et al. 2017 author-hosted parameter file",
+      "retrieved": "2026-11-21"
+    }
+  ]
+}

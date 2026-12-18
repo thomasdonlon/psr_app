@@ -1,0 +1,24 @@
+{
+  "known_unretrieved": [],
+  "resolved_sources": [
+    {
+      "publication": "https://doi.org/10.1093/mnras/stag406",
+      "artifact_url": "https://academic.oup.com/mnras/article/547/4/stag406/8501212#supplementary-data",
+      "pulsars": [
+        "J0657-4657",
+        "J1259-8148",
+        "J1346-2610",
+        "J1356+0230",
+        "J1712-1920",
+        "J1823+1208",
+        "J1831-6503",
+        "J2029-4239"
+      ],
+      "artifact": "Original TRAPUM UHF timing parameter files",
+      "reason": "Original files listed by the journal. Publisher access failed during the collection pass.",
+      "resolved": "2026-11-30",
+      "evidence_manifest": "catalog/trapum-uhf-supplement.json",
+      "verification_report": "docs/validation/complete-source-preflight.json"
+    }
+  ]
+}

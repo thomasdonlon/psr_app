@@ -1,0 +1,52 @@
+{
+  "code_sha256": {
+    "app.py": "cce05c301c955dfc7fd5fd40921a2744897bc290ae68be14bf1ab0f329ffa0a6",
+    "catalog/display.py": "f34dcaa57b8d566825c994c0b582a0c7066eaad4c998128c500dd5c45b0a28a4",
+    "catalog/release_browser.py": "4cafeca4487c9ea4fcbd6fbebc31fba8283c8a84a85e99eed71ed428b6fce865",
+    "catalog/web.py": "7dccfcf3b7d5da4a787e18104990cfd99443dff820471957b1db6d7bd8ca2873",
+    "catalog/web_check.py": "2b8949178876780eadd91b122896795f5b835876ddd845e3932d59d5b3e53360",
+    "catalog_wsgi.py": "151f72736095703292da596301f217dd7d7c54b96321cb3d3ef188a985e15b3e",
+    "templates/catalog/acceleration_details.html": "9ce9983612e479a791a80adc940f292b0186b8a46c6caaa375ececf4cd5332f8",
+    "templates/catalog/correlation.html": "15bdd651151bd9b26e28d3d4097a652f486ae087f81b672b730a50596865687a",
+    "templates/catalog/pulsar.html": "a4413636af96c7c5bf5f00f8fe06de369a1f9f84fa61ed6d95c99b631c26b2b4",
+    "tests/test_catalog_web.py": "5259eaaf5a1dbdf5afe4664823e7c4b89411e057c13c16cd517ed6aa3cf38b21"
+  },
+  "host_entrypoint": "catalog_wsgi:application",
+  "host_readiness_sha256": "d5eea26a21112b514a44d0bad4e9596ba76a197e01bfbd18efab5cb8d6d2ee55",
+  "implemented": [
+    "Compiled correlation-detail pages and exact index-record JSON exports",
+    "Embedded timing-model fields, archived scales/units, selected coefficients and stored model comparisons",
+    "Recorded acceleration position coordinates/frame/epoch/timescale without conversion",
+    "Links to timing fits only for unique complete exact provenance identities",
+    "Historical release distance/joint companions with checksum and release binding verification",
+    "Read-only WSGI entry point requiring a timing inventory and metadata-only readiness endpoint"
+  ],
+  "limitations": [
+    "No compatible compiled Galactic field-map product is available; the legacy live mapper remains separate.",
+    "No compiled acceleration release is configured; recorded-position and archive-companion displays are checked with fixtures.",
+    "Correlation evidence reproduces the existing compiled index, not the full HDF5 matrix or a newly calculated covariance.",
+    "No public server was started or deployment published."
+  ],
+  "scope": "Compiled-data presentation and read-only hosting preparation only. No candidate collection, scientific choices, acceleration calculations or uncertainty changes.",
+  "status": "compiled_evidence_and_host_entrypoint_verified",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s tests -q",
+    "passed": 51
+  },
+  "timing_snapshot": "build/november-sources-snapshot-2026-11-30",
+  "timing_snapshot_manifest_sha256": "5e52261d1233e30ec7c4bef9cf2f18731bb93a01a4a9d3faee7b9680a701e4d9",
+  "web_check": {
+    "counts": {
+      "catalog_pages": 8,
+      "comparison_pages": 1022,
+      "correlation_evidence_exports": 151,
+      "correlation_pages": 151,
+      "exact_embedded_model_downloads": 151,
+      "exact_par_downloads": 2648,
+      "solution_pages": 2783,
+      "timing_csvs": 1022
+    },
+    "sha256": "e68db7b7c3538157033b44ca651165c6fd06dde0d4fb886383b772e933200d7c",
+    "status": "passed"
+  }
+}

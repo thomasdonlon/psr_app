@@ -1,0 +1,16 @@
+{
+  "artifacts": {
+    "https://codeload.github.com/inpta/InPTA.DR1/tar.gz/2c400d51428abd59d6cf842cd8fe7c840e819d0d": {
+      "artifact_path": "inpta-dr1.tar.gz",
+      "attempted_utc": "2026-11-30T21:20:51+00:00",
+      "expected_sha256": "089dc5b1c563de5b96b35be93cc1dbe2e8b2e28b652d08ef16db34550674ad92",
+      "filename": "inpta-dr1.tar.gz",
+      "publication": "https://doi.org/10.1017/pasa.2022.46",
+      "resolved_url": "https://codeload.github.com/inpta/InPTA.DR1/tar.gz/2c400d51428abd59d6cf842cd8fe7c840e819d0d",
+      "sha256": "089dc5b1c563de5b96b35be93cc1dbe2e8b2e28b652d08ef16db34550674ad92",
+      "status": "available",
+      "url": "https://codeload.github.com/inpta/InPTA.DR1/tar.gz/2c400d51428abd59d6cf842cd8fe7c840e819d0d"
+    }
+  },
+  "manifest_sha256": "89a5bce40493f4b53406fd1c738ae76a96010435552750bf24dc0238f5e813ce"
+}

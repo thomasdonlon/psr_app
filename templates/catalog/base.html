@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Pulsar Acceleration Database (PAD){% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/catalog.css') }}">
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="{{ url_for('catalog_index') }}" class="brand">Pulsar Acceleration Database</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="{{ url_for('catalog_index') }}" class="nav-link"{% if request.endpoint in ('catalog_index', 'catalog_pulsar') %} aria-current="page"{% endif %}>Timing</a>
+        {% if has_discovery_coverage %}<a href="{{ url_for('catalog_coverage') }}" class="nav-link"{% if request.endpoint == 'catalog_coverage' %} aria-current="page"{% endif %}>Coverage</a>{% endif %}
+        <a href="{{ url_for('catalog_accelerations') }}" class="nav-link"{% if request.endpoint == 'catalog_accelerations' %} aria-current="page"{% endif %}>Accelerations</a>
+        <a href="{{ url_for('catalog_releases') }}" class="nav-link"{% if request.endpoint in ('catalog_releases', 'catalog_release_detail') %} aria-current="page"{% endif %}>Releases</a>
+        <a href="{{ url_for('catalog_maps') }}" class="nav-link"{% if request.endpoint in ('catalog_maps','catalog_map_detail') %} aria-current="page"{% endif %}>Maps</a>
+        <a href="{{ url_for('catalog_about') }}" class="nav-link"{% if request.endpoint == 'catalog_about' %} aria-current="page"{% endif %}>About the data</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">{% block content %}{% endblock %}</main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{% extends 'catalog/base.html' %}
+{% block title %}Compiled maps · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>Compiled maps</h1>
+<p>Existing plot products retain their source provenance and declared inputs. The app displays these products without fitting or recalculating a field.</p></section>
+{% if products %}<ul>{% for identifier, product in products.items() %}<li><a href="{{ url_for('catalog_map_detail', identifier=identifier) }}">{{ product.record.title }}</a><p>{{ product.record.caption }}</p></li>{% endfor %}</ul>
+{% else %}<p>No compatible compiled map products are configured. Timing and acceleration records remain available through the catalog.</p>{% endif %}
+<details><summary>Configured input fingerprints</summary><dl><dt>Timing inventory SHA-256</dt><dd><code>{{ snapshot_id }}</code></dd><dt>Acceleration dataset SHA-256</dt><dd><code>{{ acceleration_sha256 }}</code></dd></dl></details>
+{% endblock %}

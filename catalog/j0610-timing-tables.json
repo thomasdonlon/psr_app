@@ -1,0 +1,43 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0610-2100",
+      "publication": "https://doi.org/10.1051/0004-6361/202142741",
+      "artifact_url": "https://pure.mpg.de/pubman/item/item_3375640_3/component/file_3383201/aa42741-21.pdf#page=4",
+      "table": "Table 2",
+      "columns": [{"label": "16-year radio timing fit"}],
+      "context": {
+        "uncertainty": "Nominal TEMPO2 1-sigma errors scaled by the square root of the reduced chi-squared.",
+        "stability": "Sections 3.2 and 4.1 report subspan checks and a marginal orbital derivative."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "52772.1–58626.6"],
+        ["DATA_SPAN_YR", "yr", "16.03"],
+        ["PEPOCH", "MJD", "55699"],
+        ["NTOA", null, "1391"],
+        ["RMS", "microsecond", "3.6"],
+        ["WEIGHTED_FIT", null, "Y"],
+        ["REDUCED_CHI2", null, "1.6"],
+        ["CLOCK", null, "TT(BIPM2011)"],
+        ["EPHEM", null, "DE436"],
+        ["BINARY", null, "ELL1"],
+        ["RAJ", "h:m:s (J2000)", "06:10:13.596735(7)"],
+        ["DECJ", "d:m:s (J2000)", "-21:00:27.89913(11)"],
+        ["F0", "Hz", "258.978475098116(6)"],
+        ["F1", "Hz/s", "-8.26744(7)e-16"],
+        ["DM", "pc cm^-3", "60.6722(11)"],
+        ["DM1", "pc cm^-3/yr", "-0.0026(4)"],
+        ["PMRA", "mas/yr", "9.11(3)"],
+        ["PMDEC", "mas/yr", "16.45(3)"],
+        ["PB", "day", "0.28601600633(3)"],
+        ["PBDOT", "s/s", "-7(3)e-14"],
+        ["A1", "light-second", "0.07348914(14)"],
+        ["TASC", "MJD", "55699.0070228(2)"],
+        ["EPS1", null, "2.3(5)e-5"],
+        ["EPS2", null, "4(4)e-6"],
+        ["P1", "s/s", {"reported": "1.232661(10)e-20", "role": "derived"}],
+        ["PMTOT", "mas/yr", {"reported": "18.81(3)", "role": "derived"}]
+      ]
+    }
+  ]
+}

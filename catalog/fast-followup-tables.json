@@ -1,0 +1,172 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0203-0150",
+      "publication": "https://doi.org/10.1093/mnras/stac1305",
+      "artifact_url": "https://academic.oup.com/view-large/382572443",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Best-fit TEMPO timing parameters"
+        }
+      ],
+      "context": {
+        "scope": "Published timing and relevant derived parameters. The parent paper directs requests for intermediate data to the author."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "58632\u201359506"],
+        ["NTOA", null, "276"],
+        ["CHI2_DOF", null, "264.00/264"],
+        ["RMS", "microsecond", "4.843"],
+        ["EFAC", null, "1.22"],
+        ["RAJ", "h:m:s (J2000)", "02:03:33.91215(4)"],
+        ["DECJ", "d:m:s (J2000)", "-01:50:01.5874(9)"],
+        ["F0", "Hz", "193.299397611600(14)"],
+        ["F1", "Hz/s", "-5.336(4)e-16"],
+        ["DM", "pc cm^-3", "19.2188(7)"],
+        ["BINARY", null, "ELL1"],
+        ["PB", "day", "49.96398986(5)"],
+        ["A1", "light-second", "12.5803188(4)"],
+        ["TASC", "MJD", "59395.8714674(6)"],
+        ["EPS1", "10^-5", "-19.375(8)"],
+        ["EPS2", "10^-5", "0.296(8)"],
+        ["EPHEM", null, "DE438"],
+        ["PEPOCH", "MJD", "59505.767371"],
+        ["POSEPOCH", "MJD", "59505.767371"],
+        ["GL", "deg", {"reported": "160.317", "role": "derived"}],
+        ["GB", "deg", {"reported": "-59.365", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.84", "role": "dispersion measure model estimate"}],
+        ["ECC", "10^-5", {"reported": "19.377(8)", "role": "derived from EPS1 and EPS2"}],
+        ["MASS_FUNCTION", "10^-3 solar mass", {"reported": "0.85628165(9)", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.125", "role": "derived with assumed inclination and pulsar mass"}],
+        ["M2_MEDIAN", "solar mass", {"reported": "0.146", "role": "derived with assumed inclination and pulsar mass"}]
+      ]
+    },
+    {
+      "pulsar": "J0925+6103",
+      "publication": "https://doi.org/10.1093/mnras/stac1305",
+      "artifact_url": "https://academic.oup.com/view-large/382572443",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Best-fit TEMPO timing parameters"
+        }
+      ],
+      "context": {
+        "scope": "Published timing and relevant derived parameters. The parent paper directs requests for intermediate data to the author."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "58708\u201359497"],
+        ["NTOA", null, "389"],
+        ["CHI2_DOF", null, "377.18/377"],
+        ["RMS", "microsecond", "12.530"],
+        ["EFAC", null, "1.14"],
+        ["RAJ", "h:m:s (J2000)", "09:25:17.5451(2)"],
+        ["DECJ", "d:m:s (J2000)", "+61:03:04.104(4)"],
+        ["F0", "Hz", "167.15383952386(15)"],
+        ["F1", "Hz/s", "-4.51(4)e-16"],
+        ["DM", "pc cm^-3", "21.6442(11)"],
+        ["BINARY", null, "ELL1"],
+        ["PB", "day", "2.452162593(3)"],
+        ["A1", "light-second", "1.759392(3)"],
+        ["TASC", "MJD", "58688.7741838(6)"],
+        ["EPS1", "10^-5", "-0.5(2)"],
+        ["EPS2", "10^-5", "0.4(3)"],
+        ["EPHEM", null, "DE438"],
+        ["PEPOCH", "MJD", "59505.003027"],
+        ["POSEPOCH", "MJD", "59505.003027"],
+        ["GL", "deg", {"reported": "153.506", "role": "derived"}],
+        ["GB", "deg", {"reported": "41.833", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "1.98", "role": "dispersion measure model estimate"}],
+        ["ECC", "10^-5", {"reported": "0.7(2)", "role": "derived from EPS1 and EPS2"}],
+        ["MASS_FUNCTION", "10^-3 solar mass", {"reported": "0.972401(5)", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.131", "role": "derived with assumed inclination and pulsar mass"}],
+        ["M2_MEDIAN", "solar mass", {"reported": "0.153", "role": "derived with assumed inclination and pulsar mass"}]
+      ]
+    },
+    {
+      "pulsar": "J1811-0624",
+      "publication": "https://doi.org/10.1093/mnras/stac1305",
+      "artifact_url": "https://academic.oup.com/view-large/382572443",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Best-fit TEMPO timing parameters"
+        }
+      ],
+      "context": {
+        "scope": "Published timing and relevant derived parameters. The parent paper directs requests for intermediate data to the author."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "58679\u201359509"],
+        ["NTOA", null, "184"],
+        ["CHI2_DOF", null, "172.07/172"],
+        ["RMS", "microsecond", "12.478"],
+        ["EFAC", null, "1.06"],
+        ["RAJ", "h:m:s (J2000)", "18:11:18.0861(2)"],
+        ["DECJ", "d:m:s (J2000)", "-06:24:37.42(3)"],
+        ["F0", "Hz", "241.2147450264(12)"],
+        ["F1", "Hz/s", "-2.8(2)e-16"],
+        ["DM", "pc cm^-3", "158.826(3)"],
+        ["BINARY", null, "ELL1"],
+        ["PB", "day", "9.38782916(5)"],
+        ["A1", "light-second", "6.561124(2)"],
+        ["TASC", "MJD", "58692.1778781(8)"],
+        ["EPS1", "10^-5", "-0.38(5)"],
+        ["EPS2", "10^-5", "2.61(12)"],
+        ["EPHEM", null, "DE438"],
+        ["PEPOCH", "MJD", "58743.432922"],
+        ["POSEPOCH", "MJD", "58743.432922"],
+        ["GL", "deg", {"reported": "22.604", "role": "derived"}],
+        ["GB", "deg", {"reported": "5.923", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "5.8", "role": "dispersion measure model estimate"}],
+        ["ECC", "10^-5", {"reported": "2.64(12)", "role": "derived from EPS1 and EPS2"}],
+        ["MASS_FUNCTION", "10^-3 solar mass", {"reported": "3.440807(4)", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.207", "role": "derived with assumed inclination and pulsar mass"}],
+        ["M2_MEDIAN", "solar mass", {"reported": "0.242", "role": "derived with assumed inclination and pulsar mass"}]
+      ]
+    },
+    {
+      "pulsar": "J1813-0402",
+      "publication": "https://doi.org/10.1093/mnras/stac1305",
+      "artifact_url": "https://academic.oup.com/view-large/382572443",
+      "table": "Table 3",
+      "columns": [
+        {
+          "label": "Best-fit TEMPO timing parameters"
+        }
+      ],
+      "context": {
+        "scope": "Published timing and relevant derived parameters. The parent paper directs requests for intermediate data to the author."
+      },
+      "rows": [
+        ["DATA_SPAN", "MJD", "58718\u201359493"],
+        ["NTOA", null, "340"],
+        ["CHI2_DOF", null, "328.01/328"],
+        ["RMS", "microsecond", "6.888"],
+        ["EFAC", null, "1.06"],
+        ["RAJ", "h:m:s (J2000)", "18:13:34.93602(2)"],
+        ["DECJ", "d:m:s (J2000)", "-04:02:47.8226(12)"],
+        ["F0", "Hz", "243.51284588890(2)"],
+        ["F1", "Hz/s", "-4.117(7)e-16"],
+        ["DM", "pc cm^-3", "71.3474(9)"],
+        ["BINARY", null, "ELL1"],
+        ["PB", "day", "10.560352898(4)"],
+        ["A1", "light-second", "9.4263516(5)"],
+        ["TASC", "MJD", "58716.88174915(15)"],
+        ["EPS1", "10^-5", "-0.291(17)"],
+        ["EPS2", "10^-5", "-0.297(12)"],
+        ["EPHEM", null, "DE438"],
+        ["PEPOCH", "MJD", "58718.546229"],
+        ["POSEPOCH", "MJD", "58718.546229"],
+        ["GL", "deg", {"reported": "24.971", "role": "derived"}],
+        ["GB", "deg", {"reported": "6.534", "role": "derived"}],
+        ["DIST_DM_YMW16", "kpc", {"reported": "2.23", "role": "dispersion measure model estimate"}],
+        ["ECC", "10^-5", {"reported": "0.416(15)", "role": "derived from EPS1 and EPS2"}],
+        ["MASS_FUNCTION", "10^-3 solar mass", {"reported": "8.0636184(14)", "role": "derived"}],
+        ["M2_MIN", "solar mass", {"reported": "0.283", "role": "derived with assumed inclination and pulsar mass"}],
+        ["M2_MEDIAN", "solar mass", {"reported": "0.334", "role": "derived with assumed inclination and pulsar mass"}]
+      ]
+    }
+  ]
+}

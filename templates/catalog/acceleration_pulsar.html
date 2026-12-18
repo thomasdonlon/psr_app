@@ -1,0 +1,6 @@
+{% extends 'catalog/base.html' %}
+{% block title %}{{ name }} · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>PSR {{ name }}</h1><p><a href="{{ url_for('catalog_accelerations') }}">Accelerations</a></p><p>No timing records are indexed for this pulsar in the configured snapshot. Its compiled acceleration values and recorded provenance are available below.</p></section>
+{% include 'catalog/acceleration_details.html' %}
+{% endblock %}

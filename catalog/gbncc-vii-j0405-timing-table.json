@@ -1,0 +1,29 @@
+{
+  "tables": [
+    {
+      "pulsar": "J0405+3347",
+      "publication": "https://doi.org/10.3847/1538-4357/acb43f",
+      "artifact_url": "https://arxiv.org/html/2212.03926v1",
+      "table": "Tables 2 and 3",
+      "columns": [{"label": "GBNCC VII radio timing fit"}],
+      "context": {
+        "scope": "Selected measured spin, ecliptic position and DM values, timing context and separately labeled derived equatorial coordinates.",
+        "uncertainty": "Table 2 states that parenthetical errors are TEMPO one-sigma errors on the last quoted digits.",
+        "original_file_status": "At GBNCC/data commit 1af36acecb2e609e064d3d7bf870c9920241f574, J0405+3347_swiggum+22.par is a tar container containing the other eleven separately supplied models. It does not supply a J0405+3347 timing model."
+      },
+      "rows": [
+        ["F0", "Hz", "15.6362508979(4)"],
+        ["F1", "Hz/s", {"reported": "-4.0(3)e-17", "note": "Printed as -4.0(3) × 10^-17 in Table 2."}],
+        ["PEPOCH", "MJD", "57824"],
+        ["DATA_SPAN", "MJD", "57445–58201"],
+        ["ELONG", "deg", "65.908034(6)"],
+        ["ELAT", "deg", "12.70753(3)"],
+        ["DM", "pc cm^-3", "53.596(3)"],
+        ["RAJ", "h:m:s (J2000)", {"reported": "04:05:29.57", "role": "derived", "note": "Table 3 labels equatorial coordinates as derived; no marginal uncertainty is printed."}],
+        ["DECJ", "d:m:s (J2000)", {"reported": "+33:47:00.3", "role": "derived", "note": "Table 3 labels equatorial coordinates as derived; no marginal uncertainty is printed."}],
+        ["EPHEM", null, "DE430"],
+        ["CLK", null, {"reported": "TT(BIPM)", "note": "Table 2 specifies TT(BIPM) without a realization year."}]
+      ]
+    }
+  ]
+}

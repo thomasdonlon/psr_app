@@ -1,0 +1,14 @@
+{% extends 'catalog/base.html' %}
+{% block title %}About the data · Pulsar Acceleration Database{% endblock %}
+{% block content %}
+<section class="intro compact"><h1>About the configured data</h1>
+<p>PAD displays source timing records and compiled acceleration data. Timing files, publication-table columns and preprint records retain their own citations and model context. Source coverage does not establish acceleration eligibility or scientific fit adoption.</p>
+<p><a href="{{ url_for('catalog_dataset_json') }}">Dataset metadata JSON</a> · <a href="{{ url_for('catalog_releases') }}">Compiled release history</a></p></section>
+<section><h2>Timing inventory</h2><dl>
+{% for key,label in [('indexed_pulsars','Pulsars with timing records'),('timing_files','Original parameter files'),('table_columns','Publication-table columns'),('publication_identifiers','Distinct recorded publication identifiers'),('correlation_products','Indexed correlation products'),('lineage_links','Curated lineage field links')] %}<dt>{{ label }}</dt><dd>{{ dataset[key] }}</dd>{% endfor %}
+<dt>Input verification</dt><dd>{{ dataset.verification|replace('_',' ') }}</dd><dt>Timing SHA-256</dt><dd><code>{{ dataset.timing_inventory_sha256 }}</code></dd></dl>
+<p>Repeated releases and alternate fits can describe overlapping measurements. Counts are inventory records, not counts of independent measurements.</p></section>
+<section><h2>Acceleration data</h2><dl><dt>Configured dataset</dt><dd>{{ dataset.acceleration_version }} · {{ dataset.acceleration_dataset|replace('_',' ') }}</dd><dt>Dataset SHA-256</dt><dd><code>{{ dataset.acceleration_dataset_sha256 }}</code></dd></dl>
+{% if dataset.acceleration_dataset == 'published_reference' %}<p>Accelerations are the published Donlon v3 comparison values. They are not recalculated from the timing record currently selected in the app. Correction components unavailable in that reference dataset remain explicitly unavailable.</p>{% else %}<p>Acceleration components, provenance and review status come from the configured compiled release. Availability in the app does not signify new scientific approval.</p>{% endif %}</section>
+<details><summary>Supporting-index fingerprints</summary><dl>{% for name,fingerprint in dataset.supporting_indexes_sha256.items() %}<dt>{{ name }}</dt><dd><code>{{ fingerprint }}</code></dd>{% endfor %}</dl></details>
+{% endblock %}
